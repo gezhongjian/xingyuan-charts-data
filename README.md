@@ -1,18 +1,22 @@
 # Xingyuan Charts · public chart data (China's 9 music platforms)
 
-Twice-daily, machine-readable snapshots of the **public charts** on nine Chinese music
-platforms — NetEase Cloud Music, QQ Music, Kugou, Kuwo, Qishui, Douyin, Weibo, Bilibili
-and Apple Music. Nineteen charts per snapshot: hot/rising boards, new-song boards, and the
-Douyin challenge board.
+Machine-readable snapshots of the **public charts** on nine Chinese music platforms —
+NetEase Cloud Music, QQ Music, Kugou, Kuwo, Qishui, Douyin, Weibo, Bilibili and Apple
+Music. Every chart the site publishes is included: hot/rising boards, new-song boards,
+and the Douyin challenge board.
 
-This repository is the data mirror of <https://xingyuan.beer/charts.json>. It is updated
-after each collection run (09:40 and 21:40 Asia/Shanghai, twice a day).
+This repository is the data mirror of <https://xingyuan.beer/charts.json>. It is refreshed
+hourly at :50 Asia/Shanghai from the site snapshot. The full chart set is collected at
+09:40 and 21:40 China time; boards on their own schedule (the Douyin challenge board is
+refreshed every 30 minutes) are mirrored at their latest capture. The snapshot block below
+always shows the current chart count and any board that updates on its own schedule.
 
 <!-- LATEST:BEGIN -->
 | field | value |
 |---|---|
-| captured_at | `2026-11-29T06:30:06+08:00` |
+| captured_at | `2026-11-29T07:00:04+08:00` |
 | boards | 21 |
+| fast board | douyin challenge every 30 min |
 | rows | 1875 |
 | cross-platform songs | 12 |
 | key_version | `2` |
@@ -77,9 +81,9 @@ Live view: <https://xingyuan.beer/trends?src=github>
 | `citation` | the preferred citation line for this snapshot |
 | `limits` | what the snapshot does and does not contain. Files committed before 2026-11-19 carry an older sentence that denied bulk/history access; archives are never rewritten, so those files keep it verbatim. `data/latest.json`/`latest.csv` and every later archive state that bulk and per-run history live here. |
 
-Chart depth is what we mirror from the site snapshot, capped at 100 rows per board: the
-11-13 09:40 run carries 100 rows on NetEase, QQ, Kugou, Kuwo and Apple; 97 on Bilibili,
-60 on Weibo, 50 on Qishui and Douyin. We never pad a chart to a round number.
+Chart depth is what we mirror from the site snapshot, capped at 100 rows per board; sizes
+change with platform releases. We never pad a chart to a round number — read the current
+depth from `data/latest.json`.
 
 ## What this is not
 
@@ -98,8 +102,11 @@ and link <https://xingyuan.beer/?src=github>.
 
 ## Update cadence
 
-Two runs per day. A missing run means the platforms blocked that collection — the archive
-keeps the previous snapshot intact rather than writing a partial one.
+The mirror is refreshed hourly at :50 Asia/Shanghai from the site snapshot. The full chart
+set is collected twice a day (09:40 and 21:40 China time); the Douyin challenge board is
+refreshed every 30 minutes and appears at its latest capture. A missing run means the
+platforms blocked that collection — the archive keeps the previous snapshot intact rather
+than writing a partial one.
 
 ## License
 
