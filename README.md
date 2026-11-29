@@ -46,17 +46,17 @@ singer apart on purpose, so "how many tracks" here always means "how many distin
 
 Live view: <https://xingyuan.beer/trends?src=github> · weekly report: <https://xingyuan.beer/reports?src=github>
 
-## Week of 2026-11-23 → 2026-11-30 (in progress)
+## Week of 2026-11-23 → 2026-11-30 (Sunday review)
 
-Six days in, one readable short-video-to-listening sequence is HiLXG's 《GOUYOSE（蔑称）》.
-Its matching Douyin topic first appeared at No.12 at 21:40 on 11-26; no listening chart in these
-snapshots carried the same track then or at 09:40 on 11-27. At 09:40 on 11-28, the song appeared
-at No.55 on NetEase Rising with the same track ID as the identified topic sound. The original
-topic had left the top 50 by then; a different matching topic was No.18 at 10:06, so this was
-topic turnover rather than all Douyin activity ending. This is an observed sequence, not proof
-that one side caused the other, a promise that every song will follow, or a fixed forecast window.
+Sunday's recheck separates a past crossing from a current listing. Among five current Douyin
+topics whose identified songs matched a listening-chart track from the past three days, only three
+were still listed at 09:40 on 11-29. HiLXG's 《GOUYOSE（蔑称）》 shows why the distinction matters:
+a matching topic debuted at No.12 at 21:40 on 11-26, NetEase Rising listed the same track ID at
+No.55 on 11-28, and the song was absent again on 11-29 even while another matching topic remained
+No.17 at 09:56. The observed order supports no causal claim or fixed forecast window; it simply
+reminds readers to check both the first dates and whether the song is still on a chart today.
 
-Live view: <https://xingyuan.beer/trends?src=github>
+Sunday entry: <https://xingyuan.beer/daily/2026-11-29?src=github> · live view: <https://xingyuan.beer/trends?src=github>
 
 ## Files
 
