@@ -14,7 +14,7 @@ always shows the current chart count and any board that updates on its own sched
 <!-- LATEST:BEGIN -->
 | field | value |
 |---|---|
-| captured_at | `2026-11-29T07:30:03+08:00` |
+| captured_at | `2026-11-29T08:30:07+08:00` |
 | boards | 21 |
 | fast board | douyin challenge every 30 min |
 | rows | 1875 |
