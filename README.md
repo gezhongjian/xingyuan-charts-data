@@ -14,7 +14,7 @@ always shows the current chart count and any board that updates on its own sched
 <!-- LATEST:BEGIN -->
 | field | value |
 |---|---|
-| captured_at | `2026-11-30T09:40:05+08:00` |
+| captured_at | `2026-11-30T10:00:06+08:00` |
 | boards | 21 |
 | fast board | douyin challenge every 30 min |
 | rows | 1875 |
@@ -46,17 +46,20 @@ singer apart on purpose, so "how many tracks" here always means "how many distin
 
 Live view: <https://xingyuan.beer/trends?src=github> · weekly report: <https://xingyuan.beer/reports?src=github>
 
-## Week of 2026-11-23 → 2026-11-30 (Sunday review)
+## Week of 2026-11-23 → 2026-11-30 (Monday signals)
 
-Sunday's recheck separates a past crossing from a current listing. Among five current Douyin
-topics whose identified songs matched a listening-chart track from the past three days, only three
-were still listed at 09:40 on 11-29. HiLXG's 《GOUYOSE（蔑称）》 shows why the distinction matters:
-a matching topic debuted at No.12 at 21:40 on 11-26, NetEase Rising listed the same track ID at
-No.55 on 11-28, and the song was absent again on 11-29 even while another matching topic remained
-No.17 at 09:56. The observed order supports no causal claim or fixed forecast window; it simply
-reminds readers to check both the first dates and whether the song is still on a chart today.
+Nineteen boards were live on both days. At the depth both days read, 393 tracks arrived and 420
+left; today's comparable list contains 1,041 distinct tracks. The new-arrival pick is 刘宇宁's
+《临时角色 (Live)》: absent at the start of the week, now verified by title and artist on Kugou,
+Kuwo, QQ Music and Weibo. It is No.1 on both Kugou Rising and Kugou New Songs. Weibo credits the
+artist as 摩登兄弟刘宇宁; a different artist's same-title QQ row is not counted.
 
-Sunday entry: <https://xingyuan.beer/daily/2026-11-29?src=github> · live view: <https://xingyuan.beer/trends?src=github>
+The biggest same-board climb is 马里奥's 《主角》 on QQ Music New Songs: #91 → #1 (+90).
+These are endpoint observations, not play counts or evidence that a Douyin window is open. Songs
+that arrived and left inside the week are invisible to this comparison, and two newly added Douyin
+boards are excluded so new coverage is not mistaken for song movement.
+
+Monday entry: <https://xingyuan.beer/daily/2026-11-30?src=github> · live view: <https://xingyuan.beer/trends?src=github>
 
 ## Files
 
