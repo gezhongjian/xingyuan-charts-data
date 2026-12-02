@@ -61,6 +61,21 @@ boards are excluded so new coverage is not mistaken for song movement.
 
 Monday entry: <https://xingyuan.beer/daily/2026-11-30?src=github> · live view: <https://xingyuan.beer/trends?src=github>
 
+## Week of 2026-11-30 → 2026-12-02 (midweek snapshot)
+
+At the 2026-12-02 09:40 (Asia/Shanghai) capture, 21 boards held 1,870 rows and 12 songs
+appeared on at least two platforms. The clearest confirmed-side signal is 赵本山's 《慌啥子嘛》:
+No.1 on Qishui Hot Songs and Kuwo Hot Songs, No.2 on Kugou New Songs, No.3 on QQ Music's Douyin
+Hot Songs and No.4 on NetEase New Songs. Qishui is visible together with several closed-screen
+charts, so this is an **already transmitted** snapshot—not a play-count measurement or a prediction.
+
+Self-check: in the live view, compare whether the same song is visible on a bright-screen board
+(Douyin, Bilibili, Weibo or Qishui) and a closed-screen board (QQ Music, NetEase, Kugou, Kuwo or
+Apple Music) at the same capture. Seeing only one side means **awaiting confirmation**, not a
+forecast of what happens next.
+
+Live view: <https://xingyuan.beer/trends?src=github>
+
 ## Files
 
 | path | what |
