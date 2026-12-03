@@ -63,16 +63,17 @@ Monday entry: <https://xingyuan.beer/daily/2026-11-30?src=github> · live view: 
 
 ## Week of 2026-11-30 → 2026-12-03 (Thursday artist watch)
 
-AFÜ's 《一点点喜欢》 (*A Little Bit of Love*) appeared at No.16 on NetEase Rising at 09:40 on
-12-03, with NetEase track ID 227693. Its matching Douyin Challenge topic, 「谁在偷看我合拍挑战」,
-was first seen at No.28 at 01:00 on 12-02. The observed gap between those two first sightings is
-about 32 hours 40 minutes; at 09:57 on 12-03 the topic was No.12. The sound match and chart entry
-share the same track ID.
+KOKIA's 《ありがとう・・・》 (*Arigatou*) gives a complete bright-to-listening path this week.
+The Douyin Challenge topic 「日漫神曲刻进青春记忆」 was first seen at No.43 at 09:30 on 11-29.
+QQ Music Rising confirmed the same track at No.90 at 21:40 that day, 12 hours 10 minutes later;
+Kugou TOP500 followed at No.78 at 21:40 on 12-01. The artist, core title and site track identifier
+match across the sound and chart rows.
 
-An older QQ Music row from 11-11 credits AFÜ and Fei Yufeng under a different track ID and predates
-this topic. This timeline therefore says only that the topic preceded this NetEase chart—not that
-the song appeared on Douyin before anywhere else on the web. The observed gap is not a fixed window,
-and ranks are not play counts.
+The topic remained at No.32 at 09:57 on 12-03, but none of QQ Music, NetEase, Kugou, Kuwo or Apple
+Music showed the song in the 09:40 public-chart capture. Reaching a listening chart is therefore
+not the same as remaining there today. First sightings describe this site's records, not release
+dates; sequence does not prove causation, observed gaps are not fixed windows, and ranks are not
+play counts.
 
 Artist entry: <https://xingyuan.beer/daily/2026-12-03?src=github> · live view: <https://xingyuan.beer/trends?src=github>
 
