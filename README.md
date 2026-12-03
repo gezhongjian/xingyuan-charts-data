@@ -14,7 +14,7 @@ always shows the current chart count and any board that updates on its own sched
 <!-- LATEST:BEGIN -->
 | field | value |
 |---|---|
-| captured_at | `2026-12-03T09:40:05+08:00` |
+| captured_at | `2026-12-03T10:00:04+08:00` |
 | boards | 21 |
 | fast board | douyin challenge every 30 min |
 | rows | 1864 |
@@ -61,20 +61,20 @@ boards are excluded so new coverage is not mistaken for song movement.
 
 Monday entry: <https://xingyuan.beer/daily/2026-11-30?src=github> · live view: <https://xingyuan.beer/trends?src=github>
 
-## Week of 2026-11-30 → 2026-12-02 (midweek snapshot)
+## Week of 2026-11-30 → 2026-12-03 (Thursday artist watch)
 
-At the 2026-12-02 09:40 (Asia/Shanghai) capture, 21 boards held 1,870 rows and 12 songs
-appeared on at least two platforms. The clearest confirmed-side signal is 赵本山's 《慌啥子嘛》:
-No.1 on Qishui Hot Songs and Kuwo Hot Songs, No.2 on Kugou New Songs, No.3 on QQ Music's Douyin
-Hot Songs and No.4 on NetEase New Songs. Qishui is visible together with several closed-screen
-charts, so this is an **already transmitted** snapshot—not a play-count measurement or a prediction.
+AFÜ's 《一点点喜欢》 (*A Little Bit of Love*) appeared at No.16 on NetEase Rising at 09:40 on
+12-03, with NetEase track ID 227693. Its matching Douyin Challenge topic, 「谁在偷看我合拍挑战」,
+was first seen at No.28 at 01:00 on 12-02. The observed gap between those two first sightings is
+about 32 hours 40 minutes; at 09:57 on 12-03 the topic was No.12. The sound match and chart entry
+share the same track ID.
 
-Self-check: in the live view, compare whether the same song is visible on a bright-screen board
-(Douyin, Bilibili, Weibo or Qishui) and a closed-screen board (QQ Music, NetEase, Kugou, Kuwo or
-Apple Music) at the same capture. Seeing only one side means **awaiting confirmation**, not a
-forecast of what happens next.
+An older QQ Music row from 11-11 credits AFÜ and Fei Yufeng under a different track ID and predates
+this topic. This timeline therefore says only that the topic preceded this NetEase chart—not that
+the song appeared on Douyin before anywhere else on the web. The observed gap is not a fixed window,
+and ranks are not play counts.
 
-Live view: <https://xingyuan.beer/trends?src=github>
+Artist entry: <https://xingyuan.beer/daily/2026-12-03?src=github> · live view: <https://xingyuan.beer/trends?src=github>
 
 ## Files
 
