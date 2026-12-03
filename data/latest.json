@@ -6,8 +6,8 @@
  "key_format": "<normalized title>[#r<N>]",
  "key_note": "Dedupe keys use the normalized title only; artists and albums are attributes, not identity. '#r<N>' separates recordings of the same title when durations differ by more than 20 seconds (see key-golden.json for the rule and runnable cases). Known gaps: Same title with different artists merges into one work key when their durations are within the guard: v2 identity is title-first, artists are attributes; Recordings of the same title whose durations differ by 20 seconds or less stay merged (a 65-second edit and a 70-second edit); Translations/aliases of the same song (English vs Chinese vs Korean titles) still do not merge: the key is title-derived, not a catalogue ID; `#r<N>` is a duration cluster, not a stable recording ID: a re-measured duration can move a track to another cluster",
  "key_golden": "https://xingyuan.beer/key-golden.json",
- "captured_at": "2026-12-04T03:30:02+08:00",
- "generated_at": "2026-12-04T03:30:05+08:00",
+ "captured_at": "2026-12-04T04:30:05+08:00",
+ "generated_at": "2026-12-04T04:30:08+08:00",
  "cadence": "09:40 / 21:40 Asia/Shanghai for the two full runs (twice a day); boards with cadence=weekly release a new edition weekly; a board with interval_minutes=N is captured every N minutes on its own schedule, so its captured_at is not limited to the two full-run slots. rank_delta is computed against boards[].compared_at (the last capture whose contents differ), so it can be non-zero within one release when the platform adjusts ranks",
  "rank_delta_convention": "rank_delta > 0 = moved up, < 0 = moved down, 0 = unchanged; the baseline is the most recent capture whose content differs (see boards[].compared_at) — identical re-captures of one platform period are not counted as a new period; new entries carry is_new=true and may have no previous rank",
  "boards": [
@@ -22906,36 +22906,19 @@
    "name": "抖音 挑战榜",
    "board_name": "挑战榜",
    "path": "/board/douyin/douyin-challenge",
-   "captured_at": "2026-12-04T03:30:02+08:00",
-   "compared_at": "2026-12-04T03:00:05+08:00",
+   "captured_at": "2026-12-04T04:30:05+08:00",
+   "compared_at": "2026-12-04T04:00:05+08:00",
    "total": 50,
    "cadence": "twice_daily",
    "interval_minutes": 30,
    "tracks": [
     {
      "rank": 1,
-     "title": "我就这样暴力长开",
-     "artists": [],
-     "dedupe_key": "我就这样暴力长开",
-     "prev_rank": 1,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 9,
-     "days_on_board": 5,
-     "song_path": "/song/%E6%88%91%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80",
-     "url": "https://www.douyin.com/music/7694607904628493097"
-    },
-    {
-     "rank": 2,
      "title": "我爱上一张脸失去所有底线",
      "artists": [],
      "dedupe_key": "我爱上一张脸失去所有底线",
      "prev_rank": 2,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -22945,6 +22928,23 @@
      "days_on_board": 2,
      "song_path": "/song/%E6%88%91%E7%88%B1%E4%B8%8A%E4%B8%80%E5%BC%A0%E8%84%B8%E5%A4%B1%E5%8E%BB%E6%89%80%E6%9C%89%E5%BA%95%E7%BA%BF",
      "url": "https://www.douyin.com/music/7714126708433373961"
+    },
+    {
+     "rank": 2,
+     "title": "我就这样暴力长开",
+     "artists": [],
+     "dedupe_key": "我就这样暴力长开",
+     "prev_rank": 1,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 9,
+     "days_on_board": 5,
+     "song_path": "/song/%E6%88%91%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80",
+     "url": "https://www.douyin.com/music/7694607904628493097"
     },
     {
      "rank": 3,
@@ -22985,8 +22985,8 @@
      "title": "当你是最终反派但你状况百出",
      "artists": [],
      "dedupe_key": "当你是最终反派但你状况百出",
-     "prev_rank": 6,
-     "rank_delta": 1,
+     "prev_rank": 5,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -22999,10 +22999,27 @@
     },
     {
      "rank": 6,
+     "title": "西语很简单的对吧",
+     "artists": [],
+     "dedupe_key": "西语很简单的对吧",
+     "prev_rank": 9,
+     "rank_delta": 3,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E8%A5%BF%E8%AF%AD%E5%BE%88%E7%AE%80%E5%8D%95%E7%9A%84%E5%AF%B9%E5%90%A7",
+     "url": "https://www.douyin.com/music/7714614725274782491"
+    },
+    {
+     "rank": 7,
      "title": "盲选心动女嘉宾先声明不许反悔",
      "artists": [],
      "dedupe_key": "盲选心动女嘉宾先声明不许反悔",
-     "prev_rank": 5,
+     "prev_rank": 6,
      "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
@@ -23015,12 +23032,12 @@
      "url": "https://www.douyin.com/music/7714675340078910208"
     },
     {
-     "rank": 7,
+     "rank": 8,
      "title": "盲选你的结婚对象",
      "artists": [],
      "dedupe_key": "盲选你的结婚对象",
      "prev_rank": 7,
-     "rank_delta": 0,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23032,46 +23049,12 @@
      "url": "https://www.douyin.com/music/7714261469516745535"
     },
     {
-     "rank": 8,
-     "title": "觉得自己听力好的来倒这壶水",
-     "artists": [],
-     "dedupe_key": "觉得自己听力好的来倒这壶水",
-     "prev_rank": 8,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E8%A7%89%E5%BE%97%E8%87%AA%E5%B7%B1%E5%90%AC%E5%8A%9B%E5%A5%BD%E7%9A%84%E6%9D%A5%E5%80%92%E8%BF%99%E5%A3%B6%E6%B0%B4",
-     "url": "https://www.douyin.com/music/7714238735981792063"
-    },
-    {
      "rank": 9,
-     "title": "西语很简单的对吧",
-     "artists": [],
-     "dedupe_key": "西语很简单的对吧",
-     "prev_rank": 9,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E8%A5%BF%E8%AF%AD%E5%BE%88%E7%AE%80%E5%8D%95%E7%9A%84%E5%AF%B9%E5%90%A7",
-     "url": "https://www.douyin.com/music/7714614725274782491"
-    },
-    {
-     "rank": 10,
      "title": "十二月的爱有奇迹",
      "artists": [],
      "dedupe_key": "十二月的爱有奇迹",
      "prev_rank": 10,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23083,29 +23066,29 @@
      "url": "https://www.douyin.com/music/7706769686477883401"
     },
     {
-     "rank": 11,
-     "title": "青稚就这样暴力长开",
+     "rank": 10,
+     "title": "觉得自己听力好的来倒这壶水",
      "artists": [],
-     "dedupe_key": "青稚就这样暴力长开",
-     "prev_rank": 1,
-     "rank_delta": -10,
+     "dedupe_key": "觉得自己听力好的来倒这壶水",
+     "prev_rank": 8,
+     "rank_delta": -2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
       "douyin"
      ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E9%9D%92%E7%A8%9A%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80",
-     "url": "https://www.douyin.com/music/7694607904628493097"
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E8%A7%89%E5%BE%97%E8%87%AA%E5%B7%B1%E5%90%AC%E5%8A%9B%E5%A5%BD%E7%9A%84%E6%9D%A5%E5%80%92%E8%BF%99%E5%A3%B6%E6%B0%B4",
+     "url": "https://www.douyin.com/music/7714238735981792063"
     },
     {
-     "rank": 12,
+     "rank": 11,
      "title": "被爸妈打扮成了“非主流”",
      "artists": [],
      "dedupe_key": "被爸妈打扮成了非主流",
      "prev_rank": 12,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23117,46 +23100,29 @@
      "url": "https://www.douyin.com/music/7691522748933572618"
     },
     {
+     "rank": 12,
+     "title": "青稚就这样暴力长开",
+     "artists": [],
+     "dedupe_key": "青稚就这样暴力长开",
+     "prev_rank": 1,
+     "rank_delta": -11,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E9%9D%92%E7%A8%9A%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80",
+     "url": "https://www.douyin.com/music/7694607904628493097"
+    },
+    {
      "rank": 13,
-     "title": "我又懵懵懂懂过了一年",
-     "artists": [],
-     "dedupe_key": "我又懵懵懂懂过了一年",
-     "prev_rank": 13,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 5,
-     "days_on_board": 3,
-     "song_path": "/song/%E6%88%91%E5%8F%88%E6%87%B5%E6%87%B5%E6%87%82%E6%87%82%E8%BF%87%E4%BA%86%E4%B8%80%E5%B9%B4",
-     "url": "https://www.douyin.com/music/7693453141747977003"
-    },
-    {
-     "rank": 14,
-     "title": "我想问落雪的夜能否见你一面",
-     "artists": [],
-     "dedupe_key": "我想问落雪的夜能否见你一面",
-     "prev_rank": 14,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E6%88%91%E6%83%B3%E9%97%AE%E8%90%BD%E9%9B%AA%E7%9A%84%E5%A4%9C%E8%83%BD%E5%90%A6%E8%A7%81%E4%BD%A0%E4%B8%80%E9%9D%A2",
-     "url": "https://www.douyin.com/music/7713167050306276132"
-    },
-    {
-     "rank": 15,
      "title": "金志文的小熊有一把子力气",
      "artists": [],
      "dedupe_key": "金志文的小熊有一把子力气",
      "prev_rank": 15,
-     "rank_delta": 0,
+     "rank_delta": 2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23168,29 +23134,46 @@
      "url": "https://www.douyin.com/music/7712722943268408100"
     },
     {
-     "rank": 16,
-     "title": "蛋仔派对七天变装太可爱了",
+     "rank": 14,
+     "title": "我又懵懵懂懂过了一年",
      "artists": [],
-     "dedupe_key": "蛋仔派对七天变装太可爱了",
-     "prev_rank": 17,
+     "dedupe_key": "我又懵懵懂懂过了一年",
+     "prev_rank": 13,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 5,
+     "days_on_board": 3,
+     "song_path": "/song/%E6%88%91%E5%8F%88%E6%87%B5%E6%87%B5%E6%87%82%E6%87%82%E8%BF%87%E4%BA%86%E4%B8%80%E5%B9%B4",
+     "url": "https://www.douyin.com/music/7693453141747977003"
+    },
+    {
+     "rank": 15,
+     "title": "我想问落雪的夜能否见你一面",
+     "artists": [],
+     "dedupe_key": "我想问落雪的夜能否见你一面",
+     "prev_rank": 16,
      "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
       "douyin"
      ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E8%9B%8B%E4%BB%94%E6%B4%BE%E5%AF%B9%E4%B8%83%E5%A4%A9%E5%8F%98%E8%A3%85%E5%A4%AA%E5%8F%AF%E7%88%B1%E4%BA%86",
-     "url": "https://www.douyin.com/music/7713529062488378166"
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E6%88%91%E6%83%B3%E9%97%AE%E8%90%BD%E9%9B%AA%E7%9A%84%E5%A4%9C%E8%83%BD%E5%90%A6%E8%A7%81%E4%BD%A0%E4%B8%80%E9%9D%A2",
+     "url": "https://www.douyin.com/music/7713167050306276132"
     },
     {
-     "rank": 17,
+     "rank": 16,
      "title": "严苛的训练几乎要了我的命",
      "artists": [],
      "dedupe_key": "严苛的训练几乎要了我的命",
-     "prev_rank": 18,
-     "rank_delta": 1,
+     "prev_rank": 14,
+     "rank_delta": -2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23202,12 +23185,12 @@
      "url": "https://www.douyin.com/music/7688681379433237290"
     },
     {
-     "rank": 18,
+     "rank": 17,
      "title": "现发抽象舞速来交作业",
      "artists": [],
      "dedupe_key": "现发抽象舞速来交作业",
-     "prev_rank": 16,
-     "rank_delta": -2,
+     "prev_rank": 17,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23217,6 +23200,23 @@
      "days_on_board": 2,
      "song_path": "/song/%E7%8E%B0%E5%8F%91%E6%8A%BD%E8%B1%A1%E8%88%9E%E9%80%9F%E6%9D%A5%E4%BA%A4%E4%BD%9C%E4%B8%9A",
      "url": "https://www.douyin.com/music/7713132357171219242"
+    },
+    {
+     "rank": 18,
+     "title": "山歌好比春江水",
+     "artists": [],
+     "dedupe_key": "山歌好比春江水",
+     "prev_rank": 20,
+     "rank_delta": 2,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E5%B1%B1%E6%AD%8C%E5%A5%BD%E6%AF%94%E6%98%A5%E6%B1%9F%E6%B0%B4",
+     "url": "https://www.douyin.com/music/7687827168052742927"
     },
     {
      "rank": 19,
@@ -23237,10 +23237,27 @@
     },
     {
      "rank": 20,
+     "title": "蛋仔派对七天变装太可爱了",
+     "artists": [],
+     "dedupe_key": "蛋仔派对七天变装太可爱了",
+     "prev_rank": 18,
+     "rank_delta": -2,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E8%9B%8B%E4%BB%94%E6%B4%BE%E5%AF%B9%E4%B8%83%E5%A4%A9%E5%8F%98%E8%A3%85%E5%A4%AA%E5%8F%AF%E7%88%B1%E4%BA%86",
+     "url": "https://www.douyin.com/music/7713529062488378166"
+    },
+    {
+     "rank": 21,
      "title": "hellobaby要抱抱",
      "artists": [],
      "dedupe_key": "hellobaby要抱抱",
-     "prev_rank": 20,
+     "prev_rank": 21,
      "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
@@ -23253,29 +23270,12 @@
      "url": "https://www.douyin.com/music/7711302546207755058"
     },
     {
-     "rank": 21,
-     "title": "山歌好比春江水",
-     "artists": [],
-     "dedupe_key": "山歌好比春江水",
-     "prev_rank": 21,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E5%B1%B1%E6%AD%8C%E5%A5%BD%E6%AF%94%E6%98%A5%E6%B1%9F%E6%B0%B4",
-     "url": "https://www.douyin.com/music/7687827168052742927"
-    },
-    {
      "rank": 22,
      "title": "所有人开始挥动翅根",
      "artists": [],
      "dedupe_key": "所有人开始挥动翅根",
-     "prev_rank": 23,
-     "rank_delta": 1,
+     "prev_rank": 22,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23288,11 +23288,28 @@
     },
     {
      "rank": 23,
+     "title": "感受不到我的痛苦",
+     "artists": [],
+     "dedupe_key": "感受不到我的痛苦",
+     "prev_rank": 24,
+     "rank_delta": 1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E6%84%9F%E5%8F%97%E4%B8%8D%E5%88%B0%E6%88%91%E7%9A%84%E7%97%9B%E8%8B%A6",
+     "url": "https://www.douyin.com/music/7713162139548420873"
+    },
+    {
+     "rank": 24,
      "title": "连天都不忍再反对",
      "artists": [],
      "dedupe_key": "连天都不忍再反对",
-     "prev_rank": 24,
-     "rank_delta": 1,
+     "prev_rank": 23,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23304,29 +23321,12 @@
      "url": "https://www.douyin.com/music/7712323418145753897"
     },
     {
-     "rank": 24,
-     "title": "圣诞氛围感手势舞",
-     "artists": [],
-     "dedupe_key": "圣诞氛围感手势舞",
-     "prev_rank": 22,
-     "rank_delta": -2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E5%9C%A3%E8%AF%9E%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%89%8B%E5%8A%BF%E8%88%9E",
-     "url": "https://www.douyin.com/music/7713966841626233643"
-    },
-    {
      "rank": 25,
      "title": "有个女仔令我思想变得大个",
      "artists": [],
      "dedupe_key": "有个女仔令我思想变得大个",
-     "prev_rank": 26,
-     "rank_delta": 1,
+     "prev_rank": 25,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23342,8 +23342,8 @@
      "title": "赐你一把斩断过去的剑",
      "artists": [],
      "dedupe_key": "赐你一把斩断过去的剑",
-     "prev_rank": 27,
-     "rank_delta": 1,
+     "prev_rank": 26,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23359,8 +23359,8 @@
      "title": "星期五是黑色的怎么说呢",
      "artists": [],
      "dedupe_key": "星期五是黑色的怎么说呢",
-     "prev_rank": 25,
-     "rank_delta": -2,
+     "prev_rank": 27,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23373,11 +23373,11 @@
     },
     {
      "rank": 28,
-     "title": "感受不到我的痛苦",
+     "title": "圣诞氛围感手势舞",
      "artists": [],
-     "dedupe_key": "感受不到我的痛苦",
-     "prev_rank": 28,
-     "rank_delta": 0,
+     "dedupe_key": "圣诞氛围感手势舞",
+     "prev_rank": 30,
+     "rank_delta": 2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23385,16 +23385,16 @@
      ],
      "streak": 3,
      "days_on_board": 2,
-     "song_path": "/song/%E6%84%9F%E5%8F%97%E4%B8%8D%E5%88%B0%E6%88%91%E7%9A%84%E7%97%9B%E8%8B%A6",
-     "url": "https://www.douyin.com/music/7713162139548420873"
+     "song_path": "/song/%E5%9C%A3%E8%AF%9E%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%89%8B%E5%8A%BF%E8%88%9E",
+     "url": "https://www.douyin.com/music/7713966841626233643"
     },
     {
      "rank": 29,
      "title": "美丽的神话网友大合唱",
      "artists": [],
      "dedupe_key": "美丽的神话网友大合唱",
-     "prev_rank": 29,
-     "rank_delta": 0,
+     "prev_rank": 28,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23410,8 +23410,8 @@
      "title": "上天安排的最大嘛",
      "artists": [],
      "dedupe_key": "上天安排的最大嘛",
-     "prev_rank": 31,
-     "rank_delta": 1,
+     "prev_rank": 29,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23424,28 +23424,11 @@
     },
     {
      "rank": 31,
-     "title": "忘记你的旅行",
-     "artists": [],
-     "dedupe_key": "忘记你的旅行",
-     "prev_rank": 32,
-     "rank_delta": 1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E5%BF%98%E8%AE%B0%E4%BD%A0%E7%9A%84%E6%97%85%E8%A1%8C",
-     "url": "https://www.douyin.com/music/7076347512746937095"
-    },
-    {
-     "rank": 32,
      "title": "皇朝中我指鹿为马",
      "artists": [],
      "dedupe_key": "皇朝中我指鹿为马",
-     "prev_rank": 30,
-     "rank_delta": -2,
+     "prev_rank": 32,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23457,29 +23440,12 @@
      "url": "https://www.douyin.com/music/7657522217500429119"
     },
     {
-     "rank": 33,
-     "title": "谁敢公开你的年度刷视频报告",
-     "artists": [],
-     "dedupe_key": "谁敢公开你的年度刷视频报告",
-     "prev_rank": 33,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E8%B0%81%E6%95%A2%E5%85%AC%E5%BC%80%E4%BD%A0%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%88%B7%E8%A7%86%E9%A2%91%E6%8A%A5%E5%91%8A",
-     "url": "https://www.douyin.com/music/7685368558592083968"
-    },
-    {
-     "rank": 34,
+     "rank": 32,
      "title": "每天起床先叫自己小宝贝",
      "artists": [],
      "dedupe_key": "每天起床先叫自己小宝贝",
-     "prev_rank": 39,
-     "rank_delta": 5,
+     "prev_rank": 33,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23491,12 +23457,46 @@
      "url": "https://www.douyin.com/music/7712766969213045555"
     },
     {
+     "rank": 33,
+     "title": "忘记你的旅行",
+     "artists": [],
+     "dedupe_key": "忘记你的旅行",
+     "prev_rank": 31,
+     "rank_delta": -2,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E5%BF%98%E8%AE%B0%E4%BD%A0%E7%9A%84%E6%97%85%E8%A1%8C",
+     "url": "https://www.douyin.com/music/7076347512746937095"
+    },
+    {
+     "rank": 34,
+     "title": "当我线下被抓包belike",
+     "artists": [],
+     "dedupe_key": "当我线下被抓包belike",
+     "prev_rank": 34,
+     "rank_delta": 0,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 13,
+     "days_on_board": 7,
+     "song_path": "/song/%E5%BD%93%E6%88%91%E7%BA%BF%E4%B8%8B%E8%A2%AB%E6%8A%93%E5%8C%85belike",
+     "url": "https://www.douyin.com/music/7708619943113149227"
+    },
+    {
      "rank": 35,
      "title": "慌啥子嘛说唱版",
      "artists": [],
      "dedupe_key": "慌啥子嘛说唱版",
-     "prev_rank": 37,
-     "rank_delta": 2,
+     "prev_rank": 36,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23509,10 +23509,27 @@
     },
     {
      "rank": 36,
+     "title": "瓜蛋摇舞蹈教程",
+     "artists": [],
+     "dedupe_key": "瓜蛋摇舞蹈教程",
+     "prev_rank": 41,
+     "rank_delta": 5,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E7%93%9C%E8%9B%8B%E6%91%87%E8%88%9E%E8%B9%88%E6%95%99%E7%A8%8B",
+     "url": "https://www.douyin.com/music/7705331368812743443"
+    },
+    {
+     "rank": 37,
      "title": "王一博发来听歌邀请我先接了",
      "artists": [],
      "dedupe_key": "王一博发来听歌邀请我先接了",
-     "prev_rank": 34,
+     "prev_rank": 35,
      "rank_delta": -2,
      "is_new": false,
      "platform_count": 1,
@@ -23525,46 +23542,29 @@
      "url": "https://www.douyin.com/music/7714922743263087423"
     },
     {
-     "rank": 37,
-     "title": "宿命这首歌终于等到上线了",
-     "artists": [],
-     "dedupe_key": "宿命这首歌终于等到上线了",
-     "prev_rank": 38,
-     "rank_delta": 1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 8,
-     "days_on_board": 4,
-     "song_path": "/song/%E5%AE%BF%E5%91%BD%E8%BF%99%E9%A6%96%E6%AD%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E5%88%B0%E4%B8%8A%E7%BA%BF%E4%BA%86",
-     "url": "https://www.douyin.com/music/7502427902063971123"
-    },
-    {
      "rank": 38,
-     "title": "当我线下被抓包belike",
+     "title": "如果我说这版女孩是伯贤本人唱的",
      "artists": [],
-     "dedupe_key": "当我线下被抓包belike",
-     "prev_rank": 36,
-     "rank_delta": -2,
+     "dedupe_key": "如果我说这版女孩是伯贤本人唱的",
+     "prev_rank": 37,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
       "douyin"
      ],
-     "streak": 13,
-     "days_on_board": 7,
-     "song_path": "/song/%E5%BD%93%E6%88%91%E7%BA%BF%E4%B8%8B%E8%A2%AB%E6%8A%93%E5%8C%85belike",
-     "url": "https://www.douyin.com/music/7708619943113149227"
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E5%A6%82%E6%9E%9C%E6%88%91%E8%AF%B4%E8%BF%99%E7%89%88%E5%A5%B3%E5%AD%A9%E6%98%AF%E4%BC%AF%E8%B4%A4%E6%9C%AC%E4%BA%BA%E5%94%B1%E7%9A%84",
+     "url": "https://www.douyin.com/music/7713212018362174258"
     },
     {
      "rank": 39,
      "title": "七天七色变装挑战",
      "artists": [],
      "dedupe_key": "七天七色变装挑战",
-     "prev_rank": 35,
-     "rank_delta": -4,
+     "prev_rank": 44,
+     "rank_delta": 5,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23577,44 +23577,10 @@
     },
     {
      "rank": 40,
-     "title": "如果我说这版女孩是伯贤本人唱的",
+     "title": "宿命这首歌终于等到上线了",
      "artists": [],
-     "dedupe_key": "如果我说这版女孩是伯贤本人唱的",
-     "prev_rank": 42,
-     "rank_delta": 2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E5%A6%82%E6%9E%9C%E6%88%91%E8%AF%B4%E8%BF%99%E7%89%88%E5%A5%B3%E5%AD%A9%E6%98%AF%E4%BC%AF%E8%B4%A4%E6%9C%AC%E4%BA%BA%E5%94%B1%E7%9A%84",
-     "url": "https://www.douyin.com/music/7713212018362174258"
-    },
-    {
-     "rank": 41,
-     "title": "星期一是红色的怎么说呢接唱",
-     "artists": [],
-     "dedupe_key": "星期一是红色的怎么说呢接唱",
-     "prev_rank": 40,
-     "rank_delta": -1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 2,
-     "days_on_board": 1,
-     "song_path": "/song/%E6%98%9F%E6%9C%9F%E4%B8%80%E6%98%AF%E7%BA%A2%E8%89%B2%E7%9A%84%E6%80%8E%E4%B9%88%E8%AF%B4%E5%91%A2%E6%8E%A5%E5%94%B1",
-     "url": "https://www.douyin.com/music/7712038850159299364"
-    },
-    {
-     "rank": 42,
-     "title": "各地文旅已用上王一博新歌",
-     "artists": [],
-     "dedupe_key": "各地文旅已用上王一博新歌",
-     "prev_rank": 41,
+     "dedupe_key": "宿命这首歌终于等到上线了",
+     "prev_rank": 39,
      "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
@@ -23623,33 +23589,33 @@
      ],
      "streak": 8,
      "days_on_board": 4,
-     "song_path": "/song/%E5%90%84%E5%9C%B0%E6%96%87%E6%97%85%E5%B7%B2%E7%94%A8%E4%B8%8A%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C",
-     "url": "https://www.douyin.com/music/7713518446377454387"
+     "song_path": "/song/%E5%AE%BF%E5%91%BD%E8%BF%99%E9%A6%96%E6%AD%8C%E7%BB%88%E4%BA%8E%E7%AD%89%E5%88%B0%E4%B8%8A%E7%BA%BF%E4%BA%86",
+     "url": "https://www.douyin.com/music/7502427902063971123"
     },
     {
-     "rank": 43,
-     "title": "两首歌适配度直接拉满",
+     "rank": 41,
+     "title": "给闺蜜定制的男友快来认领了",
      "artists": [],
-     "dedupe_key": "两首歌适配度直接拉满",
-     "prev_rank": 44,
+     "dedupe_key": "给闺蜜定制的男友快来认领了",
+     "prev_rank": 42,
      "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
       "douyin"
      ],
-     "streak": 8,
-     "days_on_board": 4,
-     "song_path": "/song/%E4%B8%A4%E9%A6%96%E6%AD%8C%E9%80%82%E9%85%8D%E5%BA%A6%E7%9B%B4%E6%8E%A5%E6%8B%89%E6%BB%A1",
-     "url": "https://www.douyin.com/music/7713910833465903912"
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E7%BB%99%E9%97%BA%E8%9C%9C%E5%AE%9A%E5%88%B6%E7%9A%84%E7%94%B7%E5%8F%8B%E5%BF%AB%E6%9D%A5%E8%AE%A4%E9%A2%86%E4%BA%86",
+     "url": "https://www.douyin.com/music/7713542095218199315"
     },
     {
-     "rank": 44,
+     "rank": 42,
      "title": "DJ串烧KPOP金曲大混搭",
      "artists": [],
      "dedupe_key": "dj串烧kpop金曲大混搭",
-     "prev_rank": 43,
-     "rank_delta": -1,
+     "prev_rank": 45,
+     "rank_delta": 3,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23661,28 +23627,79 @@
      "url": "https://www.douyin.com/music/7712986247823624986"
     },
     {
-     "rank": 45,
-     "title": "IVE Renegade翻跳挑战",
+     "rank": 43,
+     "title": "各地文旅已用上王一博新歌",
      "artists": [],
-     "dedupe_key": "iverenegade翻跳挑战",
-     "prev_rank": null,
-     "rank_delta": null,
-     "is_new": true,
+     "dedupe_key": "各地文旅已用上王一博新歌",
+     "prev_rank": 40,
+     "rank_delta": -3,
+     "is_new": false,
      "platform_count": 1,
      "platforms": [
       "douyin"
      ],
-     "streak": 7,
+     "streak": 8,
      "days_on_board": 4,
-     "song_path": "/song/iverenegade%E7%BF%BB%E8%B7%B3%E6%8C%91%E6%88%98",
-     "url": "https://www.douyin.com/music/7713890708062489353"
+     "song_path": "/song/%E5%90%84%E5%9C%B0%E6%96%87%E6%97%85%E5%B7%B2%E7%94%A8%E4%B8%8A%E7%8E%8B%E4%B8%80%E5%8D%9A%E6%96%B0%E6%AD%8C",
+     "url": "https://www.douyin.com/music/7713518446377454387"
+    },
+    {
+     "rank": 44,
+     "title": "两首歌适配度直接拉满",
+     "artists": [],
+     "dedupe_key": "两首歌适配度直接拉满",
+     "prev_rank": 46,
+     "rank_delta": 2,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 8,
+     "days_on_board": 4,
+     "song_path": "/song/%E4%B8%A4%E9%A6%96%E6%AD%8C%E9%80%82%E9%85%8D%E5%BA%A6%E7%9B%B4%E6%8E%A5%E6%8B%89%E6%BB%A1",
+     "url": "https://www.douyin.com/music/7713910833465903912"
+    },
+    {
+     "rank": 45,
+     "title": "谁敢公开你的年度刷视频报告",
+     "artists": [],
+     "dedupe_key": "谁敢公开你的年度刷视频报告",
+     "prev_rank": 38,
+     "rank_delta": -7,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E8%B0%81%E6%95%A2%E5%85%AC%E5%BC%80%E4%BD%A0%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%88%B7%E8%A7%86%E9%A2%91%E6%8A%A5%E5%91%8A",
+     "url": "https://www.douyin.com/music/7685368558592083968"
     },
     {
      "rank": 46,
+     "title": "40分钟圣诞电台陪你过冬",
+     "artists": [],
+     "dedupe_key": "40分钟圣诞电台陪你过冬",
+     "prev_rank": 47,
+     "rank_delta": 1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/40%E5%88%86%E9%92%9F%E5%9C%A3%E8%AF%9E%E7%94%B5%E5%8F%B0%E9%99%AA%E4%BD%A0%E8%BF%87%E5%86%AC",
+     "url": "https://www.douyin.com/music/7714484924052425514"
+    },
+    {
+     "rank": 47,
      "title": "小诗句翻唱",
      "artists": [],
      "dedupe_key": "小诗句翻唱",
-     "prev_rank": 47,
+     "prev_rank": 48,
      "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
@@ -23695,64 +23712,30 @@
      "url": "https://www.douyin.com/music/7714197040494054163"
     },
     {
-     "rank": 47,
-     "title": "千禧年rnb氛围感拉满",
+     "rank": 48,
+     "title": "IVE Renegade翻跳挑战",
      "artists": [],
-     "dedupe_key": "千禧年rnb氛围感拉满",
-     "prev_rank": 49,
+     "dedupe_key": "iverenegade翻跳挑战",
+     "prev_rank": 50,
      "rank_delta": 2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
       "douyin"
      ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E5%8D%83%E7%A6%A7%E5%B9%B4rnb%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%8B%89%E6%BB%A1",
-     "url": "https://www.douyin.com/music/7714640577637075746"
-    },
-    {
-     "rank": 48,
-     "title": "瓜蛋摇舞蹈教程",
-     "artists": [],
-     "dedupe_key": "瓜蛋摇舞蹈教程",
-     "prev_rank": 45,
-     "rank_delta": -3,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E7%93%9C%E8%9B%8B%E6%91%87%E8%88%9E%E8%B9%88%E6%95%99%E7%A8%8B",
-     "url": "https://www.douyin.com/music/7705331368812743443"
+     "streak": 7,
+     "days_on_board": 4,
+     "song_path": "/song/iverenegade%E7%BF%BB%E8%B7%B3%E6%8C%91%E6%88%98",
+     "url": "https://www.douyin.com/music/7713890708062489353"
     },
     {
      "rank": 49,
-     "title": "40分钟圣诞电台陪你过冬",
-     "artists": [],
-     "dedupe_key": "40分钟圣诞电台陪你过冬",
-     "prev_rank": null,
-     "rank_delta": null,
-     "is_new": true,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/40%E5%88%86%E9%92%9F%E5%9C%A3%E8%AF%9E%E7%94%B5%E5%8F%B0%E9%99%AA%E4%BD%A0%E8%BF%87%E5%86%AC",
-     "url": "https://www.douyin.com/music/7714484924052425514"
-    },
-    {
-     "rank": 50,
      "title": "日漫神曲刻进青春记忆",
      "artists": [],
      "dedupe_key": "日漫神曲刻进青春记忆",
-     "prev_rank": 46,
-     "rank_delta": -4,
-     "is_new": false,
+     "prev_rank": null,
+     "rank_delta": null,
+     "is_new": true,
      "platform_count": 1,
      "platforms": [
       "douyin"
@@ -23761,6 +23744,23 @@
      "days_on_board": 4,
      "song_path": "/song/%E6%97%A5%E6%BC%AB%E7%A5%9E%E6%9B%B2%E5%88%BB%E8%BF%9B%E9%9D%92%E6%98%A5%E8%AE%B0%E5%BF%86",
      "url": "https://www.douyin.com/music/7713120031798348584"
+    },
+    {
+     "rank": 50,
+     "title": "千万不要把我甩在你身后边",
+     "artists": [],
+     "dedupe_key": "千万不要把我甩在你身后边",
+     "prev_rank": 49,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E5%8D%83%E4%B8%87%E4%B8%8D%E8%A6%81%E6%8A%8A%E6%88%91%E7%94%A9%E5%9C%A8%E4%BD%A0%E8%BA%AB%E5%90%8E%E8%BE%B9",
+     "url": "https://www.douyin.com/music/7712774191963360051"
     }
    ]
   },
