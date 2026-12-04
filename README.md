@@ -14,7 +14,7 @@ always shows the current chart count and any board that updates on its own sched
 <!-- LATEST:BEGIN -->
 | field | value |
 |---|---|
-| captured_at | `2026-12-04T09:40:05+08:00` |
+| captured_at | `2026-12-04T10:00:03+08:00` |
 | boards | 21 |
 | fast board | douyin challenge every 30 min |
 | rows | 1856 |
@@ -61,21 +61,20 @@ boards are excluded so new coverage is not mistaken for song movement.
 
 Monday entry: <https://xingyuan.beer/daily/2026-11-30?src=github> · live view: <https://xingyuan.beer/trends?src=github>
 
-## Week of 2026-11-30 → 2026-12-03 (Thursday artist watch)
+## Week of 2026-11-30 → 2026-12-04 (Friday timing check)
 
-KOKIA's 《ありがとう・・・》 (*Arigatou*) gives a complete bright-to-listening path this week.
-The Douyin Challenge topic 「日漫神曲刻进青春记忆」 was first seen at No.43 at 09:30 on 11-29.
-QQ Music Rising confirmed the same track at No.90 at 21:40 that day, 12 hours 10 minutes later;
-Kugou TOP500 followed at No.78 at 21:40 on 12-01. The artist, core title and site track identifier
-match across the sound and chart rows.
+AFÜ's 《一点点喜欢》 (*A Little Like*) shows why a time gap must be read platform by platform.
+The Douyin Challenge topic 「谁在偷看我合拍挑战」 was first seen at No.28 at 01:00 on 12-02.
+NetEase Rising listed the same track ID at No.16 at 09:40 on 12-03, 32 hours 40 minutes later.
+But QQ Music had already listed the song at No.20 on 11-11. The observed gap therefore belongs
+to NetEase; it is not evidence that the whole song first travelled from this week's topic.
 
-The topic remained at No.32 at 09:57 on 12-03, but none of QQ Music, NetEase, Kugou, Kuwo or Apple
-Music showed the song in the 09:40 public-chart capture. Reaching a listening chart is therefore
-not the same as remaining there today. First sightings describe this site's records, not release
-dates; sequence does not prove causation, observed gaps are not fixed windows, and ranks are not
-play counts.
+At 09:40 on 12-04, QQ Music still had the song at No.29 while NetEase showed no matching row;
+the topic was absent from the Challenge top 50 at 09:56. Record first and latest sightings for
+each listening platform separately. First sightings describe this site's records, not release
+dates; sequence does not prove causation, and ranks are not play counts.
 
-Artist entry: <https://xingyuan.beer/daily/2026-12-03?src=github> · live view: <https://xingyuan.beer/trends?src=github>
+Friday entry: <https://xingyuan.beer/daily/2026-12-04?src=github> · live view: <https://xingyuan.beer/trends?src=github>
 
 ## Files
 
