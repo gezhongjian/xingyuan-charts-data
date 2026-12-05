@@ -14,10 +14,10 @@ always shows the current chart count and any board that updates on its own sched
 <!-- LATEST:BEGIN -->
 | field | value |
 |---|---|
-| captured_at | `2026-12-05T10:30:01+08:00` |
+| captured_at | `2026-12-05T11:30:07+08:00` |
 | boards | 21 |
 | fast board | douyin challenge every 30 min |
-| rows | 1777 |
+| rows | 1863 |
 | cross-platform songs | 12 |
 | key_version | `2` |
 
