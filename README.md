@@ -5,7 +5,7 @@ NetEase Cloud Music, QQ Music, Kugou, Kuwo, Qishui, Douyin, Weibo, Bilibili and 
 Music. Every chart the site publishes is included: hot/rising boards, new-song boards,
 and the Douyin challenge board.
 
-This repository is the data mirror of <https://xingyuan.beer/charts.json>. It is refreshed
+This repository is the data mirror of <https://xingyuan.beer/charts.json?src=github>. It is refreshed
 hourly at :50 Asia/Shanghai from the site snapshot. The full chart set is collected at
 09:40 and 21:40 China time; boards on their own schedule (the Douyin challenge board is
 refreshed every 30 minutes) are mirrored at their latest capture. The snapshot block below
@@ -23,6 +23,24 @@ always shows the current chart count and any board that updates on its own sched
 
 Download: [`data/latest.json`](data/latest.json) · [`data/latest.csv`](data/latest.csv)
 <!-- LATEST:END -->
+
+## 2026-11-30 → 2026-12-06 周解读（传导状态）
+
+本周更值得关注的是两首歌所处的不同段落。**发酵中候选：卓沅《One Step》**。挑战榜话题
+「onestep搓手舞挑战」在本站记录中于 12 月 1 日 21:40 首见第 44；12 月 3 日 16:40，
+汽水新歌榜出现《One Step》第 6，12 月 6 日 09:35 同榜第 7，当前挑战榜另一话题
+「跳OneStep没有不帅的义务」第 26。网易云、QQ、酷狗、酷我、Apple 的最新快照均未见
+同名歌曲，因此它目前仍只有亮屏侧信号；挑战榜没有艺人字段，题名对应不等于版本归属已核实。
+
+**已传导：san源《孤独的自由》**。QQ 飙升榜从 12 月 2 日 21:40 第 65 到 12 月 3 日 21:40
+同榜第 4（+61），12 月 4 日起网易云、酷狗、酷我也出现；最新酷狗 TOP500 第 78。挑战话题
+「一个人孤独的自由」到 12 月 5 日 17:30 才首见第 13，晚于上述闭屏首见，不能把这个较晚的
+话题写成此前闭屏上榜的原因。
+
+**未起势无法从这份榜单反推点名**：公开数据只记录已上榜行，完全未上榜的歌没有字段可引用。
+挑战榜条目按话题单列，以上名次只在各自同榜比较；首见是本站记录而非发行时间，也不预测后续。
+
+数据：[12 月 1 日快照](data/2026-12-01/2140.json) · [12 月 2 日快照](data/2026-12-02/2140.json) · [12 月 3 日快照](data/2026-12-03/2140.json) · [最新快照](data/latest.json) · [站内趋势](https://xingyuan.beer/trends?src=github)
 
 ## Week of 2026-11-16 → 2026-11-23
 
