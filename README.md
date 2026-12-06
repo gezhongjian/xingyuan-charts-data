@@ -14,7 +14,7 @@ always shows the current chart count and any board that updates on its own sched
 <!-- LATEST:BEGIN -->
 | field | value |
 |---|---|
-| captured_at | `2026-12-06T11:35:05+08:00` |
+| captured_at | `2026-12-06T12:35:00+08:00` |
 | boards | 21 |
 | fast board | netease 3778678 every 30 min · netease 3779629 every 30 min · netease 19723756 every 30 min · qq 27 every 30 min · qq 26 every 30 min · qq 4 every 30 min · qq 62 every 30 min · kugou 8888 every 30 min · kugou 74534 every 30 min · kugou 6666 every 30 min · douyin challenge every 30 min · kuwo 16 every 30 min · kuwo 17 every 30 min · kuwo 93 every 30 min · weibo hot every 30 min · bilibili music every 30 min · apple 热门歌曲排行 every 30 min |
 | rows | 1863 |
