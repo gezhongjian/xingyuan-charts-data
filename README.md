@@ -6,10 +6,9 @@ Music. Every chart the site publishes is included: hot/rising boards, new-song b
 and the Douyin challenge board.
 
 This repository is the data mirror of <https://xingyuan.beer/charts.json?src=github>. It is refreshed
-hourly at :50 Asia/Shanghai from the site snapshot. The full chart set is collected at
-09:40 and 21:40 China time; boards on their own schedule (the Douyin challenge board is
-refreshed every 30 minutes) are mirrored at their latest capture. The snapshot block below
-always shows the current chart count and any board that updates on its own schedule.
+hourly at :50 Asia/Shanghai from the site snapshot. The site's public charts are collected
+every 30 minutes; when a board's latest read is incomplete, its previous complete read stays
+visible. The snapshot block below always shows the current chart count and latest capture.
 
 <!-- LATEST:BEGIN -->
 | field | value |
