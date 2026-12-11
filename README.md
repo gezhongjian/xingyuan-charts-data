@@ -13,7 +13,7 @@ visible. The snapshot block below always shows the current chart count and lates
 <!-- LATEST:BEGIN -->
 | field | value |
 |---|---|
-| captured_at | `2026-12-11T17:35:01+08:00` |
+| captured_at | `2026-12-11T18:05:05+08:00` |
 | boards | 21 |
 | fast board | netease 3778678 every 30 min · netease 3779629 every 30 min · netease 19723756 every 30 min · qq 27 every 30 min · qq 26 every 30 min · qq 4 every 30 min · qq 62 every 30 min · kugou 8888 every 30 min · kugou 74534 every 30 min · kugou 6666 every 30 min · douyin challenge every 30 min · kuwo 16 every 30 min · kuwo 17 every 30 min · kuwo 93 every 30 min · qishui 热歌榜 every 30 min · qishui 新歌榜 every 30 min · weibo hot every 30 min · bilibili music every 30 min · apple 热门歌曲排行 every 30 min |
 | rows | 1876 |
@@ -160,11 +160,10 @@ and link <https://xingyuan.beer/?src=github>.
 
 ## Update cadence
 
-The mirror is refreshed hourly at :50 Asia/Shanghai from the site snapshot. The full chart
-set is collected twice a day (09:40 and 21:40 China time); the Douyin challenge board is
-refreshed every 30 minutes and appears at its latest capture. A missing run means the
-platforms blocked that collection — the archive keeps the previous snapshot intact rather
-than writing a partial one.
+The mirror is refreshed hourly at :50 Asia/Shanghai from the site snapshot. All public
+charts are collected every 30 minutes; when a board's latest read is incomplete, its previous
+complete read stays visible. A missing run means the platforms blocked that collection — the
+archive keeps the previous snapshot intact rather than writing a partial one.
 
 ## License
 
