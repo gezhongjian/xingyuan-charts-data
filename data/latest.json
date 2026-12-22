@@ -6,8 +6,8 @@
  "key_format": "<normalized title>[#r<N>]",
  "key_note": "Dedupe keys use the normalized title only; artists and albums are attributes, not identity. '#r<N>' separates recordings of the same title when durations differ by more than 20 seconds (see key-golden.json for the rule and runnable cases). Known gaps: Same title with different artists merges into one work key when their durations are within the guard: v2 identity is title-first, artists are attributes; Recordings of the same title whose durations differ by 20 seconds or less stay merged (a 65-second edit and a 70-second edit); Translations/aliases of the same song (English vs Chinese vs Korean titles) still do not merge: the key is title-derived, not a catalogue ID; `#r<N>` is a duration cluster, not a stable recording ID: a re-measured duration can move a track to another cluster",
  "key_golden": "https://xingyuan.beer/key-golden.json",
- "captured_at": "2026-12-22T18:35:05+08:00",
- "generated_at": "2026-12-22T18:40:28+08:00",
+ "captured_at": "2026-12-22T19:35:05+08:00",
+ "generated_at": "2026-12-22T19:36:28+08:00",
  "cadence": "every 30 minutes Asia/Shanghai; boards with cadence=weekly release a new edition weekly; other boards carry interval_minutes=N and are captured every N minutes. rank_delta is computed against boards[].compared_at (the last capture whose contents differ), so it can be non-zero within one release when the platform adjusts ranks",
  "rank_delta_convention": "rank_delta > 0 = moved up, < 0 = moved down, 0 = unchanged; the baseline is the most recent capture whose content differs (see boards[].compared_at) — identical re-captures of one platform period are not counted as a new period; new entries carry is_new=true and may have no previous rank",
  "boards": [
@@ -17,7 +17,7 @@
    "name": "网易云音乐 热歌榜",
    "board_name": "热歌榜",
    "path": "/board/netease/netease-hot",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T08:05:06+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
@@ -2097,7 +2097,7 @@
    "name": "网易云音乐 新歌榜",
    "board_name": "新歌榜",
    "path": "/board/netease/netease-new",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T08:05:06+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
@@ -4133,7 +4133,7 @@
    "name": "网易云音乐 飙升榜",
    "board_name": "飙升榜",
    "path": "/board/netease/netease-rise",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T17:35:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
@@ -6134,7 +6134,7 @@
    "name": "QQ 音乐 抖音热歌榜",
    "board_name": "抖音热歌榜",
    "path": "/board/qq/qq-douyin",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T10:05:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
@@ -8187,7 +8187,7 @@
    "name": "QQ 音乐 热歌榜",
    "board_name": "热歌榜",
    "path": "/board/qq/qq-hot",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T10:35:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
@@ -10302,7 +10302,7 @@
    "name": "QQ 音乐 新歌榜",
    "board_name": "新歌榜",
    "path": "/board/qq/qq-new",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T10:35:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
@@ -12368,7 +12368,7 @@
    "name": "QQ 音乐 飙升榜",
    "board_name": "飙升榜",
    "path": "/board/qq/qq-rise",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T10:35:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
@@ -14387,12 +14387,11 @@
    "name": "酷狗音乐 TOP500",
    "board_name": "TOP500",
    "path": "/board/kugou/kugou-hot",
-   "captured_at": "2026-12-22T18:35:05+08:00",
-   "compared_at": "2026-12-22T17:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
+   "compared_at": "2026-12-22T19:05:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
    "interval_minutes": 30,
-   "unchanged_since": "2026-12-22T18:05:05+08:00",
    "tracks": [
     {
      "rank": 1,
@@ -15505,33 +15504,13 @@
     },
     {
      "rank": 53,
-     "title": "窗外的雨淋湿我心 (烟嗓版)",
-     "artists": [
-      "林渡",
-      "微醺阿俏"
-     ],
-     "dedupe_key": "窗外的雨淋湿我心",
-     "prev_rank": 53,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "kugou"
-     ],
-     "streak": 5,
-     "days_on_board": 3,
-     "song_path": "/song/%E7%AA%97%E5%A4%96%E7%9A%84%E9%9B%A8%E6%B7%8B%E6%B9%BF%E6%88%91%E5%BF%83",
-     "url": "https://www.kugou.com/song/#hash=461054A51FE2A9EC8AB121207548DEF6"
-    },
-    {
-     "rank": 54,
      "title": "北京没有你",
      "artists": [
       "z阿康"
      ],
      "dedupe_key": "北京没有你#r2",
      "prev_rank": 54,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -15544,14 +15523,14 @@
      "url": "https://www.kugou.com/song/#hash=84F2B52A45C39FC1C1AB1D883FCAA7BF"
     },
     {
-     "rank": 55,
+     "rank": 54,
      "title": "自讨没趣",
      "artists": [
       "星T123"
      ],
      "dedupe_key": "自讨没趣",
      "prev_rank": 55,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -15565,14 +15544,14 @@
      "url": "https://www.kugou.com/song/#hash=9C10FB4E7A4C1C33A389912222C30645"
     },
     {
-     "rank": 56,
+     "rank": 55,
      "title": "我爱你",
      "artists": [
       "王菲"
      ],
      "dedupe_key": "我爱你#r2",
      "prev_rank": 56,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -15586,14 +15565,14 @@
      "url": "https://www.kugou.com/song/#hash=6865447D3102821690EBA7D5EBEF3B49"
     },
     {
-     "rank": 57,
+     "rank": 56,
      "title": "雪中的情",
      "artists": [
       "小钢刀"
      ],
      "dedupe_key": "雪中的情#r1",
      "prev_rank": 57,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -15607,14 +15586,14 @@
      "url": "https://www.kugou.com/song/#hash=F97219D50072441BD3247246D7767E79"
     },
     {
-     "rank": 58,
+     "rank": 57,
      "title": "怎么一晃眼",
      "artists": [
       "秦满堂"
      ],
      "dedupe_key": "怎么一晃眼",
      "prev_rank": 58,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -15627,14 +15606,14 @@
      "url": "https://www.kugou.com/song/#hash=C2AF06113FAFAA014931E8026EDB9BAE"
     },
     {
-     "rank": 59,
+     "rank": 58,
      "title": "借戏成双 (一声娘子只敢在戏里唱)",
      "artists": [
       "许九生"
      ],
      "dedupe_key": "借戏成双",
      "prev_rank": 59,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -15648,7 +15627,7 @@
      "url": "https://www.kugou.com/song/#hash=29DBE77E6154CC5BB8FE5EEB37D14C33"
     },
     {
-     "rank": 60,
+     "rank": 59,
      "title": "天上掉下个林妹妹",
      "artists": [
       "黄诗扶",
@@ -15656,7 +15635,7 @@
      ],
      "dedupe_key": "天上掉下个林妹妹",
      "prev_rank": 60,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -15671,14 +15650,14 @@
      "url": "https://www.kugou.com/song/#hash=93213377F534296A7083C3C56C96B11E"
     },
     {
-     "rank": 61,
+     "rank": 60,
      "title": "作戏",
      "artists": [
       "黑居易"
      ],
      "dedupe_key": "作戏",
      "prev_rank": 61,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -15691,14 +15670,14 @@
      "url": "https://www.kugou.com/song/#hash=EB10203BF1D79EFCA7A1B3827E3B8822"
     },
     {
-     "rank": 62,
+     "rank": 61,
      "title": "小步舞曲",
      "artists": [
       "陈绮贞"
      ],
      "dedupe_key": "小步舞曲",
      "prev_rank": 62,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -15711,15 +15690,15 @@
      "url": "https://www.kugou.com/song/#hash=8B2BFA91910FB306D7C96325A05C614A"
     },
     {
-     "rank": 63,
+     "rank": 62,
      "title": "北京没有你 (温柔戏腔)",
      "artists": [
       "禾一一"
      ],
      "dedupe_key": "北京没有你#r2",
-     "prev_rank": null,
-     "rank_delta": null,
-     "is_new": true,
+     "prev_rank": 63,
+     "rank_delta": 1,
+     "is_new": false,
      "platform_count": 2,
      "platforms": [
       "kugou",
@@ -15731,14 +15710,14 @@
      "url": "https://www.kugou.com/song/#hash=5F700F7F841FE1C86FF2E391FA346B32"
     },
     {
-     "rank": 64,
+     "rank": 63,
      "title": "恋人",
      "artists": [
       "李荣浩"
      ],
      "dedupe_key": "恋人",
      "prev_rank": 64,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 6,
      "platforms": [
@@ -15755,14 +15734,14 @@
      "url": "https://www.kugou.com/song/#hash=9DA7851E2BF83B18C74CBBAB461CEFDD"
     },
     {
-     "rank": 65,
+     "rank": 64,
      "title": "雨过后的风景",
      "artists": [
       "Dizzy Dizzo (蔡诗芸)"
      ],
      "dedupe_key": "雨过后的风景#r2",
      "prev_rank": 65,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -15776,14 +15755,14 @@
      "url": "https://www.kugou.com/song/#hash=E3F046EDB5EB76BBA5A44FFA3D8F8C42"
     },
     {
-     "rank": 66,
+     "rank": 65,
      "title": "旗帜上的中国",
      "artists": [
       "青士"
      ],
      "dedupe_key": "旗帜上的中国#r2",
      "prev_rank": 66,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -15795,14 +15774,14 @@
      "url": "https://www.kugou.com/song/#hash=E8816215631BEE479E3CDA20DD3BA707"
     },
     {
-     "rank": 67,
+     "rank": 66,
      "title": "开始懂了",
      "artists": [
       "孙燕姿"
      ],
      "dedupe_key": "开始懂了",
      "prev_rank": 67,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 5,
      "platforms": [
@@ -15818,14 +15797,14 @@
      "url": "https://www.kugou.com/song/#hash=93F260998A10F4AD6B46606AF5C8EC72"
     },
     {
-     "rank": 68,
+     "rank": 67,
      "title": "侥心 (感受不到我的痛苦)",
      "artists": [
       "王唯旖"
      ],
      "dedupe_key": "侥心",
      "prev_rank": 68,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -15839,14 +15818,14 @@
      "url": "https://www.kugou.com/song/#hash=32F4AF6FEB1C6A53C5C9603BDB53A488"
     },
     {
-     "rank": 69,
+     "rank": 68,
      "title": "爱像被风吹散的雪",
      "artists": [
       "戎大姨"
      ],
      "dedupe_key": "爱像被风吹散的雪",
      "prev_rank": 69,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -15860,14 +15839,14 @@
      "url": "https://www.kugou.com/song/#hash=85AE0C088BB3CB0E3C3879B806CA194F"
     },
     {
-     "rank": 70,
+     "rank": 69,
      "title": "后海里没有海",
      "artists": [
       "何小北"
      ],
      "dedupe_key": "后海里没有海",
      "prev_rank": 70,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -15881,14 +15860,14 @@
      "url": "https://www.kugou.com/song/#hash=247F0A932A08B6360A046506E2EF874A"
     },
     {
-     "rank": 71,
+     "rank": 70,
      "title": "错过缘分也错过了你 (错过了缘分错过你)",
      "artists": [
       "宸枫"
      ],
      "dedupe_key": "错过缘分也错过了你#r2",
      "prev_rank": 71,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -15901,14 +15880,14 @@
      "url": "https://www.kugou.com/song/#hash=CF84E2510F018BAAAD3AFC8A653F65E0"
     },
     {
-     "rank": 72,
+     "rank": 71,
      "title": "雨爱",
      "artists": [
       "杨丞琳"
      ],
      "dedupe_key": "雨爱#r2",
      "prev_rank": 72,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 6,
      "platforms": [
@@ -15925,14 +15904,14 @@
      "url": "https://www.kugou.com/song/#hash=2592FFA57A2D8B1A16F18D991B7098CD"
     },
     {
-     "rank": 73,
+     "rank": 72,
      "title": "情歌",
      "artists": [
       "梁静茹"
      ],
      "dedupe_key": "情歌",
      "prev_rank": 73,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 5,
      "platforms": [
@@ -15948,7 +15927,7 @@
      "url": "https://www.kugou.com/song/#hash=72DB6DA75FFE23A3A6361BDB8F44D5F4"
     },
     {
-     "rank": 74,
+     "rank": 73,
      "title": "王八慢慢爬 (对唱版)",
      "artists": [
       "班主任",
@@ -15956,7 +15935,7 @@
      ],
      "dedupe_key": "王八慢慢爬",
      "prev_rank": 74,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -15969,14 +15948,14 @@
      "url": "https://www.kugou.com/song/#hash=4C81EB6819CE59AE706BF3B5626F9E8A"
     },
     {
-     "rank": 75,
+     "rank": 74,
      "title": "怎么写我这一路 (合唱团版)",
      "artists": [
       "王传奇"
      ],
      "dedupe_key": "怎么写我这一路",
      "prev_rank": 75,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -15988,7 +15967,7 @@
      "url": "https://www.kugou.com/song/#hash=5A82B6204FB222037A4F0DA1423CC9A1"
     },
     {
-     "rank": 76,
+     "rank": 75,
      "title": "坏女孩",
      "artists": [
       "徐良",
@@ -15996,7 +15975,7 @@
      ],
      "dedupe_key": "坏女孩",
      "prev_rank": 76,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -16009,14 +15988,14 @@
      "url": "https://www.kugou.com/song/#hash=9365223F903B13D0DAF54B6091AC3E7B"
     },
     {
-     "rank": 77,
+     "rank": 76,
      "title": "新·与天齐",
      "artists": [
       "指尖笑"
      ],
      "dedupe_key": "新与天齐",
      "prev_rank": 77,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -16028,7 +16007,7 @@
      "url": "https://www.kugou.com/song/#hash=797AF2D4887AC927C5F238890C535EAF"
     },
     {
-     "rank": 78,
+     "rank": 77,
      "title": "独处也自在 (深情版)",
      "artists": [
       "陈雅然",
@@ -16036,7 +16015,7 @@
      ],
      "dedupe_key": "独处也自在",
      "prev_rank": 78,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -16049,14 +16028,14 @@
      "url": "https://www.kugou.com/song/#hash=6A422590D20A42B9EE4A924A6E4A145D"
     },
     {
-     "rank": 79,
+     "rank": 78,
      "title": "牡丹亭",
      "artists": [
       "浅影阿"
      ],
      "dedupe_key": "牡丹亭",
      "prev_rank": 79,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -16069,14 +16048,14 @@
      "url": "https://www.kugou.com/song/#hash=E3DDA5DFCDC44BCF146E2BDC3916779A"
     },
     {
-     "rank": 80,
+     "rank": 79,
      "title": "慢冷 (Live)",
      "artists": [
       "李荣浩"
      ],
      "dedupe_key": "慢冷#r1",
      "prev_rank": 80,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -16089,14 +16068,14 @@
      "url": "https://www.kugou.com/song/#hash=3536800EC50F04EBF68FB22E7AF6B124"
     },
     {
-     "rank": 81,
+     "rank": 80,
      "title": "演员",
      "artists": [
       "薛之谦"
      ],
      "dedupe_key": "演员",
      "prev_rank": 81,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 6,
      "platforms": [
@@ -16113,7 +16092,7 @@
      "url": "https://www.kugou.com/song/#hash=097E777171F692855EAE98B6965F9477"
     },
     {
-     "rank": 82,
+     "rank": 81,
      "title": "明媚如她",
      "artists": [
       "萧泽xzz",
@@ -16121,7 +16100,7 @@
      ],
      "dedupe_key": "明媚如她",
      "prev_rank": 82,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 5,
      "platforms": [
@@ -16137,14 +16116,14 @@
      "url": "https://www.kugou.com/song/#hash=C8FEE2A4C2C49A92EAB77014B7F7EC91"
     },
     {
-     "rank": 83,
+     "rank": 82,
      "title": "我心咋能不慌呢",
      "artists": [
       "小法哥"
      ],
      "dedupe_key": "我心咋能不慌呢#r2",
      "prev_rank": 83,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -16157,14 +16136,14 @@
      "url": "https://www.kugou.com/song/#hash=9EFB35E43458CC33FA6D8602D3347F0E"
     },
     {
-     "rank": 84,
+     "rank": 83,
      "title": "香燃尽",
      "artists": [
       "小法哥"
      ],
      "dedupe_key": "香燃尽#r2",
      "prev_rank": 84,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -16176,14 +16155,14 @@
      "url": "https://www.kugou.com/song/#hash=286C7F85C537873E67713A9745D0D684"
     },
     {
-     "rank": 85,
+     "rank": 84,
      "title": "你有没有真的爱过我",
      "artists": [
       "阿图表妹"
      ],
      "dedupe_key": "你有没有真的爱过我",
      "prev_rank": 85,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -16196,14 +16175,14 @@
      "url": "https://www.kugou.com/song/#hash=FE39668F68770C3FB3BE57A3E86CCC10"
     },
     {
-     "rank": 86,
+     "rank": 85,
      "title": "落了白",
      "artists": [
       "蒋雪儿Snow.J"
      ],
      "dedupe_key": "落了白#r1",
      "prev_rank": 86,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -16216,7 +16195,7 @@
      "url": "https://www.kugou.com/song/#hash=74390D89B6BD2E18CFD7F25968EFD98A"
     },
     {
-     "rank": 87,
+     "rank": 86,
      "title": "time machine (feat. aren park)(Original Mix)",
      "artists": [
       "mj apanay",
@@ -16224,7 +16203,7 @@
      ],
      "dedupe_key": "timemachine#r2",
      "prev_rank": 87,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -16237,14 +16216,14 @@
      "url": "https://www.kugou.com/song/#hash=6FC23D8694067908061BB145B6DFCB87"
     },
     {
-     "rank": 88,
+     "rank": 87,
      "title": "我怀念的",
      "artists": [
       "孙燕姿"
      ],
      "dedupe_key": "我怀念的",
      "prev_rank": 88,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 6,
      "platforms": [
@@ -16261,14 +16240,14 @@
      "url": "https://www.kugou.com/song/#hash=1A3CAACB1E361DAF217A2383E9C8E292"
     },
     {
-     "rank": 89,
+     "rank": 88,
      "title": "爱有奇迹 (回到他那里你不曾犹豫)",
      "artists": [
       "米奇老虎"
      ],
      "dedupe_key": "爱有奇迹#r2",
      "prev_rank": 89,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -16282,14 +16261,14 @@
      "url": "https://www.kugou.com/song/#hash=5D4BD6DC11643924FC195E8A90A2F780"
     },
     {
-     "rank": 90,
+     "rank": 89,
      "title": "窗外的泪光 (烟嗓版)",
      "artists": [
       "烟嗓安野"
      ],
      "dedupe_key": "窗外的泪光#r1",
      "prev_rank": 90,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -16301,14 +16280,14 @@
      "url": "https://www.kugou.com/song/#hash=EE65BEBEBC2B6D35B920FFAC5EDDE2F7"
     },
     {
-     "rank": 91,
+     "rank": 90,
      "title": "牡丹亭 (白九版)",
      "artists": [
       "浮生生"
      ],
      "dedupe_key": "牡丹亭",
      "prev_rank": 91,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -16321,7 +16300,7 @@
      "url": "https://www.kugou.com/song/#hash=A02D9EEEC358FB33CDD29A4895E6CC34"
     },
     {
-     "rank": 92,
+     "rank": 91,
      "title": "雪落无声思念却有声",
      "artists": [
       "林允禾",
@@ -16329,7 +16308,7 @@
      ],
      "dedupe_key": "雪落无声思念却有声",
      "prev_rank": 92,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -16342,14 +16321,14 @@
      "url": "https://www.kugou.com/song/#hash=36549D785752AF5C1A6A46D6DE12AE64"
     },
     {
-     "rank": 93,
+     "rank": 92,
      "title": "The End Of The World (From “Avengers: Doomsday”)",
      "artists": [
       "SIENNA SPIRO"
      ],
      "dedupe_key": "theendoftheworld",
      "prev_rank": 93,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -16364,14 +16343,14 @@
      "url": "https://www.kugou.com/song/#hash=2BACCBAD3C07D285DAC7DDD29EC6B000"
     },
     {
-     "rank": 94,
+     "rank": 93,
      "title": "幻听",
      "artists": [
       "许嵩"
      ],
      "dedupe_key": "幻听#r2",
      "prev_rank": 94,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -16385,14 +16364,14 @@
      "url": "https://www.kugou.com/song/#hash=24F5E7555646965CD7D1A924452B3300"
     },
     {
-     "rank": 95,
+     "rank": 94,
      "title": "出现又离开 (Live)",
      "artists": [
       "梁博"
      ],
      "dedupe_key": "出现又离开#r1",
      "prev_rank": 95,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -16407,14 +16386,14 @@
      "url": "https://www.kugou.com/song/#hash=DEAB3B0160E9A410CE0AAA9ED8AC602E"
     },
     {
-     "rank": 96,
+     "rank": 95,
      "title": "晴天",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "晴天",
      "prev_rank": 96,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -16429,14 +16408,14 @@
      "url": "https://www.kugou.com/song/#hash=B3A52A7A958BF0AED0EBFBA2E9A818B7"
     },
     {
-     "rank": 97,
+     "rank": 96,
      "title": "失眠",
      "artists": [
       "Suki刘舒妤"
      ],
      "dedupe_key": "失眠",
      "prev_rank": 97,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -16450,14 +16429,14 @@
      "url": "https://www.kugou.com/song/#hash=EC476A2009EF5DCAC13EDCD11870DF55"
     },
     {
-     "rank": 98,
+     "rank": 97,
      "title": "无奈的思绪",
      "artists": [
       "嘉慧"
      ],
      "dedupe_key": "无奈的思绪#r2",
      "prev_rank": 98,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -16470,14 +16449,14 @@
      "url": "https://www.kugou.com/song/#hash=EEC9FD2DBB1BB3C5C1A282C35C537814"
     },
     {
-     "rank": 99,
+     "rank": 98,
      "title": "勇气",
      "artists": [
       "梁静茹"
      ],
      "dedupe_key": "勇气",
      "prev_rank": 99,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -16492,14 +16471,14 @@
      "url": "https://www.kugou.com/song/#hash=A4D0C350CF4475BFBB0AB28DC6E25A8D"
     },
     {
-     "rank": 100,
+     "rank": 99,
      "title": "圣诞星 (feat. 杨瑞代)",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "圣诞星",
      "prev_rank": 100,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -16509,6 +16488,27 @@
      "days_on_board": 2,
      "song_path": "/song/%E5%9C%A3%E8%AF%9E%E6%98%9F",
      "url": "https://www.kugou.com/song/#hash=5FA340B158C2E385E64338177384CFD7"
+    },
+    {
+     "rank": 100,
+     "title": "不该 (with aMEI)",
+     "artists": [
+      "周杰伦",
+      "张惠妹"
+     ],
+     "dedupe_key": "不该",
+     "prev_rank": null,
+     "rank_delta": null,
+     "is_new": true,
+     "platform_count": 2,
+     "platforms": [
+      "kugou",
+      "apple"
+     ],
+     "streak": 11,
+     "days_on_board": 6,
+     "song_path": "/song/%E4%B8%8D%E8%AF%A5",
+     "url": "https://www.kugou.com/song/#hash=FCF336E81DA45A8E696032FFC1708175"
     }
    ]
   },
@@ -16518,7 +16518,7 @@
    "name": "酷狗音乐 新歌榜",
    "board_name": "新歌榜",
    "path": "/board/kugou/kugou-new",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T17:35:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
@@ -18532,7 +18532,7 @@
    "name": "酷狗音乐 飙升榜",
    "board_name": "飙升榜",
    "path": "/board/kugou/kugou-rise",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T17:35:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
@@ -20517,7 +20517,7 @@
    "name": "抖音 热歌榜",
    "board_name": "热歌榜",
    "path": "/board/douyin/douyin-music-hot",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-18T19:35:05+08:00",
    "total": 62,
    "cadence": "weekly",
@@ -21712,7 +21712,7 @@
    "name": "抖音 飙升榜",
    "board_name": "飙升榜",
    "path": "/board/douyin/douyin-music-rise",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-11-27T21:40:05+08:00",
    "total": 70,
    "cadence": "weekly",
@@ -23057,35 +23057,18 @@
    "name": "抖音 挑战榜",
    "board_name": "挑战榜",
    "path": "/board/douyin/douyin-challenge",
-   "captured_at": "2026-12-22T18:35:05+08:00",
-   "compared_at": "2026-12-22T18:05:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
+   "compared_at": "2026-12-22T19:05:05+08:00",
    "total": 50,
    "cadence": "every_30_minutes",
    "interval_minutes": 30,
    "tracks": [
     {
      "rank": 1,
-     "title": "冬至吃饺子一口咬出好运",
-     "artists": [],
-     "dedupe_key": "冬至吃饺子一口咬出好运",
-     "prev_rank": 7,
-     "rank_delta": 6,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E5%86%AC%E8%87%B3%E5%90%83%E9%A5%BA%E5%AD%90%E4%B8%80%E5%8F%A3%E5%92%AC%E5%87%BA%E5%A5%BD%E8%BF%90",
-     "url": "https://www.douyin.com/music/7720908159082040074"
-    },
-    {
-     "rank": 2,
      "title": "2026年度报告请查收",
      "artists": [],
      "dedupe_key": "2026年度报告请查收",
-     "prev_rank": 2,
+     "prev_rank": 1,
      "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
@@ -23098,12 +23081,29 @@
      "url": "https://www.douyin.com/music/7719153111759194906"
     },
     {
+     "rank": 2,
+     "title": "冬至吃饺子一口咬出好运",
+     "artists": [],
+     "dedupe_key": "冬至吃饺子一口咬出好运",
+     "prev_rank": 2,
+     "rank_delta": 0,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E5%86%AC%E8%87%B3%E5%90%83%E9%A5%BA%E5%AD%90%E4%B8%80%E5%8F%A3%E5%92%AC%E5%87%BA%E5%A5%BD%E8%BF%90",
+     "url": "https://www.douyin.com/music/7720908159082040074"
+    },
+    {
      "rank": 3,
      "title": "就好像你曾在我隔壁的班级",
      "artists": [],
      "dedupe_key": "就好像你曾在我隔壁的班级",
-     "prev_rank": 1,
-     "rank_delta": -2,
+     "prev_rank": 3,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23119,8 +23119,8 @@
      "title": "跨年手势舞一学就会",
      "artists": [],
      "dedupe_key": "跨年手势舞一学就会",
-     "prev_rank": 3,
-     "rank_delta": -1,
+     "prev_rank": 4,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23133,28 +23133,11 @@
     },
     {
      "rank": 5,
-     "title": "真的没有一个人要吗",
-     "artists": [],
-     "dedupe_key": "真的没有一个人要吗",
-     "prev_rank": 25,
-     "rank_delta": 20,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 17,
-     "days_on_board": 9,
-     "song_path": "/song/%E7%9C%9F%E7%9A%84%E6%B2%A1%E6%9C%89%E4%B8%80%E4%B8%AA%E4%BA%BA%E8%A6%81%E5%90%97",
-     "url": "https://www.douyin.com/music/7716973959993477939"
-    },
-    {
-     "rank": 6,
      "title": "祝福你的冬至有暖暖的爱",
      "artists": [],
      "dedupe_key": "祝福你的冬至有暖暖的爱",
      "prev_rank": 5,
-     "rank_delta": -1,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23166,12 +23149,12 @@
      "url": "https://www.douyin.com/music/7720460597271989034"
     },
     {
-     "rank": 7,
+     "rank": 6,
      "title": "冬至的第一条祝福我想送给你",
      "artists": [],
      "dedupe_key": "冬至的第一条祝福我想送给你",
-     "prev_rank": 4,
-     "rank_delta": -3,
+     "prev_rank": 6,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23183,46 +23166,12 @@
      "url": "https://www.douyin.com/music/7721187251157273370"
     },
     {
-     "rank": 8,
-     "title": "你不买别摸我的霉豆腐",
-     "artists": [],
-     "dedupe_key": "你不买别摸我的霉豆腐",
-     "prev_rank": 6,
-     "rank_delta": -2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E4%BD%A0%E4%B8%8D%E4%B9%B0%E5%88%AB%E6%91%B8%E6%88%91%E7%9A%84%E9%9C%89%E8%B1%86%E8%85%90",
-     "url": "https://www.douyin.com/music/7602191554836531995"
-    },
-    {
-     "rank": 9,
-     "title": "全民进入大回忆时代",
-     "artists": [],
-     "dedupe_key": "全民进入大回忆时代",
-     "prev_rank": 9,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E5%85%A8%E6%B0%91%E8%BF%9B%E5%85%A5%E5%A4%A7%E5%9B%9E%E5%BF%86%E6%97%B6%E4%BB%A3",
-     "url": "https://www.douyin.com/music/7719558358709422891"
-    },
-    {
-     "rank": 10,
+     "rank": 7,
      "title": "跨年夜神图就这样美美预制",
      "artists": [],
      "dedupe_key": "跨年夜神图就这样美美预制",
-     "prev_rank": 8,
-     "rank_delta": -2,
+     "prev_rank": 11,
+     "rank_delta": 4,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23234,12 +23183,63 @@
      "url": "https://www.douyin.com/music/7612891489840204586"
     },
     {
+     "rank": 8,
+     "title": "2026年最燃闪身步",
+     "artists": [],
+     "dedupe_key": "2026年最燃闪身步",
+     "prev_rank": 7,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/2026%E5%B9%B4%E6%9C%80%E7%87%83%E9%97%AA%E8%BA%AB%E6%AD%A5",
+     "url": "https://www.douyin.com/music/7722070702024477480"
+    },
+    {
+     "rank": 9,
+     "title": "你不买别摸我的霉豆腐",
+     "artists": [],
+     "dedupe_key": "你不买别摸我的霉豆腐",
+     "prev_rank": 8,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E4%BD%A0%E4%B8%8D%E4%B9%B0%E5%88%AB%E6%91%B8%E6%88%91%E7%9A%84%E9%9C%89%E8%B1%86%E8%85%90",
+     "url": "https://www.douyin.com/music/7602191554836531995"
+    },
+    {
+     "rank": 10,
+     "title": "全民进入大回忆时代",
+     "artists": [],
+     "dedupe_key": "全民进入大回忆时代",
+     "prev_rank": 9,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E5%85%A8%E6%B0%91%E8%BF%9B%E5%85%A5%E5%A4%A7%E5%9B%9E%E5%BF%86%E6%97%B6%E4%BB%A3",
+     "url": "https://www.douyin.com/music/7719558358709422891"
+    },
+    {
      "rank": 11,
      "title": "跳错埃及舞的人模仿挑战",
      "artists": [],
      "dedupe_key": "跳错埃及舞的人模仿挑战",
-     "prev_rank": 13,
-     "rank_delta": 2,
+     "prev_rank": 10,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23252,28 +23252,11 @@
     },
     {
      "rank": 12,
-     "title": "跟午餐肉小姐学取名",
-     "artists": [],
-     "dedupe_key": "跟午餐肉小姐学取名",
-     "prev_rank": 10,
-     "rank_delta": -2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E8%B7%9F%E5%8D%88%E9%A4%90%E8%82%89%E5%B0%8F%E5%A7%90%E5%AD%A6%E5%8F%96%E5%90%8D",
-     "url": "https://www.douyin.com/music/7659960977063971611"
-    },
-    {
-     "rank": 13,
      "title": "我给喜羊羊与灰太狼做了新春视频",
      "artists": [],
      "dedupe_key": "我给喜羊羊与灰太狼做了新春视频",
      "prev_rank": 12,
-     "rank_delta": -1,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23285,12 +23268,29 @@
      "url": "https://www.douyin.com/music/7681181922628634675"
     },
     {
+     "rank": 13,
+     "title": "跟午餐肉小姐学取名",
+     "artists": [],
+     "dedupe_key": "跟午餐肉小姐学取名",
+     "prev_rank": 13,
+     "rank_delta": 0,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E8%B7%9F%E5%8D%88%E9%A4%90%E8%82%89%E5%B0%8F%E5%A7%90%E5%AD%A6%E5%8F%96%E5%90%8D",
+     "url": "https://www.douyin.com/music/7659960977063971611"
+    },
+    {
      "rank": 14,
      "title": "黑板拍照流水线轻松搞定",
      "artists": [],
      "dedupe_key": "黑板拍照流水线轻松搞定",
-     "prev_rank": 11,
-     "rank_delta": -3,
+     "prev_rank": 14,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23306,8 +23306,8 @@
      "title": "倒酒满分就差最后这几滴",
      "artists": [],
      "dedupe_key": "倒酒满分就差最后这几滴",
-     "prev_rank": 14,
-     "rank_delta": -1,
+     "prev_rank": 16,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23320,11 +23320,28 @@
     },
     {
      "rank": 16,
+     "title": "冬至小福娃萌翻全场",
+     "artists": [],
+     "dedupe_key": "冬至小福娃萌翻全场",
+     "prev_rank": 21,
+     "rank_delta": 5,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E5%86%AC%E8%87%B3%E5%B0%8F%E7%A6%8F%E5%A8%83%E8%90%8C%E7%BF%BB%E5%85%A8%E5%9C%BA",
+     "url": "https://www.douyin.com/music/7720866121456913161"
+    },
+    {
+     "rank": 17,
      "title": "挑战镭射眼高燃时刻",
      "artists": [],
      "dedupe_key": "挑战镭射眼高燃时刻",
      "prev_rank": 15,
-     "rank_delta": -1,
+     "rank_delta": -2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23336,11 +23353,11 @@
      "url": "https://www.douyin.com/music/7711551753623178003"
     },
     {
-     "rank": 17,
+     "rank": 18,
      "title": "萌娃360度分身秀",
      "artists": [],
      "dedupe_key": "萌娃360度分身秀",
-     "prev_rank": 16,
+     "prev_rank": 17,
      "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
@@ -23353,11 +23370,11 @@
      "url": "https://www.douyin.com/music/7720474025350023971"
     },
     {
-     "rank": 18,
+     "rank": 19,
      "title": "又到了卖霉豆腐的季节",
      "artists": [],
      "dedupe_key": "又到了卖霉豆腐的季节",
-     "prev_rank": 17,
+     "prev_rank": 18,
      "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
@@ -23370,11 +23387,11 @@
      "url": "https://www.douyin.com/music/7720939497734605595"
     },
     {
-     "rank": 19,
+     "rank": 20,
      "title": "冬至这饺子我算吃明白了",
      "artists": [],
      "dedupe_key": "冬至这饺子我算吃明白了",
-     "prev_rank": 18,
+     "prev_rank": 19,
      "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
@@ -23385,23 +23402,6 @@
      "days_on_board": 1,
      "song_path": "/song/%E5%86%AC%E8%87%B3%E8%BF%99%E9%A5%BA%E5%AD%90%E6%88%91%E7%AE%97%E5%90%83%E6%98%8E%E7%99%BD%E4%BA%86",
      "url": "https://www.douyin.com/music/7721269942242347817"
-    },
-    {
-     "rank": 20,
-     "title": "冬至小福娃萌翻全场",
-     "artists": [],
-     "dedupe_key": "冬至小福娃萌翻全场",
-     "prev_rank": 19,
-     "rank_delta": -1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E5%86%AC%E8%87%B3%E5%B0%8F%E7%A6%8F%E5%A8%83%E8%90%8C%E7%BF%BB%E5%85%A8%E5%9C%BA",
-     "url": "https://www.douyin.com/music/7720866121456913161"
     },
     {
      "rank": 21,
@@ -23422,26 +23422,10 @@
     },
     {
      "rank": 22,
-     "title": "我的冬至plog",
-     "artists": [],
-     "dedupe_key": "我的冬至plog",
-     "prev_rank": null,
-     "rank_delta": null,
-     "is_new": true,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E6%88%91%E7%9A%84%E5%86%AC%E8%87%B3plog"
-    },
-    {
-     "rank": 23,
      "title": "萌宠你为何眼泪汪汪的",
      "artists": [],
      "dedupe_key": "萌宠你为何眼泪汪汪的",
-     "prev_rank": 23,
+     "prev_rank": 22,
      "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
@@ -23454,12 +23438,29 @@
      "url": "https://www.douyin.com/music/7720742847405706047"
     },
     {
+     "rank": 23,
+     "title": "我的耳朵能在金店上班吗",
+     "artists": [],
+     "dedupe_key": "我的耳朵能在金店上班吗",
+     "prev_rank": 24,
+     "rank_delta": 1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E6%88%91%E7%9A%84%E8%80%B3%E6%9C%B5%E8%83%BD%E5%9C%A8%E9%87%91%E5%BA%97%E4%B8%8A%E7%8F%AD%E5%90%97",
+     "url": "https://www.douyin.com/music/7720194965833403187"
+    },
+    {
      "rank": 24,
      "title": "月亮船一响谁的童年DNA动了",
      "artists": [],
      "dedupe_key": "月亮船一响谁的童年dna动了",
-     "prev_rank": 21,
-     "rank_delta": -3,
+     "prev_rank": 25,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23472,11 +23473,11 @@
     },
     {
      "rank": 25,
-     "title": "我的耳朵能在金店上班吗",
+     "title": "我的冬至plog",
      "artists": [],
-     "dedupe_key": "我的耳朵能在金店上班吗",
-     "prev_rank": 22,
-     "rank_delta": -3,
+     "dedupe_key": "我的冬至plog",
+     "prev_rank": 23,
+     "rank_delta": -2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23484,50 +23485,33 @@
      ],
      "streak": 3,
      "days_on_board": 2,
-     "song_path": "/song/%E6%88%91%E7%9A%84%E8%80%B3%E6%9C%B5%E8%83%BD%E5%9C%A8%E9%87%91%E5%BA%97%E4%B8%8A%E7%8F%AD%E5%90%97",
-     "url": "https://www.douyin.com/music/7720194965833403187"
+     "song_path": "/song/%E6%88%91%E7%9A%84%E5%86%AC%E8%87%B3plog",
+     "url": "https://www.douyin.com/music/7338674321616948005"
     },
     {
      "rank": 26,
-     "title": "mejalo双人舞太甜了",
+     "title": "我画的过山车你敢坐吗",
      "artists": [],
-     "dedupe_key": "mejalo双人舞太甜了",
-     "prev_rank": null,
-     "rank_delta": null,
-     "is_new": true,
+     "dedupe_key": "我画的过山车你敢坐吗",
+     "prev_rank": 27,
+     "rank_delta": 1,
+     "is_new": false,
      "platform_count": 1,
      "platforms": [
       "douyin"
      ],
      "streak": 1,
      "days_on_board": 1,
-     "song_path": "/song/mejalo%E5%8F%8C%E4%BA%BA%E8%88%9E%E5%A4%AA%E7%94%9C%E4%BA%86",
-     "url": "https://www.douyin.com/music/7715771789615696655"
+     "song_path": "/song/%E6%88%91%E7%94%BB%E7%9A%84%E8%BF%87%E5%B1%B1%E8%BD%A6%E4%BD%A0%E6%95%A2%E5%9D%90%E5%90%97",
+     "url": "https://www.douyin.com/music/7720982806901394195"
     },
     {
      "rank": 27,
-     "title": "我的手艺能开理发店吗",
-     "artists": [],
-     "dedupe_key": "我的手艺能开理发店吗",
-     "prev_rank": null,
-     "rank_delta": null,
-     "is_new": true,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E6%88%91%E7%9A%84%E6%89%8B%E8%89%BA%E8%83%BD%E5%BC%80%E7%90%86%E5%8F%91%E5%BA%97%E5%90%97",
-     "url": "https://www.douyin.com/music/7720964841577859903"
-    },
-    {
-     "rank": 28,
      "title": "你问西湖水偷走她的几分美",
      "artists": [],
      "dedupe_key": "你问西湖水偷走她的几分美",
-     "prev_rank": 27,
-     "rank_delta": -1,
+     "prev_rank": 33,
+     "rank_delta": 6,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23539,12 +23523,63 @@
      "url": "https://www.douyin.com/music/7719419620310223643"
     },
     {
+     "rank": 28,
+     "title": "我的手艺能开理发店吗",
+     "artists": [],
+     "dedupe_key": "我的手艺能开理发店吗",
+     "prev_rank": 26,
+     "rank_delta": -2,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E6%88%91%E7%9A%84%E6%89%8B%E8%89%BA%E8%83%BD%E5%BC%80%E7%90%86%E5%8F%91%E5%BA%97%E5%90%97",
+     "url": "https://www.douyin.com/music/7720964841577859903"
+    },
+    {
      "rank": 29,
+     "title": "mejalo双人舞太甜了",
+     "artists": [],
+     "dedupe_key": "mejalo双人舞太甜了",
+     "prev_rank": 28,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/mejalo%E5%8F%8C%E4%BA%BA%E8%88%9E%E5%A4%AA%E7%94%9C%E4%BA%86",
+     "url": "https://www.douyin.com/music/7715771789615696655"
+    },
+    {
+     "rank": 30,
+     "title": "真的没有一个人要吗",
+     "artists": [],
+     "dedupe_key": "真的没有一个人要吗",
+     "prev_rank": 30,
+     "rank_delta": 0,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 17,
+     "days_on_board": 9,
+     "song_path": "/song/%E7%9C%9F%E7%9A%84%E6%B2%A1%E6%9C%89%E4%B8%80%E4%B8%AA%E4%BA%BA%E8%A6%81%E5%90%97",
+     "url": "https://www.douyin.com/music/7716973959993477939"
+    },
+    {
+     "rank": 31,
      "title": "新年将至手势舞",
      "artists": [],
      "dedupe_key": "新年将至手势舞",
-     "prev_rank": 26,
-     "rank_delta": -3,
+     "prev_rank": 31,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23556,46 +23591,12 @@
      "url": "https://www.douyin.com/music/7720846555314359090"
     },
     {
-     "rank": 30,
-     "title": "在百年以后想回忆的是什么",
-     "artists": [],
-     "dedupe_key": "在百年以后想回忆的是什么",
-     "prev_rank": 28,
-     "rank_delta": -2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 5,
-     "days_on_board": 3,
-     "song_path": "/song/%E5%9C%A8%E7%99%BE%E5%B9%B4%E4%BB%A5%E5%90%8E%E6%83%B3%E5%9B%9E%E5%BF%86%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88",
-     "url": "https://www.douyin.com/music/7718726245910989619"
-    },
-    {
-     "rank": 31,
-     "title": "剑出鞘恩怨了谁笑",
-     "artists": [],
-     "dedupe_key": "剑出鞘恩怨了谁笑",
-     "prev_rank": 29,
-     "rank_delta": -2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 7,
-     "days_on_board": 4,
-     "song_path": "/song/%E5%89%91%E5%87%BA%E9%9E%98%E6%81%A9%E6%80%A8%E4%BA%86%E8%B0%81%E7%AC%91",
-     "url": "https://www.douyin.com/music/7719221610414508841"
-    },
-    {
      "rank": 32,
      "title": "请你抱着我抱着我什么话都别说",
      "artists": [],
      "dedupe_key": "请你抱着我抱着我什么话都别说",
-     "prev_rank": 30,
-     "rank_delta": -2,
+     "prev_rank": 34,
+     "rank_delta": 2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23608,11 +23609,62 @@
     },
     {
      "rank": 33,
+     "title": "在百年以后想回忆的是什么",
+     "artists": [],
+     "dedupe_key": "在百年以后想回忆的是什么",
+     "prev_rank": 32,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 5,
+     "days_on_board": 3,
+     "song_path": "/song/%E5%9C%A8%E7%99%BE%E5%B9%B4%E4%BB%A5%E5%90%8E%E6%83%B3%E5%9B%9E%E5%BF%86%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88",
+     "url": "https://www.douyin.com/music/7718726245910989619"
+    },
+    {
+     "rank": 34,
+     "title": "剑出鞘恩怨了谁笑",
+     "artists": [],
+     "dedupe_key": "剑出鞘恩怨了谁笑",
+     "prev_rank": 35,
+     "rank_delta": 1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 7,
+     "days_on_board": 4,
+     "song_path": "/song/%E5%89%91%E5%87%BA%E9%9E%98%E6%81%A9%E6%80%A8%E4%BA%86%E8%B0%81%E7%AC%91",
+     "url": "https://www.douyin.com/music/7719221610414508841"
+    },
+    {
+     "rank": 35,
+     "title": "我曾想一路的往上高飞",
+     "artists": [],
+     "dedupe_key": "我曾想一路的往上高飞",
+     "prev_rank": 37,
+     "rank_delta": 2,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E6%88%91%E6%9B%BE%E6%83%B3%E4%B8%80%E8%B7%AF%E7%9A%84%E5%BE%80%E4%B8%8A%E9%AB%98%E9%A3%9E",
+     "url": "https://www.douyin.com/music/7720278748846738217"
+    },
+    {
+     "rank": 36,
      "title": "王甜心版要抱抱二创",
      "artists": [],
      "dedupe_key": "王甜心版要抱抱二创",
-     "prev_rank": 31,
-     "rank_delta": -2,
+     "prev_rank": 36,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23624,46 +23676,12 @@
      "url": "https://www.douyin.com/music/7718015153236740918"
     },
     {
-     "rank": 34,
-     "title": "我曾想一路的往上高飞",
-     "artists": [],
-     "dedupe_key": "我曾想一路的往上高飞",
-     "prev_rank": null,
-     "rank_delta": null,
-     "is_new": true,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E6%88%91%E6%9B%BE%E6%83%B3%E4%B8%80%E8%B7%AF%E7%9A%84%E5%BE%80%E4%B8%8A%E9%AB%98%E9%A3%9E",
-     "url": "https://www.douyin.com/music/7720278748846738217"
-    },
-    {
-     "rank": 35,
-     "title": "冬至好运来手势舞",
-     "artists": [],
-     "dedupe_key": "冬至好运来手势舞",
-     "prev_rank": 32,
-     "rank_delta": -3,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E5%86%AC%E8%87%B3%E5%A5%BD%E8%BF%90%E6%9D%A5%E6%89%8B%E5%8A%BF%E8%88%9E",
-     "url": "https://www.douyin.com/music/7720806075741719346"
-    },
-    {
-     "rank": 36,
+     "rank": 37,
      "title": "脆皮捏捏你最想捏哪款",
      "artists": [],
      "dedupe_key": "脆皮捏捏你最想捏哪款",
-     "prev_rank": 34,
-     "rank_delta": -2,
+     "prev_rank": 38,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23675,12 +23693,29 @@
      "url": "https://www.douyin.com/music/7720997360649849636"
     },
     {
-     "rank": 37,
-     "title": "让风告诉你手势舞",
+     "rank": 38,
+     "title": "冬至好运来手势舞",
      "artists": [],
-     "dedupe_key": "让风告诉你手势舞",
-     "prev_rank": 33,
-     "rank_delta": -4,
+     "dedupe_key": "冬至好运来手势舞",
+     "prev_rank": 39,
+     "rank_delta": 1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E5%86%AC%E8%87%B3%E5%A5%BD%E8%BF%90%E6%9D%A5%E6%89%8B%E5%8A%BF%E8%88%9E",
+     "url": "https://www.douyin.com/music/7720806075741719346"
+    },
+    {
+     "rank": 39,
+     "title": "当你的发丝微乱有阵风吹过",
+     "artists": [],
+     "dedupe_key": "当你的发丝微乱有阵风吹过",
+     "prev_rank": 41,
+     "rank_delta": 2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23688,33 +23723,16 @@
      ],
      "streak": 7,
      "days_on_board": 4,
-     "song_path": "/song/%E8%AE%A9%E9%A3%8E%E5%91%8A%E8%AF%89%E4%BD%A0%E6%89%8B%E5%8A%BF%E8%88%9E",
-     "url": "https://www.douyin.com/music/7717277320613645097"
-    },
-    {
-     "rank": 38,
-     "title": "当你的发丝微乱有阵风吹过",
-     "artists": [],
-     "dedupe_key": "当你的发丝微乱有阵风吹过",
-     "prev_rank": 33,
-     "rank_delta": -5,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
      "song_path": "/song/%E5%BD%93%E4%BD%A0%E7%9A%84%E5%8F%91%E4%B8%9D%E5%BE%AE%E4%B9%B1%E6%9C%89%E9%98%B5%E9%A3%8E%E5%90%B9%E8%BF%87",
      "url": "https://www.douyin.com/music/7717277320613645097"
     },
     {
-     "rank": 39,
+     "rank": 40,
      "title": "老师老师怎么学习才能提高成绩",
      "artists": [],
      "dedupe_key": "老师老师怎么学习才能提高成绩",
-     "prev_rank": 36,
-     "rank_delta": -3,
+     "prev_rank": 40,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23726,12 +23744,12 @@
      "url": "https://www.douyin.com/music/7718030026100312874"
     },
     {
-     "rank": 40,
+     "rank": 41,
      "title": "又给您添麻烦了",
      "artists": [],
      "dedupe_key": "又给您添麻烦了",
-     "prev_rank": 38,
-     "rank_delta": -2,
+     "prev_rank": 42,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23743,29 +23761,12 @@
      "url": "https://www.douyin.com/music/7709880742456625947"
     },
     {
-     "rank": 41,
-     "title": "我会陪你到下个世纪",
-     "artists": [],
-     "dedupe_key": "我会陪你到下个世纪",
-     "prev_rank": 41,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E6%88%91%E4%BC%9A%E9%99%AA%E4%BD%A0%E5%88%B0%E4%B8%8B%E4%B8%AA%E4%B8%96%E7%BA%AA",
-     "url": "https://www.douyin.com/music/7717714881088211739"
-    },
-    {
      "rank": 42,
-     "title": "白日梦醒手势舞",
+     "title": "让风告诉你手势舞",
      "artists": [],
-     "dedupe_key": "白日梦醒手势舞",
-     "prev_rank": 40,
-     "rank_delta": -2,
+     "dedupe_key": "让风告诉你手势舞",
+     "prev_rank": 41,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23773,16 +23774,16 @@
      ],
      "streak": 1,
      "days_on_board": 1,
-     "song_path": "/song/%E7%99%BD%E6%97%A5%E6%A2%A6%E9%86%92%E6%89%8B%E5%8A%BF%E8%88%9E",
-     "url": "https://www.douyin.com/music/7719840793669765939"
+     "song_path": "/song/%E8%AE%A9%E9%A3%8E%E5%91%8A%E8%AF%89%E4%BD%A0%E6%89%8B%E5%8A%BF%E8%88%9E",
+     "url": "https://www.douyin.com/music/7717277320613645097"
     },
     {
      "rank": 43,
      "title": "千万不要把我甩在你身后边",
      "artists": [],
      "dedupe_key": "千万不要把我甩在你身后边",
-     "prev_rank": 46,
-     "rank_delta": 3,
+     "prev_rank": 45,
+     "rank_delta": 2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23795,10 +23796,27 @@
     },
     {
      "rank": 44,
-     "title": "和闺蜜拍高质对口型",
+     "title": "白日梦醒手势舞",
      "artists": [],
-     "dedupe_key": "和闺蜜拍高质对口型",
-     "prev_rank": 43,
+     "dedupe_key": "白日梦醒手势舞",
+     "prev_rank": 46,
+     "rank_delta": 2,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E7%99%BD%E6%97%A5%E6%A2%A6%E9%86%92%E6%89%8B%E5%8A%BF%E8%88%9E",
+     "url": "https://www.douyin.com/music/7719840793669765939"
+    },
+    {
+     "rank": 45,
+     "title": "我会陪你到下个世纪",
+     "artists": [],
+     "dedupe_key": "我会陪你到下个世纪",
+     "prev_rank": 44,
      "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
@@ -23807,16 +23825,16 @@
      ],
      "streak": 3,
      "days_on_board": 2,
-     "song_path": "/song/%E5%92%8C%E9%97%BA%E8%9C%9C%E6%8B%8D%E9%AB%98%E8%B4%A8%E5%AF%B9%E5%8F%A3%E5%9E%8B",
-     "url": "https://www.douyin.com/music/7720943787991665446"
+     "song_path": "/song/%E6%88%91%E4%BC%9A%E9%99%AA%E4%BD%A0%E5%88%B0%E4%B8%8B%E4%B8%AA%E4%B8%96%E7%BA%AA",
+     "url": "https://www.douyin.com/music/7717714881088211739"
     },
     {
-     "rank": 45,
+     "rank": 46,
      "title": "赤伶游京古风DJ混音",
      "artists": [],
      "dedupe_key": "赤伶游京古风dj混音",
-     "prev_rank": 39,
-     "rank_delta": -6,
+     "prev_rank": 47,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23828,29 +23846,12 @@
      "url": "https://www.douyin.com/music/7721546829347113782"
     },
     {
-     "rank": 46,
+     "rank": 47,
      "title": "冬至之歌是时候出场了",
      "artists": [],
      "dedupe_key": "冬至之歌是时候出场了",
-     "prev_rank": 45,
-     "rank_delta": -1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E5%86%AC%E8%87%B3%E4%B9%8B%E6%AD%8C%E6%98%AF%E6%97%B6%E5%80%99%E5%87%BA%E5%9C%BA%E4%BA%86",
-     "url": "https://www.douyin.com/music/7338674321616948005"
-    },
-    {
-     "rank": 47,
-     "title": "我想你想得睡不zhuo jio",
-     "artists": [],
-     "dedupe_key": "我想你想得睡不zhuojio",
-     "prev_rank": 42,
-     "rank_delta": -5,
+     "prev_rank": 23,
+     "rank_delta": -24,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -23858,45 +23859,11 @@
      ],
      "streak": 1,
      "days_on_board": 1,
-     "song_path": "/song/%E6%88%91%E6%83%B3%E4%BD%A0%E6%83%B3%E5%BE%97%E7%9D%A1%E4%B8%8Dzhuojio",
-     "url": "https://www.douyin.com/music/7644089819941865481"
+     "song_path": "/song/%E5%86%AC%E8%87%B3%E4%B9%8B%E6%AD%8C%E6%98%AF%E6%97%B6%E5%80%99%E5%87%BA%E5%9C%BA%E4%BA%86",
+     "url": "https://www.douyin.com/music/7338674321616948005"
     },
     {
      "rank": 48,
-     "title": "人生像一场无本戏",
-     "artists": [],
-     "dedupe_key": "人生像一场无本戏",
-     "prev_rank": 44,
-     "rank_delta": -4,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E4%BA%BA%E7%94%9F%E5%83%8F%E4%B8%80%E5%9C%BA%E6%97%A0%E6%9C%AC%E6%88%8F",
-     "url": "https://www.douyin.com/music/7716917631307483919"
-    },
-    {
-     "rank": 49,
-     "title": "No.9卡点舞挑战",
-     "artists": [],
-     "dedupe_key": "no9卡点舞挑战",
-     "prev_rank": 47,
-     "rank_delta": -2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "douyin"
-     ],
-     "streak": 5,
-     "days_on_board": 3,
-     "song_path": "/song/no9%E5%8D%A1%E7%82%B9%E8%88%9E%E6%8C%91%E6%88%98",
-     "url": "https://www.douyin.com/music/7719502714958285610"
-    },
-    {
-     "rank": 50,
      "title": "安安摇手势舞教程",
      "artists": [],
      "dedupe_key": "安安摇手势舞教程",
@@ -23911,6 +23878,40 @@
      "days_on_board": 2,
      "song_path": "/song/%E5%AE%89%E5%AE%89%E6%91%87%E6%89%8B%E5%8A%BF%E8%88%9E%E6%95%99%E7%A8%8B",
      "url": "https://www.douyin.com/music/7719831794400561983"
+    },
+    {
+     "rank": 49,
+     "title": "和闺蜜拍高质对口型",
+     "artists": [],
+     "dedupe_key": "和闺蜜拍高质对口型",
+     "prev_rank": 49,
+     "rank_delta": 0,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E5%92%8C%E9%97%BA%E8%9C%9C%E6%8B%8D%E9%AB%98%E8%B4%A8%E5%AF%B9%E5%8F%A3%E5%9E%8B",
+     "url": "https://www.douyin.com/music/7720943787991665446"
+    },
+    {
+     "rank": 50,
+     "title": "人生像一场无本戏",
+     "artists": [],
+     "dedupe_key": "人生像一场无本戏",
+     "prev_rank": 50,
+     "rank_delta": 0,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "douyin"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E4%BA%BA%E7%94%9F%E5%83%8F%E4%B8%80%E5%9C%BA%E6%97%A0%E6%9C%AC%E6%88%8F",
+     "url": "https://www.douyin.com/music/7716917631307483919"
     }
    ]
   },
@@ -23920,7 +23921,7 @@
    "name": "酷我音乐 酷我热歌榜",
    "board_name": "酷我热歌榜",
    "path": "/board/kuwo/kuwo-hot",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T11:35:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
@@ -25983,7 +25984,7 @@
    "name": "酷我音乐 酷我新歌榜",
    "board_name": "酷我新歌榜",
    "path": "/board/kuwo/kuwo-new",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T11:05:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
@@ -28037,7 +28038,7 @@
    "name": "酷我音乐 酷我飙升榜",
    "board_name": "酷我飙升榜",
    "path": "/board/kuwo/kuwo-rise",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T11:05:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
@@ -30059,7 +30060,7 @@
    "name": "汽水音乐 汽水热歌榜",
    "board_name": "汽水热歌榜",
    "path": "/board/qishui/qishui-hot",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T13:35:03+08:00",
    "total": 50,
    "cadence": "every_30_minutes",
@@ -31153,7 +31154,7 @@
    "name": "汽水音乐 汽水新歌榜",
    "board_name": "汽水新歌榜",
    "path": "/board/qishui/qishui-new",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T17:35:05+08:00",
    "total": 50,
    "cadence": "every_30_minutes",
@@ -32160,8 +32161,8 @@
    "name": "微博音乐 微博音乐榜",
    "board_name": "微博音乐榜",
    "path": "/board/weibo/weibo-hot",
-   "captured_at": "2026-12-22T18:35:05+08:00",
-   "compared_at": "2026-12-22T18:05:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
+   "compared_at": "2026-12-22T19:05:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
    "interval_minutes": 30,
@@ -32183,7 +32184,7 @@
      "streak": 21,
      "days_on_board": 11,
      "song_path": "/song/%E5%A5%87%E6%80%AA%E6%88%91%E6%80%8E%E4%B9%88%E5%B0%B1%E8%BF%99%E6%A0%B7%E4%BA%86",
-     "url": "https://m.weibo.cn/detail/5378984023951107"
+     "url": "https://m.weibo.cn/detail/5379009627555041"
     },
     {
      "rank": 2,
@@ -32225,15 +32226,15 @@
      "streak": 21,
      "days_on_board": 11,
      "song_path": "/song/%E8%BF%99%E6%98%AF%E4%B8%80%E7%A7%8D%E6%8A%98%E7%A3%A8",
-     "url": "https://m.weibo.cn/detail/5378991549842947"
+     "url": "https://m.weibo.cn/detail/5378995450547972"
     },
     {
      "rank": 4,
-     "title": "轻轻",
+     "title": "我们",
      "artists": [
-      "肖战"
+      "X玖少年团肖战DAYTOY"
      ],
-     "dedupe_key": "轻轻",
+     "dedupe_key": "我们",
      "prev_rank": 5,
      "rank_delta": 1,
      "is_new": false,
@@ -32243,16 +32244,16 @@
      ],
      "streak": 88,
      "days_on_board": 47,
-     "song_path": "/song/%E8%BD%BB%E8%BD%BB",
-     "url": "https://m.weibo.cn/detail/5378993002121035"
+     "song_path": "/song/%E6%88%91%E4%BB%AC",
+     "url": "https://m.weibo.cn/detail/5379008268865794"
     },
     {
      "rank": 5,
-     "title": "我们",
+     "title": "轻轻",
      "artists": [
-      "X玖少年团肖战DAYTOY"
+      "肖战"
      ],
-     "dedupe_key": "我们",
+     "dedupe_key": "轻轻",
      "prev_rank": 4,
      "rank_delta": -1,
      "is_new": false,
@@ -32262,8 +32263,8 @@
      ],
      "streak": 88,
      "days_on_board": 47,
-     "song_path": "/song/%E6%88%91%E4%BB%AC",
-     "url": "https://m.weibo.cn/detail/5378964706036969"
+     "song_path": "/song/%E8%BD%BB%E8%BD%BB",
+     "url": "https://m.weibo.cn/detail/5379008326796854"
     },
     {
      "rank": 6,
@@ -32282,7 +32283,7 @@
      "streak": 88,
      "days_on_board": 47,
      "song_path": "/song/%E5%BC%82%E6%83%B3%E5%A4%A9%E5%BC%80",
-     "url": "https://m.weibo.cn/detail/5378963595857266"
+     "url": "https://m.weibo.cn/detail/5379008293768757"
     },
     {
      "rank": 7,
@@ -32320,7 +32321,7 @@
      "streak": 35,
      "days_on_board": 18,
      "song_path": "/song/%E6%B0%B8%E6%81%92%E7%9A%84%E7%88%B1",
-     "url": "https://m.weibo.cn/detail/5378968832181896"
+     "url": "https://m.weibo.cn/detail/5378998873621909"
     },
     {
      "rank": 9,
@@ -32358,7 +32359,7 @@
      "streak": 13,
      "days_on_board": 7,
      "song_path": "/song/%E4%B8%8D%E8%A6%81%E5%9B%9E%E5%A4%B4",
-     "url": "https://m.weibo.cn/detail/5378963658771686"
+     "url": "https://m.weibo.cn/detail/5379008339903796"
     },
     {
      "rank": 11,
@@ -32367,8 +32368,8 @@
       "任嘉伦Allen"
      ],
      "dedupe_key": "月球俱乐部",
-     "prev_rank": 11,
-     "rank_delta": 0,
+     "prev_rank": 12,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32377,73 +32378,16 @@
      "streak": 3,
      "days_on_board": 2,
      "song_path": "/song/%E6%9C%88%E7%90%83%E4%BF%B1%E4%B9%90%E9%83%A8",
-     "url": "https://m.weibo.cn/detail/5378715274970636"
+     "url": "https://m.weibo.cn/detail/5378998886204839"
     },
     {
      "rank": 12,
-     "title": "我和我的祖国",
-     "artists": [
-      "肖战"
-     ],
-     "dedupe_key": "我和我的祖国",
-     "prev_rank": 12,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 39,
-     "days_on_board": 20,
-     "song_path": "/song/%E6%88%91%E5%92%8C%E6%88%91%E7%9A%84%E7%A5%96%E5%9B%BD",
-     "url": "https://m.weibo.cn/detail/5378936898850685"
-    },
-    {
-     "rank": 13,
-     "title": "Allez, aimez!",
-     "artists": [
-      "肖战"
-     ],
-     "dedupe_key": "allezaimez",
-     "prev_rank": 13,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 87,
-     "days_on_board": 46,
-     "song_path": "/song/allezaimez",
-     "url": "https://m.weibo.cn/detail/5378936847995200"
-    },
-    {
-     "rank": 14,
-     "title": "遥远的不是爱",
-     "artists": [
-      "肖战"
-     ],
-     "dedupe_key": "遥远的不是爱",
-     "prev_rank": 14,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 21,
-     "days_on_board": 11,
-     "song_path": "/song/%E9%81%A5%E8%BF%9C%E7%9A%84%E4%B8%8D%E6%98%AF%E7%88%B1",
-     "url": "https://m.weibo.cn/detail/5378936791893438"
-    },
-    {
-     "rank": 15,
      "title": "回声",
      "artists": [
       "曾沛慈"
      ],
      "dedupe_key": "回声",
-     "prev_rank": 16,
+     "prev_rank": 13,
      "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
@@ -32456,14 +32400,14 @@
      "url": "https://m.weibo.cn/detail/5378738520326392"
     },
     {
-     "rank": 16,
+     "rank": 13,
      "title": "灯塔",
      "artists": [
       "X玖少年团肖战DAYTOY"
      ],
      "dedupe_key": "灯塔",
-     "prev_rank": 15,
-     "rank_delta": -1,
+     "prev_rank": 14,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32472,7 +32416,64 @@
      "streak": 84,
      "days_on_board": 44,
      "song_path": "/song/%E7%81%AF%E5%A1%94",
-     "url": "https://m.weibo.cn/detail/5378963629148229"
+     "url": "https://m.weibo.cn/detail/5379008310807808"
+    },
+    {
+     "rank": 14,
+     "title": "我和我的祖国",
+     "artists": [
+      "肖战"
+     ],
+     "dedupe_key": "我和我的祖国",
+     "prev_rank": 11,
+     "rank_delta": -3,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 39,
+     "days_on_board": 20,
+     "song_path": "/song/%E6%88%91%E5%92%8C%E6%88%91%E7%9A%84%E7%A5%96%E5%9B%BD",
+     "url": "https://m.weibo.cn/detail/5378936898850685"
+    },
+    {
+     "rank": 15,
+     "title": "Allez, aimez!",
+     "artists": [
+      "肖战"
+     ],
+     "dedupe_key": "allezaimez",
+     "prev_rank": 17,
+     "rank_delta": 2,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 87,
+     "days_on_board": 46,
+     "song_path": "/song/allezaimez",
+     "url": "https://m.weibo.cn/detail/5378936847995200"
+    },
+    {
+     "rank": 16,
+     "title": "遥远的不是爱",
+     "artists": [
+      "肖战"
+     ],
+     "dedupe_key": "遥远的不是爱",
+     "prev_rank": 18,
+     "rank_delta": 2,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 21,
+     "days_on_board": 11,
+     "song_path": "/song/%E9%81%A5%E8%BF%9C%E7%9A%84%E4%B8%8D%E6%98%AF%E7%88%B1",
+     "url": "https://m.weibo.cn/detail/5378936791893438"
     },
     {
      "rank": 17,
@@ -32481,8 +32482,8 @@
       "时代少年团-丁程鑫"
      ],
      "dedupe_key": "人质宝贝",
-     "prev_rank": 17,
-     "rank_delta": 0,
+     "prev_rank": 15,
+     "rank_delta": -2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32495,32 +32496,13 @@
     },
     {
      "rank": 18,
-     "title": "壁上观",
-     "artists": [
-      "鞠婧祎"
-     ],
-     "dedupe_key": "壁上观",
-     "prev_rank": 18,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 23,
-     "days_on_board": 12,
-     "song_path": "/song/%E5%A3%81%E4%B8%8A%E8%A7%82",
-     "url": "https://m.weibo.cn/detail/5378736960570175"
-    },
-    {
-     "rank": 19,
      "title": "不必恳求",
      "artists": [
       "摩登兄弟刘宇宁"
      ],
      "dedupe_key": "不必恳求",
      "prev_rank": 19,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -32533,14 +32515,14 @@
      "url": "https://m.weibo.cn/detail/5378984372078080"
     },
     {
-     "rank": 20,
+     "rank": 19,
      "title": "憨",
      "artists": [
       "许飞"
      ],
      "dedupe_key": "憨",
      "prev_rank": 20,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32552,14 +32534,52 @@
      "url": "https://m.weibo.cn/detail/5378946129463637"
     },
     {
+     "rank": 20,
+     "title": "奇妙在身边",
+     "artists": [
+      "摩登兄弟刘宇宁宋雨琦"
+     ],
+     "dedupe_key": "奇妙在身边",
+     "prev_rank": 28,
+     "rank_delta": 8,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E5%A5%87%E5%A6%99%E5%9C%A8%E8%BA%AB%E8%BE%B9",
+     "url": "https://m.weibo.cn/detail/5379008353013372"
+    },
+    {
      "rank": 21,
+     "title": "壁上观",
+     "artists": [
+      "鞠婧祎"
+     ],
+     "dedupe_key": "壁上观",
+     "prev_rank": 16,
+     "rank_delta": -5,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 23,
+     "days_on_board": 12,
+     "song_path": "/song/%E5%A3%81%E4%B8%8A%E8%A7%82",
+     "url": "https://m.weibo.cn/detail/5378736960570175"
+    },
+    {
+     "rank": 22,
      "title": "每个春天我都会唱歌",
      "artists": [
       "许飞"
      ],
      "dedupe_key": "每个春天我都会唱歌",
      "prev_rank": 21,
-     "rank_delta": 0,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32571,44 +32591,23 @@
      "url": "https://m.weibo.cn/detail/5378954980493794"
     },
     {
-     "rank": 22,
-     "title": "华夏",
+     "rank": 23,
+     "title": "Sophie Ricky",
      "artists": [
-      "张云雷"
+      "王嘉尔"
      ],
-     "dedupe_key": "华夏",
+     "dedupe_key": "sophiericky",
      "prev_rank": 22,
-     "rank_delta": 0,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
       "weibo"
      ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E5%8D%8E%E5%A4%8F",
-     "url": "https://m.weibo.cn/detail/5378970679510362"
-    },
-    {
-     "rank": 23,
-     "title": "暖雪",
-     "artists": [
-      "李昊"
-     ],
-     "dedupe_key": "暖雪",
-     "prev_rank": 23,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 3,
-     "platforms": [
-      "qq",
-      "kuwo",
-      "weibo"
-     ],
-     "streak": 5,
-     "days_on_board": 3,
-     "song_path": "/song/%E6%9A%96%E9%9B%AA",
-     "url": "https://m.weibo.cn/detail/5378957672193783"
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/sophiericky",
+     "url": "https://m.weibo.cn/detail/5378998881488627"
     },
     {
      "rank": 24,
@@ -32617,8 +32616,8 @@
       "薛之谦"
      ],
      "dedupe_key": "农民与土地",
-     "prev_rank": 24,
-     "rank_delta": 0,
+     "prev_rank": 23,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -32637,8 +32636,8 @@
       "摩登兄弟刘宇宁"
      ],
      "dedupe_key": "归期雨抄",
-     "prev_rank": 25,
-     "rank_delta": 0,
+     "prev_rank": 24,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32656,8 +32655,8 @@
       "许飞"
      ],
      "dedupe_key": "给你",
-     "prev_rank": 26,
-     "rank_delta": 0,
+     "prev_rank": 25,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32675,8 +32674,8 @@
       "X玖少年团肖战DAYTOY"
      ],
      "dedupe_key": "漂流",
-     "prev_rank": 27,
-     "rank_delta": 0,
+     "prev_rank": 26,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32685,7 +32684,7 @@
      "streak": 88,
      "days_on_board": 47,
      "song_path": "/song/%E6%BC%82%E6%B5%81",
-     "url": "https://m.weibo.cn/detail/5378905781569839"
+     "url": "https://m.weibo.cn/detail/5379008361136720"
     },
     {
      "rank": 28,
@@ -32694,8 +32693,8 @@
       "言承旭"
      ],
      "dedupe_key": "失眠信",
-     "prev_rank": 28,
-     "rank_delta": 0,
+     "prev_rank": 27,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32708,13 +32707,34 @@
     },
     {
      "rank": 29,
-     "title": "Sophie Ricky",
+     "title": "暖雪",
      "artists": [
-      "王嘉尔"
+      "李昊"
      ],
-     "dedupe_key": "sophiericky",
+     "dedupe_key": "暖雪",
      "prev_rank": 29,
      "rank_delta": 0,
+     "is_new": false,
+     "platform_count": 3,
+     "platforms": [
+      "qq",
+      "kuwo",
+      "weibo"
+     ],
+     "streak": 5,
+     "days_on_board": 3,
+     "song_path": "/song/%E6%9A%96%E9%9B%AA",
+     "url": "https://m.weibo.cn/detail/5378957672193783"
+    },
+    {
+     "rank": 30,
+     "title": "不奉陪",
+     "artists": [
+      "华晨宇yu"
+     ],
+     "dedupe_key": "不奉陪",
+     "prev_rank": 42,
+     "rank_delta": 12,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32722,27 +32742,8 @@
      ],
      "streak": 1,
      "days_on_board": 1,
-     "song_path": "/song/sophiericky",
-     "url": "https://m.weibo.cn/detail/5378953968880318"
-    },
-    {
-     "rank": 30,
-     "title": "奇妙在身边",
-     "artists": [
-      "摩登兄弟刘宇宁宋雨琦"
-     ],
-     "dedupe_key": "奇妙在身边",
-     "prev_rank": 30,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E5%A5%87%E5%A6%99%E5%9C%A8%E8%BA%AB%E8%BE%B9",
-     "url": "https://m.weibo.cn/detail/5378986194240867"
+     "song_path": "/song/%E4%B8%8D%E5%A5%89%E9%99%AA",
+     "url": "https://m.weibo.cn/detail/5379002711934766"
     },
     {
      "rank": 31,
@@ -32751,8 +32752,8 @@
       "王嘉尔"
      ],
      "dedupe_key": "thankyou",
-     "prev_rank": 31,
-     "rank_delta": 0,
+     "prev_rank": 30,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32765,13 +32766,32 @@
     },
     {
      "rank": 32,
+     "title": "华夏",
+     "artists": [
+      "张云雷"
+     ],
+     "dedupe_key": "华夏",
+     "prev_rank": 31,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E5%8D%8E%E5%A4%8F",
+     "url": "https://m.weibo.cn/detail/5378970679510362"
+    },
+    {
+     "rank": 33,
      "title": "临时角色",
      "artists": [
       "摩登兄弟刘宇宁"
      ],
      "dedupe_key": "临时角色",
      "prev_rank": 32,
-     "rank_delta": 0,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32783,14 +32803,14 @@
      "url": "https://m.weibo.cn/detail/5378984627932315"
     },
     {
-     "rank": 33,
+     "rank": 34,
      "title": "闹天宫",
      "artists": [
       "张艺兴"
      ],
      "dedupe_key": "闹天宫",
      "prev_rank": 33,
-     "rank_delta": 0,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32802,33 +32822,14 @@
      "url": "https://m.weibo.cn/detail/5378979021194659"
     },
     {
-     "rank": 34,
-     "title": "斑马日记",
-     "artists": [
-      "陈立农"
-     ],
-     "dedupe_key": "斑马日记",
-     "prev_rank": 34,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 19,
-     "days_on_board": 10,
-     "song_path": "/song/%E6%96%91%E9%A9%AC%E6%97%A5%E8%AE%B0",
-     "url": "https://m.weibo.cn/detail/5378901813758312"
-    },
-    {
      "rank": 35,
      "title": "气势如虹",
      "artists": [
       "王一博"
      ],
      "dedupe_key": "气势如虹",
-     "prev_rank": 35,
-     "rank_delta": 0,
+     "prev_rank": 34,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32846,8 +32847,8 @@
       "摩登兄弟刘宇宁"
      ],
      "dedupe_key": "无明宙",
-     "prev_rank": 36,
-     "rank_delta": 0,
+     "prev_rank": 35,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32865,8 +32866,8 @@
       "王一博"
      ],
      "dedupe_key": "龙腾",
-     "prev_rank": 37,
-     "rank_delta": 0,
+     "prev_rank": 36,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32879,13 +32880,32 @@
     },
     {
      "rank": 38,
+     "title": "梦",
+     "artists": [
+      "时代少年团"
+     ],
+     "dedupe_key": "梦",
+     "prev_rank": 54,
+     "rank_delta": 16,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E6%A2%A6",
+     "url": "https://m.weibo.cn/detail/5379007319378263"
+    },
+    {
+     "rank": 39,
      "title": "RIDE OR DIE至死不渝",
      "artists": [
       "蔡徐坤"
      ],
      "dedupe_key": "rideordie至死不渝",
-     "prev_rank": 38,
-     "rank_delta": 0,
+     "prev_rank": 56,
+     "rank_delta": 17,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32894,17 +32914,17 @@
      "streak": 5,
      "days_on_board": 3,
      "song_path": "/song/rideordie%E8%87%B3%E6%AD%BB%E4%B8%8D%E6%B8%9D",
-     "url": "https://m.weibo.cn/detail/5378966883926068"
+     "url": "https://m.weibo.cn/detail/5379005253422026"
     },
     {
-     "rank": 39,
+     "rank": 40,
      "title": "跃",
      "artists": [
       "薛之谦"
      ],
      "dedupe_key": "跃",
-     "prev_rank": 39,
-     "rank_delta": 0,
+     "prev_rank": 37,
+     "rank_delta": -3,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -32916,14 +32936,14 @@
      "url": "https://m.weibo.cn/detail/5378951415595686"
     },
     {
-     "rank": 40,
+     "rank": 41,
      "title": "下一场雪",
      "artists": [
       "李昊"
      ],
      "dedupe_key": "下一场雪",
-     "prev_rank": 40,
-     "rank_delta": 0,
+     "prev_rank": 38,
+     "rank_delta": -3,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -32938,42 +32958,23 @@
      "url": "https://m.weibo.cn/detail/5378728840397573"
     },
     {
-     "rank": 41,
-     "title": "无名氏",
-     "artists": [
-      "时代少年团-张真源"
-     ],
-     "dedupe_key": "无名氏",
-     "prev_rank": 41,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 9,
-     "days_on_board": 5,
-     "song_path": "/song/%E6%97%A0%E5%90%8D%E6%B0%8F",
-     "url": "https://m.weibo.cn/detail/5378703171261297"
-    },
-    {
      "rank": 42,
-     "title": "无趣生活指南",
+     "title": "沦陷",
      "artists": [
-      "时代少年团-宋亚轩"
+      "任嘉伦Allen"
      ],
-     "dedupe_key": "无趣生活指南",
-     "prev_rank": 86,
-     "rank_delta": 44,
+     "dedupe_key": "沦陷",
+     "prev_rank": 41,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
       "weibo"
      ],
-     "streak": 15,
-     "days_on_board": 8,
-     "song_path": "/song/%E6%97%A0%E8%B6%A3%E7%94%9F%E6%B4%BB%E6%8C%87%E5%8D%97",
-     "url": "https://m.weibo.cn/detail/5378990236763942"
+     "streak": 27,
+     "days_on_board": 14,
+     "song_path": "/song/%E6%B2%A6%E9%99%B7",
+     "url": "https://m.weibo.cn/detail/5378998910845788"
     },
     {
      "rank": 43,
@@ -32982,8 +32983,8 @@
       "摩登兄弟刘宇宁"
      ],
      "dedupe_key": "如果我拥有一座花园",
-     "prev_rank": 42,
-     "rank_delta": -1,
+     "prev_rank": 44,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33001,8 +33002,8 @@
       "魏晨"
      ],
      "dedupe_key": "无梦镇",
-     "prev_rank": 43,
-     "rank_delta": -1,
+     "prev_rank": 45,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33020,8 +33021,8 @@
       "时代少年团-严浩翔"
      ],
      "dedupe_key": "冬眠",
-     "prev_rank": 44,
-     "rank_delta": -1,
+     "prev_rank": 46,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33034,32 +33035,13 @@
     },
     {
      "rank": 46,
-     "title": "紫钗缘",
-     "artists": [
-      "张云雷"
-     ],
-     "dedupe_key": "紫钗缘",
-     "prev_rank": 45,
-     "rank_delta": -1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E7%B4%AB%E9%92%97%E7%BC%98",
-     "url": "https://m.weibo.cn/detail/5378823463371628"
-    },
-    {
-     "rank": 47,
      "title": "迢迢",
      "artists": [
       "张云雷"
      ],
      "dedupe_key": "迢迢",
-     "prev_rank": 46,
-     "rank_delta": -1,
+     "prev_rank": 47,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33071,14 +33053,14 @@
      "url": "https://m.weibo.cn/detail/5378823396786847"
     },
     {
-     "rank": 48,
+     "rank": 47,
      "title": "下一页",
      "artists": [
       "梓渝"
      ],
      "dedupe_key": "下一页",
-     "prev_rank": 47,
-     "rank_delta": -1,
+     "prev_rank": 48,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33090,14 +33072,14 @@
      "url": "https://m.weibo.cn/detail/5378747335181487"
     },
     {
-     "rank": 49,
+     "rank": 48,
      "title": "No More Tomorrow",
      "artists": [
       "时代少年团-严浩翔"
      ],
      "dedupe_key": "nomoretomorrow",
-     "prev_rank": 48,
-     "rank_delta": -1,
+     "prev_rank": 49,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33109,33 +33091,33 @@
      "url": "https://m.weibo.cn/detail/5378727581060931"
     },
     {
-     "rank": 50,
-     "title": "还痛吗",
+     "rank": 49,
+     "title": "你",
      "artists": [
-      "宋雨琦"
+      "黄丽玲"
      ],
-     "dedupe_key": "还痛吗",
-     "prev_rank": 49,
-     "rank_delta": -1,
+     "dedupe_key": "你",
+     "prev_rank": 40,
+     "rank_delta": -9,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
       "weibo"
      ],
-     "streak": 17,
-     "days_on_board": 9,
-     "song_path": "/song/%E8%BF%98%E7%97%9B%E5%90%97",
-     "url": "https://m.weibo.cn/detail/5378686753703490"
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E4%BD%A0",
+     "url": "https://m.weibo.cn/detail/5379006347874298"
     },
     {
-     "rank": 51,
+     "rank": 50,
      "title": "慢半拍",
      "artists": [
       "侯明昊Neo"
      ],
      "dedupe_key": "慢半拍",
      "prev_rank": 50,
-     "rank_delta": -1,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33147,14 +33129,14 @@
      "url": "https://m.weibo.cn/detail/5378980393520235"
     },
     {
-     "rank": 52,
+     "rank": 51,
      "title": "追月光",
      "artists": [
       "张云雷"
      ],
      "dedupe_key": "追月光",
      "prev_rank": 51,
-     "rank_delta": -1,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33166,14 +33148,14 @@
      "url": "https://m.weibo.cn/detail/5378824911192841"
     },
     {
-     "rank": 53,
+     "rank": 52,
      "title": "房间里的大象",
      "artists": [
       "杨丞琳"
      ],
      "dedupe_key": "房间里的大象",
      "prev_rank": 52,
-     "rank_delta": -1,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33185,14 +33167,14 @@
      "url": "https://m.weibo.cn/detail/5378957882425691"
     },
     {
-     "rank": 54,
+     "rank": 53,
      "title": "蜉蝣",
      "artists": [
       "时代少年团队长-马嘉祺"
      ],
      "dedupe_key": "蜉蝣",
      "prev_rank": 53,
-     "rank_delta": -1,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33204,33 +33186,14 @@
      "url": "https://m.weibo.cn/detail/5378874332152551"
     },
     {
-     "rank": 55,
-     "title": "梦",
-     "artists": [
-      "时代少年团"
-     ],
-     "dedupe_key": "梦",
-     "prev_rank": 54,
-     "rank_delta": -1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E6%A2%A6",
-     "url": "https://m.weibo.cn/detail/5378974251484127"
-    },
-    {
-     "rank": 56,
+     "rank": 54,
      "title": "窗外",
      "artists": [
       "陈昊宇"
      ],
      "dedupe_key": "窗外",
      "prev_rank": 55,
-     "rank_delta": -1,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33242,14 +33205,14 @@
      "url": "https://m.weibo.cn/detail/5378971707377274"
     },
     {
-     "rank": 57,
+     "rank": 55,
      "title": "玻璃",
      "artists": [
       "AK刘彰"
      ],
      "dedupe_key": "玻璃",
-     "prev_rank": 56,
-     "rank_delta": -1,
+     "prev_rank": 57,
+     "rank_delta": 2,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -33264,14 +33227,14 @@
      "url": "https://m.weibo.cn/detail/5378935229777950"
     },
     {
-     "rank": 58,
+     "rank": 56,
      "title": "Stay",
      "artists": [
       "宋雨琦"
      ],
      "dedupe_key": "stay",
-     "prev_rank": 57,
-     "rank_delta": -1,
+     "prev_rank": 58,
+     "rank_delta": 2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33283,14 +33246,14 @@
      "url": "https://m.weibo.cn/detail/5378930300685009"
     },
     {
-     "rank": 59,
+     "rank": 57,
      "title": "日落",
      "artists": [
       "孙燕姿"
      ],
      "dedupe_key": "日落",
-     "prev_rank": 58,
-     "rank_delta": -1,
+     "prev_rank": 59,
+     "rank_delta": 2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33302,14 +33265,14 @@
      "url": "https://m.weibo.cn/detail/5378854010749008"
     },
     {
-     "rank": 60,
+     "rank": 58,
      "title": "falling in luv",
      "artists": [
       "张子墨z!mooo"
      ],
      "dedupe_key": "fallinginluv",
-     "prev_rank": 83,
-     "rank_delta": 23,
+     "prev_rank": 60,
+     "rank_delta": 2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33321,14 +33284,71 @@
      "url": "https://m.weibo.cn/detail/5378719393781892"
     },
     {
+     "rank": 59,
+     "title": "故乡月",
+     "artists": [
+      "梓渝"
+     ],
+     "dedupe_key": "故乡月",
+     "prev_rank": 61,
+     "rank_delta": 2,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E6%95%85%E4%B9%A1%E6%9C%88",
+     "url": "https://m.weibo.cn/detail/5378998361916515"
+    },
+    {
+     "rank": 60,
+     "title": "晨昏线",
+     "artists": [
+      "梓渝"
+     ],
+     "dedupe_key": "晨昏线",
+     "prev_rank": 62,
+     "rank_delta": 2,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 15,
+     "days_on_board": 8,
+     "song_path": "/song/%E6%99%A8%E6%98%8F%E7%BA%BF",
+     "url": "https://m.weibo.cn/detail/5378998270167739"
+    },
+    {
      "rank": 61,
+     "title": "无趣生活指南",
+     "artists": [
+      "时代少年团-宋亚轩"
+     ],
+     "dedupe_key": "无趣生活指南",
+     "prev_rank": 43,
+     "rank_delta": -18,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 15,
+     "days_on_board": 8,
+     "song_path": "/song/%E6%97%A0%E8%B6%A3%E7%94%9F%E6%B4%BB%E6%8C%87%E5%8D%97",
+     "url": "https://m.weibo.cn/detail/5378990236763942"
+    },
+    {
+     "rank": 62,
      "title": "残影",
      "artists": [
       "时代少年团-贺峻霖"
      ],
      "dedupe_key": "残影",
-     "prev_rank": 59,
-     "rank_delta": -2,
+     "prev_rank": 63,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33340,14 +33360,14 @@
      "url": "https://m.weibo.cn/detail/5378985627223863"
     },
     {
-     "rank": 62,
+     "rank": 63,
      "title": "Keep Real",
      "artists": [
       "白敬亭Melo邓典果DDG"
      ],
      "dedupe_key": "keepreal",
-     "prev_rank": 60,
-     "rank_delta": -2,
+     "prev_rank": 64,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33359,33 +33379,14 @@
      "url": "https://m.weibo.cn/detail/5378985187606572"
     },
     {
-     "rank": 63,
-     "title": "不奉陪",
-     "artists": [
-      "华晨宇yu"
-     ],
-     "dedupe_key": "不奉陪",
-     "prev_rank": 61,
-     "rank_delta": -2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E4%B8%8D%E5%A5%89%E9%99%AA",
-     "url": "https://m.weibo.cn/detail/5378979445869431"
-    },
-    {
      "rank": 64,
      "title": "空壳",
      "artists": [
       "卡布叻_周深"
      ],
      "dedupe_key": "空壳",
-     "prev_rank": 62,
-     "rank_delta": -2,
+     "prev_rank": 65,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33403,8 +33404,8 @@
       "卡布叻_周深"
      ],
      "dedupe_key": "月亮桥",
-     "prev_rank": 63,
-     "rank_delta": -2,
+     "prev_rank": 66,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33422,8 +33423,8 @@
       "张艺兴"
      ],
      "dedupe_key": "开天",
-     "prev_rank": 64,
-     "rank_delta": -2,
+     "prev_rank": 67,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33441,8 +33442,8 @@
       "张艺兴"
      ],
      "dedupe_key": "小孩",
-     "prev_rank": 65,
-     "rank_delta": -2,
+     "prev_rank": 68,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -33461,8 +33462,8 @@
       "蔡徐坤"
      ],
      "dedupe_key": "jasmine",
-     "prev_rank": 66,
-     "rank_delta": -2,
+     "prev_rank": 69,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33480,8 +33481,8 @@
       "M鹿M"
      ],
      "dedupe_key": "fillmeinlove",
-     "prev_rank": 67,
-     "rank_delta": -2,
+     "prev_rank": 70,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33499,8 +33500,8 @@
       "华晨宇yu"
      ],
      "dedupe_key": "不重逢",
-     "prev_rank": 68,
-     "rank_delta": -2,
+     "prev_rank": 71,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33513,32 +33514,13 @@
     },
     {
      "rank": 71,
-     "title": "你",
-     "artists": [
-      "黄丽玲"
-     ],
-     "dedupe_key": "你",
-     "prev_rank": 69,
-     "rank_delta": -2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E4%BD%A0",
-     "url": "https://m.weibo.cn/detail/5378910779868357"
-    },
-    {
-     "rank": 72,
      "title": "笨蛋",
      "artists": [
       "汪苏泷五月天 阿信"
      ],
      "dedupe_key": "笨蛋",
-     "prev_rank": 71,
-     "rank_delta": -1,
+     "prev_rank": 72,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33550,14 +33532,14 @@
      "url": "https://m.weibo.cn/detail/5378862351385059"
     },
     {
-     "rank": 73,
+     "rank": 72,
      "title": "爱涌远 Love Is Overflowing",
      "artists": [
       "魏晨"
      ],
      "dedupe_key": "爱涌远loveisoverflowing",
-     "prev_rank": 72,
-     "rank_delta": -1,
+     "prev_rank": 73,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33569,14 +33551,33 @@
      "url": "https://m.weibo.cn/detail/5378828442798458"
     },
     {
+     "rank": 73,
+     "title": "紫钗缘",
+     "artists": [
+      "张云雷"
+     ],
+     "dedupe_key": "紫钗缘",
+     "prev_rank": 74,
+     "rank_delta": 1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E7%B4%AB%E9%92%97%E7%BC%98",
+     "url": "https://m.weibo.cn/detail/5378823463371628"
+    },
+    {
      "rank": 74,
      "title": "独木",
      "artists": [
       "张云雷"
      ],
      "dedupe_key": "独木",
-     "prev_rank": 73,
-     "rank_delta": -1,
+     "prev_rank": 75,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33594,8 +33595,8 @@
       "张云雷"
      ],
      "dedupe_key": "回信",
-     "prev_rank": 74,
-     "rank_delta": -1,
+     "prev_rank": 76,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33613,8 +33614,8 @@
       "张云雷"
      ],
      "dedupe_key": "囡囡",
-     "prev_rank": 75,
-     "rank_delta": -1,
+     "prev_rank": 77,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33632,8 +33633,8 @@
       "汪苏泷"
      ],
      "dedupe_key": "腾空",
-     "prev_rank": 76,
-     "rank_delta": -1,
+     "prev_rank": 78,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33651,8 +33652,8 @@
       "黄子弘凡"
      ],
      "dedupe_key": "愿你",
-     "prev_rank": 77,
-     "rank_delta": -1,
+     "prev_rank": 79,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33670,8 +33671,8 @@
       "黄子弘凡"
      ],
      "dedupe_key": "奇观",
-     "prev_rank": 78,
-     "rank_delta": -1,
+     "prev_rank": 80,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33689,8 +33690,8 @@
       "黄子弘凡"
      ],
      "dedupe_key": "万象回响",
-     "prev_rank": 79,
-     "rank_delta": -1,
+     "prev_rank": 81,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33708,8 +33709,8 @@
       "黄子弘凡"
      ],
      "dedupe_key": "除了快乐禁止入内",
-     "prev_rank": 80,
-     "rank_delta": -1,
+     "prev_rank": 82,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33727,8 +33728,8 @@
       "M鹿M宝石gem"
      ],
      "dedupe_key": "往往",
-     "prev_rank": 81,
-     "rank_delta": -1,
+     "prev_rank": 83,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33746,8 +33747,8 @@
       "李权哲"
      ],
      "dedupe_key": "暧昧消散",
-     "prev_rank": 82,
-     "rank_delta": -1,
+     "prev_rank": 84,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33765,8 +33766,8 @@
       "陈楚生"
      ],
      "dedupe_key": "荒岛",
-     "prev_rank": 84,
-     "rank_delta": 0,
+     "prev_rank": 85,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33779,89 +33780,70 @@
     },
     {
      "rank": 85,
-     "title": "仓央情歌",
+     "title": "没语季节",
      "artists": [
-      "许飞"
+      "黄霄雲"
      ],
-     "dedupe_key": "仓央情歌",
-     "prev_rank": 85,
-     "rank_delta": 0,
-     "is_new": false,
+     "dedupe_key": "没语季节",
+     "prev_rank": null,
+     "rank_delta": null,
+     "is_new": true,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E6%B2%A1%E8%AF%AD%E5%AD%A3%E8%8A%82",
+     "url": "https://m.weibo.cn/detail/5379009774356547"
+    },
+    {
+     "rank": 86,
+     "title": "任天堂",
+     "artists": [
+      "G.E.M. 邓紫棋"
+     ],
+     "dedupe_key": "任天堂",
+     "prev_rank": null,
+     "rank_delta": null,
+     "is_new": true,
      "platform_count": 1,
      "platforms": [
       "weibo"
      ],
      "streak": 5,
      "days_on_board": 3,
-     "song_path": "/song/%E4%BB%93%E5%A4%AE%E6%83%85%E6%AD%8C",
-     "url": "https://m.weibo.cn/detail/5378700619289998"
-    },
-    {
-     "rank": 86,
-     "title": "石榴",
-     "artists": [
-      "翟潇闻"
-     ],
-     "dedupe_key": "石榴",
-     "prev_rank": 87,
-     "rank_delta": 1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 17,
-     "days_on_board": 9,
-     "song_path": "/song/%E7%9F%B3%E6%A6%B4",
-     "url": "https://m.weibo.cn/detail/5378679627844301"
+     "song_path": "/song/%E4%BB%BB%E5%A4%A9%E5%A0%82",
+     "url": "https://m.weibo.cn/detail/5379008532318153"
     },
     {
      "rank": 87,
-     "title": "剩日落陪我",
+     "title": "十万伏特",
      "artists": [
-      "翟潇闻"
+      "汪苏泷"
      ],
-     "dedupe_key": "剩日落陪我",
-     "prev_rank": 88,
-     "rank_delta": 1,
+     "dedupe_key": "十万伏特",
+     "prev_rank": 87,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
       "weibo"
      ],
-     "streak": 25,
-     "days_on_board": 13,
-     "song_path": "/song/%E5%89%A9%E6%97%A5%E8%90%BD%E9%99%AA%E6%88%91",
-     "url": "https://m.weibo.cn/detail/5378679476589699"
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E5%8D%81%E4%B8%87%E4%BC%8F%E7%89%B9",
+     "url": "https://m.weibo.cn/detail/5379001973736620"
     },
     {
      "rank": 88,
-     "title": "阿嚏",
-     "artists": [
-      "翟潇闻"
-     ],
-     "dedupe_key": "阿嚏",
-     "prev_rank": 89,
-     "rank_delta": 1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "weibo"
-     ],
-     "streak": 15,
-     "days_on_board": 8,
-     "song_path": "/song/%E9%98%BF%E5%9A%8F",
-     "url": "https://m.weibo.cn/detail/5378679372779310"
-    },
-    {
-     "rank": 89,
      "title": "天星术",
      "artists": [
       "摩登兄弟刘宇宁"
      ],
      "dedupe_key": "天星术",
-     "prev_rank": 90,
-     "rank_delta": 1,
+     "prev_rank": 88,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33873,14 +33855,14 @@
      "url": "https://m.weibo.cn/detail/5378984332495092"
     },
     {
-     "rank": 90,
+     "rank": 89,
      "title": "henny",
      "artists": [
       "王嘉尔"
      ],
      "dedupe_key": "henny",
-     "prev_rank": 91,
-     "rank_delta": 1,
+     "prev_rank": 89,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33892,14 +33874,14 @@
      "url": "https://m.weibo.cn/detail/5378964292109799"
     },
     {
-     "rank": 91,
+     "rank": 90,
      "title": "梦",
      "artists": [
       "M鹿M"
      ],
      "dedupe_key": "梦",
-     "prev_rank": 92,
-     "rank_delta": 1,
+     "prev_rank": 90,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33911,14 +33893,14 @@
      "url": "https://m.weibo.cn/detail/5378869569787015"
     },
     {
-     "rank": 92,
+     "rank": 91,
      "title": "体贴",
      "artists": [
       "时代少年团-宋亚轩"
      ],
      "dedupe_key": "体贴",
-     "prev_rank": 93,
-     "rank_delta": 1,
+     "prev_rank": 91,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33930,14 +33912,14 @@
      "url": "https://m.weibo.cn/detail/5378867909099619"
     },
     {
-     "rank": 93,
+     "rank": 92,
      "title": "不得",
      "artists": [
       "汪苏泷"
      ],
      "dedupe_key": "不得",
-     "prev_rank": 94,
-     "rank_delta": 1,
+     "prev_rank": 92,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33949,14 +33931,14 @@
      "url": "https://m.weibo.cn/detail/5378862418757134"
     },
     {
-     "rank": 94,
+     "rank": 93,
      "title": "闪电",
      "artists": [
       "汪苏泷"
      ],
      "dedupe_key": "闪电",
-     "prev_rank": 95,
-     "rank_delta": 1,
+     "prev_rank": 93,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33968,14 +33950,14 @@
      "url": "https://m.weibo.cn/detail/5378862271693445"
     },
     {
-     "rank": 95,
+     "rank": 94,
      "title": "蜃楼",
      "artists": [
       "卡布叻_周深"
      ],
      "dedupe_key": "蜃楼",
-     "prev_rank": 96,
-     "rank_delta": 1,
+     "prev_rank": 94,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -33987,14 +33969,14 @@
      "url": "https://m.weibo.cn/detail/5378853746773007"
     },
     {
-     "rank": 96,
+     "rank": 95,
      "title": "生如歌",
      "artists": [
       "卡布叻_周深"
      ],
      "dedupe_key": "生如歌",
-     "prev_rank": 97,
-     "rank_delta": 1,
+     "prev_rank": 95,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -34009,14 +33991,14 @@
      "url": "https://m.weibo.cn/detail/5378853645060791"
     },
     {
-     "rank": 97,
+     "rank": 96,
      "title": "一半",
      "artists": [
       "孟美岐"
      ],
      "dedupe_key": "一半",
-     "prev_rank": 98,
-     "rank_delta": 1,
+     "prev_rank": 96,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -34028,14 +34010,14 @@
      "url": "https://m.weibo.cn/detail/5378848901826898"
     },
     {
-     "rank": 98,
+     "rank": 97,
      "title": "告别旅行",
      "artists": [
       "摩登兄弟刘宇宁"
      ],
      "dedupe_key": "告别旅行",
-     "prev_rank": 99,
-     "rank_delta": 1,
+     "prev_rank": 97,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -34047,14 +34029,14 @@
      "url": "https://m.weibo.cn/detail/5378747760377927"
     },
     {
-     "rank": 99,
+     "rank": 98,
      "title": "礼物",
      "artists": [
       "黄子弘凡"
      ],
      "dedupe_key": "礼物",
-     "prev_rank": 100,
-     "rank_delta": 1,
+     "prev_rank": 98,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -34066,15 +34048,15 @@
      "url": "https://m.weibo.cn/detail/5378729400337715"
     },
     {
-     "rank": 100,
+     "rank": 99,
      "title": "冬日来信",
      "artists": [
       "时代少年团"
      ],
      "dedupe_key": "冬日来信",
-     "prev_rank": null,
-     "rank_delta": null,
-     "is_new": true,
+     "prev_rank": 99,
+     "rank_delta": 0,
+     "is_new": false,
      "platform_count": 1,
      "platforms": [
       "weibo"
@@ -34083,6 +34065,25 @@
      "days_on_board": 2,
      "song_path": "/song/%E5%86%AC%E6%97%A5%E6%9D%A5%E4%BF%A1",
      "url": "https://m.weibo.cn/detail/5378724976919666"
+    },
+    {
+     "rank": 100,
+     "title": "失恋博物馆",
+     "artists": [
+      "陈立农"
+     ],
+     "dedupe_key": "失恋博物馆",
+     "prev_rank": 100,
+     "rank_delta": 0,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "weibo"
+     ],
+     "streak": 2,
+     "days_on_board": 1,
+     "song_path": "/song/%E5%A4%B1%E6%81%8B%E5%8D%9A%E7%89%A9%E9%A6%86",
+     "url": "https://m.weibo.cn/detail/5378714160074746"
     }
    ]
   },
@@ -34092,7 +34093,7 @@
    "name": "B 站音乐 B 站音乐区",
    "board_name": "B 站音乐区",
    "path": "/board/bilibili/bilibili-music",
-   "captured_at": "2026-12-22T18:35:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
    "compared_at": "2026-12-22T15:05:05+08:00",
    "total": 97,
    "cadence": "every_30_minutes",
@@ -35950,46 +35951,22 @@
    "name": "Apple Music Apple 热门歌曲",
    "board_name": "Apple 热门歌曲",
    "path": "/board/apple/apple-hot",
-   "captured_at": "2026-12-22T18:35:05+08:00",
-   "compared_at": "2026-12-22T15:05:05+08:00",
+   "captured_at": "2026-12-22T19:35:05+08:00",
+   "compared_at": "2026-12-22T18:35:05+08:00",
    "total": 100,
    "cadence": "every_30_minutes",
    "interval_minutes": 30,
-   "unchanged_since": "2026-12-22T15:35:05+08:00",
+   "unchanged_since": "2026-12-22T19:05:05+08:00",
    "tracks": [
     {
      "rank": 1,
-     "title": "我不难过",
-     "artists": [
-      "孙燕姿"
-     ],
-     "dedupe_key": "我不难过#r2",
-     "prev_rank": 1,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 6,
-     "platforms": [
-      "netease",
-      "qq",
-      "kugou",
-      "kuwo",
-      "qishui",
-      "apple"
-     ],
-     "streak": 98,
-     "days_on_board": 50,
-     "song_path": "/song/%E6%88%91%E4%B8%8D%E9%9A%BE%E8%BF%87%23r2",
-     "url": "https://music.apple.com/cn/album/%E6%88%91%E4%B8%8D%E9%9A%BE%E8%BF%87/255920420?i=255921025"
-    },
-    {
-     "rank": 2,
      "title": "葡萄成熟时",
      "artists": [
       "陈奕迅"
      ],
      "dedupe_key": "葡萄成熟时",
-     "prev_rank": 8,
-     "rank_delta": 6,
+     "prev_rank": 2,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 6,
      "platforms": [
@@ -36006,14 +35983,38 @@
      "url": "https://music.apple.com/cn/album/%E8%91%A1%E8%90%84%E6%88%90%E7%86%9F%E6%97%B6/1443374875?i=1443375474"
     },
     {
+     "rank": 2,
+     "title": "我不难过",
+     "artists": [
+      "孙燕姿"
+     ],
+     "dedupe_key": "我不难过#r2",
+     "prev_rank": 1,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 6,
+     "platforms": [
+      "netease",
+      "qq",
+      "kugou",
+      "kuwo",
+      "qishui",
+      "apple"
+     ],
+     "streak": 98,
+     "days_on_board": 50,
+     "song_path": "/song/%E6%88%91%E4%B8%8D%E9%9A%BE%E8%BF%87%23r2",
+     "url": "https://music.apple.com/cn/album/%E6%88%91%E4%B8%8D%E9%9A%BE%E8%BF%87/255920420?i=255921025"
+    },
+    {
      "rank": 3,
      "title": "晴天",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "晴天",
-     "prev_rank": 2,
-     "rank_delta": -1,
+     "prev_rank": 3,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -36034,8 +36035,8 @@
       "BESTie"
      ],
      "dedupe_key": "loveoptions",
-     "prev_rank": 3,
-     "rank_delta": -1,
+     "prev_rank": 4,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -36053,8 +36054,8 @@
       "周杰伦"
      ],
      "dedupe_key": "搁浅",
-     "prev_rank": 4,
-     "rank_delta": -1,
+     "prev_rank": 5,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -36072,8 +36073,8 @@
       "周杰伦"
      ],
      "dedupe_key": "七里香",
-     "prev_rank": 5,
-     "rank_delta": -1,
+     "prev_rank": 6,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -36091,8 +36092,8 @@
       "孙燕姿"
      ],
      "dedupe_key": "我怀念的",
-     "prev_rank": 6,
-     "rank_delta": -1,
+     "prev_rank": 7,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 6,
      "platforms": [
@@ -36115,8 +36116,8 @@
       "周杰伦"
      ],
      "dedupe_key": "发如雪",
-     "prev_rank": 7,
-     "rank_delta": -1,
+     "prev_rank": 8,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -36295,8 +36296,8 @@
       "陈奕迅"
      ],
      "dedupe_key": "爱情转移",
-     "prev_rank": 20,
-     "rank_delta": 3,
+     "prev_rank": 17,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -36334,8 +36335,8 @@
       "梁静茹"
      ],
      "dedupe_key": "情歌",
-     "prev_rank": 17,
-     "rank_delta": -2,
+     "prev_rank": 19,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 5,
      "platforms": [
@@ -36357,8 +36358,8 @@
       "陶喆"
      ],
      "dedupe_key": "爱我还是他#r2",
-     "prev_rank": 19,
-     "rank_delta": -1,
+     "prev_rank": 20,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -36459,8 +36460,8 @@
       "周杰伦"
      ],
      "dedupe_key": "那天下雨了",
-     "prev_rank": 26,
-     "rank_delta": 1,
+     "prev_rank": 25,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -36473,12 +36474,31 @@
     },
     {
      "rank": 26,
+     "title": "NEON",
+     "artists": [
+      "A2O & A2O LITE"
+     ],
+     "dedupe_key": "neon",
+     "prev_rank": 27,
+     "rank_delta": 1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 98,
+     "days_on_board": 50,
+     "song_path": "/song/neon",
+     "url": "https://music.apple.com/cn/album/neon/6820428726?i=6820428730"
+    },
+    {
+     "rank": 27,
      "title": "告白气球",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "告白气球",
-     "prev_rank": 25,
+     "prev_rank": 26,
      "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
@@ -36491,33 +36511,14 @@
      "url": "https://music.apple.com/cn/album/%E5%91%8A%E7%99%BD%E6%B0%94%E7%90%83/1118757859?i=1118757877"
     },
     {
-     "rank": 27,
-     "title": "NEON",
-     "artists": [
-      "A2O & A2O LITE"
-     ],
-     "dedupe_key": "neon",
-     "prev_rank": 29,
-     "rank_delta": 2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 98,
-     "days_on_board": 50,
-     "song_path": "/song/neon",
-     "url": "https://music.apple.com/cn/album/neon/6820428726?i=6820428730"
-    },
-    {
      "rank": 28,
      "title": "玻璃",
      "artists": [
       "Gareth.T"
      ],
      "dedupe_key": "玻璃",
-     "prev_rank": 27,
-     "rank_delta": -1,
+     "prev_rank": 28,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -36538,8 +36539,8 @@
       "林俊杰"
      ],
      "dedupe_key": "关键词#r2",
-     "prev_rank": 28,
-     "rank_delta": -1,
+     "prev_rank": 29,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -36571,13 +36572,33 @@
     },
     {
      "rank": 31,
+     "title": "孤独患者",
+     "artists": [
+      "陈奕迅"
+     ],
+     "dedupe_key": "孤独患者",
+     "prev_rank": 37,
+     "rank_delta": 6,
+     "is_new": false,
+     "platform_count": 2,
+     "platforms": [
+      "qq",
+      "apple"
+     ],
+     "streak": 98,
+     "days_on_board": 50,
+     "song_path": "/song/%E5%AD%A4%E7%8B%AC%E6%82%A3%E8%80%85",
+     "url": "https://music.apple.com/cn/album/%E5%AD%A4%E7%8B%AC%E6%82%A3%E8%80%85/1443783500?i=1443783507"
+    },
+    {
+     "rank": 32,
      "title": "枫",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "枫",
      "prev_rank": 31,
-     "rank_delta": 0,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -36589,34 +36610,14 @@
      "url": "https://music.apple.com/cn/album/%E6%9E%AB/536009641?i=536009647"
     },
     {
-     "rank": 32,
-     "title": "红豆",
-     "artists": [
-      "王菲"
-     ],
-     "dedupe_key": "红豆#r1",
-     "prev_rank": 33,
-     "rank_delta": 1,
-     "is_new": false,
-     "platform_count": 2,
-     "platforms": [
-      "qq",
-      "apple"
-     ],
-     "streak": 21,
-     "days_on_board": 11,
-     "song_path": "/song/%E7%BA%A2%E8%B1%86%23r1",
-     "url": "https://music.apple.com/cn/album/%E7%BA%A2%E8%B1%86/965771664?i=965771855"
-    },
-    {
      "rank": 33,
      "title": "多远都要在一起",
      "artists": [
       "邓紫棋"
      ],
      "dedupe_key": "多远都要在一起",
-     "prev_rank": 32,
-     "rank_delta": -1,
+     "prev_rank": 33,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -36632,13 +36633,52 @@
     },
     {
      "rank": 34,
+     "title": "红豆",
+     "artists": [
+      "王菲"
+     ],
+     "dedupe_key": "红豆#r1",
+     "prev_rank": 32,
+     "rank_delta": -2,
+     "is_new": false,
+     "platform_count": 2,
+     "platforms": [
+      "qq",
+      "apple"
+     ],
+     "streak": 21,
+     "days_on_board": 11,
+     "song_path": "/song/%E7%BA%A2%E8%B1%86%23r1",
+     "url": "https://music.apple.com/cn/album/%E7%BA%A2%E8%B1%86/965771664?i=965771855"
+    },
+    {
+     "rank": 35,
+     "title": "不为谁而作的歌",
+     "artists": [
+      "林俊杰"
+     ],
+     "dedupe_key": "不为谁而作的歌",
+     "prev_rank": 35,
+     "rank_delta": 0,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 80,
+     "days_on_board": 41,
+     "song_path": "/song/%E4%B8%8D%E4%B8%BA%E8%B0%81%E8%80%8C%E4%BD%9C%E7%9A%84%E6%AD%8C",
+     "url": "https://music.apple.com/cn/album/%E4%B8%8D%E4%B8%BA%E8%B0%81%E8%80%8C%E4%BD%9C%E7%9A%84%E6%AD%8C/1871400633?i=1871400637"
+    },
+    {
+     "rank": 36,
      "title": "唯一",
      "artists": [
       "邓紫棋"
      ],
      "dedupe_key": "唯一",
-     "prev_rank": 35,
-     "rank_delta": 1,
+     "prev_rank": 34,
+     "rank_delta": -2,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -36653,33 +36693,14 @@
      "url": "https://music.apple.com/cn/album/%E5%94%AF%E4%B8%80/1717030435?i=1717030438"
     },
     {
-     "rank": 35,
-     "title": "不为谁而作的歌",
-     "artists": [
-      "林俊杰"
-     ],
-     "dedupe_key": "不为谁而作的歌",
-     "prev_rank": 36,
-     "rank_delta": 1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 80,
-     "days_on_board": 41,
-     "song_path": "/song/%E4%B8%8D%E4%B8%BA%E8%B0%81%E8%80%8C%E4%BD%9C%E7%9A%84%E6%AD%8C",
-     "url": "https://music.apple.com/cn/album/%E4%B8%8D%E4%B8%BA%E8%B0%81%E8%80%8C%E4%BD%9C%E7%9A%84%E6%AD%8C/1871400633?i=1871400637"
-    },
-    {
-     "rank": 36,
+     "rank": 37,
      "title": "简单爱",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "简单爱",
-     "prev_rank": 34,
-     "rank_delta": -2,
+     "prev_rank": 36,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -36691,34 +36712,14 @@
      "url": "https://music.apple.com/cn/album/%E7%AE%80%E5%8D%95%E7%88%B1/535739206?i=535739351"
     },
     {
-     "rank": 37,
-     "title": "孤独患者",
-     "artists": [
-      "陈奕迅"
-     ],
-     "dedupe_key": "孤独患者",
-     "prev_rank": 37,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 2,
-     "platforms": [
-      "qq",
-      "apple"
-     ],
-     "streak": 98,
-     "days_on_board": 50,
-     "song_path": "/song/%E5%AD%A4%E7%8B%AC%E6%82%A3%E8%80%85",
-     "url": "https://music.apple.com/cn/album/%E5%AD%A4%E7%8B%AC%E6%82%A3%E8%80%85/1443783500?i=1443783507"
-    },
-    {
      "rank": 38,
      "title": "DEPENDS",
      "artists": [
       "XG"
      ],
      "dedupe_key": "depends",
-     "prev_rank": 40,
-     "rank_delta": 2,
+     "prev_rank": 38,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -36731,12 +36732,31 @@
     },
     {
      "rank": 39,
+     "title": "淘汰",
+     "artists": [
+      "陈奕迅"
+     ],
+     "dedupe_key": "淘汰",
+     "prev_rank": 40,
+     "rank_delta": 1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 80,
+     "days_on_board": 41,
+     "song_path": "/song/%E6%B7%98%E6%B1%B0",
+     "url": "https://music.apple.com/cn/album/%E6%B7%98%E6%B1%B0/1443352354?i=1443352455"
+    },
+    {
+     "rank": 40,
      "title": "恋人",
      "artists": [
       "李荣浩"
      ],
      "dedupe_key": "恋人",
-     "prev_rank": 38,
+     "prev_rank": 39,
      "rank_delta": -1,
      "is_new": false,
      "platform_count": 6,
@@ -36754,33 +36774,14 @@
      "url": "https://music.apple.com/cn/album/%E6%81%8B%E4%BA%BA/1752810525?i=1752810526"
     },
     {
-     "rank": 40,
-     "title": "淘汰",
-     "artists": [
-      "陈奕迅"
-     ],
-     "dedupe_key": "淘汰",
-     "prev_rank": 43,
-     "rank_delta": 3,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 80,
-     "days_on_board": 41,
-     "song_path": "/song/%E6%B7%98%E6%B1%B0",
-     "url": "https://music.apple.com/cn/album/%E6%B7%98%E6%B1%B0/1443352354?i=1443352455"
-    },
-    {
      "rank": 41,
      "title": "遇见",
      "artists": [
       "孙燕姿"
      ],
      "dedupe_key": "遇见#r2",
-     "prev_rank": 39,
-     "rank_delta": -2,
+     "prev_rank": 41,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -36795,51 +36796,13 @@
     },
     {
      "rank": 42,
-     "title": "说谎",
-     "artists": [
-      "林宥嘉"
-     ],
-     "dedupe_key": "说谎",
-     "prev_rank": 44,
-     "rank_delta": 2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 80,
-     "days_on_board": 41,
-     "song_path": "/song/%E8%AF%B4%E8%B0%8E",
-     "url": "https://music.apple.com/cn/album/%E8%AF%B4%E8%B0%8E/547158777?i=547173705"
-    },
-    {
-     "rank": 43,
-     "title": "烟花易冷",
-     "artists": [
-      "周杰伦"
-     ],
-     "dedupe_key": "烟花易冷",
-     "prev_rank": 41,
-     "rank_delta": -2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 98,
-     "days_on_board": 50,
-     "song_path": "/song/%E7%83%9F%E8%8A%B1%E6%98%93%E5%86%B7",
-     "url": "https://music.apple.com/cn/album/%E7%83%9F%E8%8A%B1%E6%98%93%E5%86%B7/536247746?i=536248196"
-    },
-    {
-     "rank": 44,
      "title": "可惜没如果",
      "artists": [
       "林俊杰"
      ],
      "dedupe_key": "可惜没如果",
-     "prev_rank": 42,
-     "rank_delta": -2,
+     "prev_rank": 44,
+     "rank_delta": 2,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -36852,14 +36815,52 @@
      "url": "https://music.apple.com/cn/album/%E5%8F%AF%E6%83%9C%E6%B2%A1%E5%A6%82%E6%9E%9C/1788007687?i=1788007696"
     },
     {
+     "rank": 43,
+     "title": "说谎",
+     "artists": [
+      "林宥嘉"
+     ],
+     "dedupe_key": "说谎",
+     "prev_rank": 42,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 80,
+     "days_on_board": 41,
+     "song_path": "/song/%E8%AF%B4%E8%B0%8E",
+     "url": "https://music.apple.com/cn/album/%E8%AF%B4%E8%B0%8E/547158777?i=547173705"
+    },
+    {
+     "rank": 44,
+     "title": "烟花易冷",
+     "artists": [
+      "周杰伦"
+     ],
+     "dedupe_key": "烟花易冷",
+     "prev_rank": 43,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 98,
+     "days_on_board": 50,
+     "song_path": "/song/%E7%83%9F%E8%8A%B1%E6%98%93%E5%86%B7",
+     "url": "https://music.apple.com/cn/album/%E7%83%9F%E8%8A%B1%E6%98%93%E5%86%B7/536247746?i=536248196"
+    },
+    {
      "rank": 45,
      "title": "你就不要想起我",
      "artists": [
       "田馥甄"
      ],
      "dedupe_key": "你就不要想起我",
-     "prev_rank": 48,
-     "rank_delta": 3,
+     "prev_rank": 45,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -36878,8 +36879,8 @@
       "周杰伦"
      ],
      "dedupe_key": "红尘客栈",
-     "prev_rank": 45,
-     "rank_delta": -1,
+     "prev_rank": 46,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -36897,8 +36898,8 @@
       "林俊杰"
      ],
      "dedupe_key": "江南",
-     "prev_rank": 46,
-     "rank_delta": -1,
+     "prev_rank": 47,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -36919,11 +36920,12 @@
       "周杰伦"
      ],
      "dedupe_key": "不该",
-     "prev_rank": 49,
-     "rank_delta": 1,
+     "prev_rank": 48,
+     "rank_delta": 0,
      "is_new": false,
-     "platform_count": 1,
+     "platform_count": 2,
      "platforms": [
+      "kugou",
       "apple"
      ],
      "streak": 85,
@@ -36933,13 +36935,35 @@
     },
     {
      "rank": 49,
+     "title": "最佳损友",
+     "artists": [
+      "陈奕迅"
+     ],
+     "dedupe_key": "最佳损友",
+     "prev_rank": 51,
+     "rank_delta": 2,
+     "is_new": false,
+     "platform_count": 4,
+     "platforms": [
+      "netease",
+      "qq",
+      "qishui",
+      "apple"
+     ],
+     "streak": 80,
+     "days_on_board": 41,
+     "song_path": "/song/%E6%9C%80%E4%BD%B3%E6%8D%9F%E5%8F%8B",
+     "url": "https://music.apple.com/cn/album/%E6%9C%80%E4%BD%B3%E6%8D%9F%E5%8F%8B/1442912707?i=1442913348"
+    },
+    {
+     "rank": 50,
      "title": "雨爱",
      "artists": [
       "杨丞琳"
      ],
      "dedupe_key": "雨爱#r2",
-     "prev_rank": 47,
-     "rank_delta": -2,
+     "prev_rank": 49,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 6,
      "platforms": [
@@ -36956,14 +36980,14 @@
      "url": "https://music.apple.com/cn/album/%E9%9B%A8%E7%88%B1/347295255?i=347295290"
     },
     {
-     "rank": 50,
+     "rank": 51,
      "title": "hate that i made you love me",
      "artists": [
       "Ariana Grande"
      ],
      "dedupe_key": "hatethatimadeyouloveme",
-     "prev_rank": 53,
-     "rank_delta": 3,
+     "prev_rank": 50,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -36975,54 +36999,13 @@
      "url": "https://music.apple.com/cn/album/hate-that-i-made-you-love-me/1895420989?i=6763656876"
     },
     {
-     "rank": 51,
-     "title": "最佳损友",
-     "artists": [
-      "陈奕迅"
-     ],
-     "dedupe_key": "最佳损友",
-     "prev_rank": 50,
-     "rank_delta": -1,
-     "is_new": false,
-     "platform_count": 4,
-     "platforms": [
-      "netease",
-      "qq",
-      "qishui",
-      "apple"
-     ],
-     "streak": 80,
-     "days_on_board": 41,
-     "song_path": "/song/%E6%9C%80%E4%BD%B3%E6%8D%9F%E5%8F%8B",
-     "url": "https://music.apple.com/cn/album/%E6%9C%80%E4%BD%B3%E6%8D%9F%E5%8F%8B/1442912707?i=1442913348"
-    },
-    {
      "rank": 52,
-     "title": "爱爱爱",
-     "artists": [
-      "方大同"
-     ],
-     "dedupe_key": "爱爱爱",
-     "prev_rank": 51,
-     "rank_delta": -1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 80,
-     "days_on_board": 41,
-     "song_path": "/song/%E7%88%B1%E7%88%B1%E7%88%B1",
-     "url": "https://music.apple.com/cn/album/%E7%88%B1%E7%88%B1%E7%88%B1/220365864?i=220365871"
-    },
-    {
-     "rank": 53,
      "title": "富士山下",
      "artists": [
       "陈奕迅"
      ],
      "dedupe_key": "富士山下#r1",
-     "prev_rank": 54,
+     "prev_rank": 53,
      "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
@@ -37037,14 +37020,33 @@
      "url": "https://music.apple.com/cn/album/%E5%AF%8C%E5%A3%AB%E5%B1%B1%E4%B8%8B/1443345687?i=1443346107"
     },
     {
+     "rank": 53,
+     "title": "爱爱爱",
+     "artists": [
+      "方大同"
+     ],
+     "dedupe_key": "爱爱爱",
+     "prev_rank": 52,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 80,
+     "days_on_board": 41,
+     "song_path": "/song/%E7%88%B1%E7%88%B1%E7%88%B1",
+     "url": "https://music.apple.com/cn/album/%E7%88%B1%E7%88%B1%E7%88%B1/220365864?i=220365871"
+    },
+    {
      "rank": 54,
      "title": "忽然之间",
      "artists": [
       "莫文蔚"
      ],
      "dedupe_key": "忽然之间#r1",
-     "prev_rank": 58,
-     "rank_delta": 4,
+     "prev_rank": 54,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37062,8 +37064,8 @@
       "林俊杰"
      ],
      "dedupe_key": "愿与愁",
-     "prev_rank": 52,
-     "rank_delta": -3,
+     "prev_rank": 55,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 5,
      "platforms": [
@@ -37080,32 +37082,13 @@
     },
     {
      "rank": 56,
-     "title": "兰亭序",
-     "artists": [
-      "周杰伦"
-     ],
-     "dedupe_key": "兰亭序",
-     "prev_rank": 55,
-     "rank_delta": -1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 80,
-     "days_on_board": 41,
-     "song_path": "/song/%E5%85%B0%E4%BA%AD%E5%BA%8F",
-     "url": "https://music.apple.com/cn/album/%E5%85%B0%E4%BA%AD%E5%BA%8F/1624000713?i=1624001320"
-    },
-    {
-     "rank": 57,
      "title": "阴天",
      "artists": [
       "莫文蔚"
      ],
      "dedupe_key": "阴天",
      "prev_rank": 57,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -37118,14 +37101,33 @@
      "url": "https://music.apple.com/cn/album/%E9%98%B4%E5%A4%A9/200469374?i=200473135"
     },
     {
+     "rank": 57,
+     "title": "兰亭序",
+     "artists": [
+      "周杰伦"
+     ],
+     "dedupe_key": "兰亭序",
+     "prev_rank": 56,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 80,
+     "days_on_board": 41,
+     "song_path": "/song/%E5%85%B0%E4%BA%AD%E5%BA%8F",
+     "url": "https://music.apple.com/cn/album/%E5%85%B0%E4%BA%AD%E5%BA%8F/1624000713?i=1624001320"
+    },
+    {
      "rank": 58,
      "title": "会呼吸的痛",
      "artists": [
       "梁静茹"
      ],
      "dedupe_key": "会呼吸的痛",
-     "prev_rank": 56,
-     "rank_delta": -2,
+     "prev_rank": 58,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37143,8 +37145,8 @@
       "林俊杰"
      ],
      "dedupe_key": "交换余生",
-     "prev_rank": 60,
-     "rank_delta": 1,
+     "prev_rank": 59,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37157,12 +37159,31 @@
     },
     {
      "rank": 60,
+     "title": "Beauty and a Beat (feat. Nicki Minaj)",
+     "artists": [
+      "Justin Bieber"
+     ],
+     "dedupe_key": "beautyandabeat",
+     "prev_rank": 61,
+     "rank_delta": 1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 80,
+     "days_on_board": 41,
+     "song_path": "/song/beautyandabeat",
+     "url": "https://music.apple.com/cn/album/beauty-and-a-beat-feat-nicki-minaj/1440650852?i=1440650961"
+    },
+    {
+     "rank": 61,
      "title": "暗号",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "暗号",
-     "prev_rank": 59,
+     "prev_rank": 60,
      "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
@@ -37175,33 +37196,14 @@
      "url": "https://music.apple.com/cn/album/%E6%9A%97%E5%8F%B7/536161722?i=536162080"
     },
     {
-     "rank": 61,
-     "title": "Beauty and a Beat (feat. Nicki Minaj)",
-     "artists": [
-      "Justin Bieber"
-     ],
-     "dedupe_key": "beautyandabeat",
-     "prev_rank": 63,
-     "rank_delta": 2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 80,
-     "days_on_board": 41,
-     "song_path": "/song/beautyandabeat",
-     "url": "https://music.apple.com/cn/album/beauty-and-a-beat-feat-nicki-minaj/1440650852?i=1440650961"
-    },
-    {
      "rank": 62,
      "title": "说好的幸福呢",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "说好的幸福呢",
-     "prev_rank": 61,
-     "rank_delta": -1,
+     "prev_rank": 62,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37219,8 +37221,8 @@
       "林俊杰"
      ],
      "dedupe_key": "她说#r2",
-     "prev_rank": 65,
-     "rank_delta": 2,
+     "prev_rank": 63,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37233,13 +37235,32 @@
     },
     {
      "rank": 64,
+     "title": "天黑黑",
+     "artists": [
+      "孙燕姿"
+     ],
+     "dedupe_key": "天黑黑",
+     "prev_rank": 65,
+     "rank_delta": 1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 80,
+     "days_on_board": 41,
+     "song_path": "/song/%E5%A4%A9%E9%BB%91%E9%BB%91",
+     "url": "https://music.apple.com/cn/album/%E5%A4%A9%E9%BB%91%E9%BB%91/541856819?i=541857036"
+    },
+    {
+     "rank": 65,
      "title": "一眼万年",
      "artists": [
       "林俊杰"
      ],
      "dedupe_key": "一眼万年",
-     "prev_rank": 62,
-     "rank_delta": -2,
+     "prev_rank": 64,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 5,
      "platforms": [
@@ -37255,33 +37276,14 @@
      "url": "https://music.apple.com/cn/album/%E4%B8%80%E7%9C%BC%E4%B8%87%E5%B9%B4/1071506928?i=1071506933"
     },
     {
-     "rank": 65,
-     "title": "天黑黑",
-     "artists": [
-      "孙燕姿"
-     ],
-     "dedupe_key": "天黑黑",
-     "prev_rank": 66,
-     "rank_delta": 1,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 80,
-     "days_on_board": 41,
-     "song_path": "/song/%E5%A4%A9%E9%BB%91%E9%BB%91",
-     "url": "https://music.apple.com/cn/album/%E5%A4%A9%E9%BB%91%E9%BB%91/541856819?i=541857036"
-    },
-    {
      "rank": 66,
      "title": "修炼爱情",
      "artists": [
       "林俊杰"
      ],
      "dedupe_key": "修炼爱情",
-     "prev_rank": 67,
-     "rank_delta": 1,
+     "prev_rank": 66,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -37295,32 +37297,13 @@
     },
     {
      "rank": 67,
-     "title": "反方向的钟",
-     "artists": [
-      "周杰伦"
-     ],
-     "dedupe_key": "反方向的钟",
-     "prev_rank": 64,
-     "rank_delta": -3,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 80,
-     "days_on_board": 41,
-     "song_path": "/song/%E5%8F%8D%E6%96%B9%E5%90%91%E7%9A%84%E9%92%9F",
-     "url": "https://music.apple.com/cn/album/%E5%8F%8D%E6%96%B9%E5%90%91%E7%9A%84%E9%92%9F/535790918?i=535791118"
-    },
-    {
-     "rank": 68,
      "title": "太聪明",
      "artists": [
       "陈绮贞"
      ],
      "dedupe_key": "太聪明",
      "prev_rank": 68,
-     "rank_delta": 0,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -37334,14 +37317,33 @@
      "url": "https://music.apple.com/cn/album/%E5%A4%AA%E8%81%AA%E6%98%8E/152197399?i=152197590"
     },
     {
+     "rank": 68,
+     "title": "反方向的钟",
+     "artists": [
+      "周杰伦"
+     ],
+     "dedupe_key": "反方向的钟",
+     "prev_rank": 67,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 80,
+     "days_on_board": 41,
+     "song_path": "/song/%E5%8F%8D%E6%96%B9%E5%90%91%E7%9A%84%E9%92%9F",
+     "url": "https://music.apple.com/cn/album/%E5%8F%8D%E6%96%B9%E5%90%91%E7%9A%84%E9%92%9F/535790918?i=535791118"
+    },
+    {
      "rank": 69,
      "title": "大城小爱",
      "artists": [
       "王力宏"
      ],
      "dedupe_key": "大城小爱",
-     "prev_rank": 70,
-     "rank_delta": 1,
+     "prev_rank": 69,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37359,8 +37361,8 @@
       "张惠妹"
      ],
      "dedupe_key": "连名带姓#r2",
-     "prev_rank": 69,
-     "rank_delta": -1,
+     "prev_rank": 70,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37378,8 +37380,8 @@
       "周杰伦"
      ],
      "dedupe_key": "珊瑚海",
-     "prev_rank": 74,
-     "rank_delta": 3,
+     "prev_rank": 71,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37397,8 +37399,8 @@
       "梁静茹"
      ],
      "dedupe_key": "勇气",
-     "prev_rank": 71,
-     "rank_delta": -1,
+     "prev_rank": 72,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -37414,12 +37416,31 @@
     },
     {
      "rank": 73,
+     "title": "飞机场的10:30",
+     "artists": [
+      "陶喆"
+     ],
+     "dedupe_key": "飞机场的1030",
+     "prev_rank": 74,
+     "rank_delta": 1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 71,
+     "days_on_board": 37,
+     "song_path": "/song/%E9%A3%9E%E6%9C%BA%E5%9C%BA%E7%9A%841030",
+     "url": "https://music.apple.com/cn/album/%E9%A3%9E%E6%9C%BA%E5%9C%BA%E7%9A%8410-30/1416149926?i=1416149929"
+    },
+    {
+     "rank": 74,
      "title": "我落泪 . 情绪零碎",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "我落泪情绪零碎",
-     "prev_rank": 72,
+     "prev_rank": 73,
      "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
@@ -37432,55 +37453,14 @@
      "url": "https://music.apple.com/cn/album/%E6%88%91%E8%90%BD%E6%B3%AA-%E6%83%85%E7%BB%AA%E9%9B%B6%E7%A2%8E/536247746?i=536248201"
     },
     {
-     "rank": 74,
-     "title": "飞机场的10:30",
-     "artists": [
-      "陶喆"
-     ],
-     "dedupe_key": "飞机场的1030",
-     "prev_rank": 78,
-     "rank_delta": 4,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 71,
-     "days_on_board": 37,
-     "song_path": "/song/%E9%A3%9E%E6%9C%BA%E5%9C%BA%E7%9A%841030",
-     "url": "https://music.apple.com/cn/album/%E9%A3%9E%E6%9C%BA%E5%9C%BA%E7%9A%8410-30/1416149926?i=1416149929"
-    },
-    {
      "rank": 75,
-     "title": "尘埃",
-     "artists": [
-      "王菲"
-     ],
-     "dedupe_key": "尘埃",
-     "prev_rank": 73,
-     "rank_delta": -2,
-     "is_new": false,
-     "platform_count": 4,
-     "platforms": [
-      "netease",
-      "qq",
-      "kuwo",
-      "apple"
-     ],
-     "streak": 5,
-     "days_on_board": 3,
-     "song_path": "/song/%E5%B0%98%E5%9F%83",
-     "url": "https://music.apple.com/cn/album/%E5%B0%98%E5%9F%83/6843855160?i=6843855162"
-    },
-    {
-     "rank": 76,
      "title": "下一个天亮",
      "artists": [
       "郭静"
      ],
      "dedupe_key": "下一个天亮",
-     "prev_rank": 75,
-     "rank_delta": -1,
+     "prev_rank": 76,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37492,14 +37472,33 @@
      "url": "https://music.apple.com/cn/album/%E4%B8%8B%E4%B8%80%E4%B8%AA%E5%A4%A9%E4%BA%AE/535391943?i=535391944"
     },
     {
+     "rank": 76,
+     "title": "你听得到",
+     "artists": [
+      "周杰伦"
+     ],
+     "dedupe_key": "你听得到",
+     "prev_rank": 79,
+     "rank_delta": 3,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 80,
+     "days_on_board": 41,
+     "song_path": "/song/%E4%BD%A0%E5%90%AC%E5%BE%97%E5%88%B0",
+     "url": "https://music.apple.com/cn/album/%E4%BD%A0%E5%90%AC%E5%BE%97%E5%88%B0/535824731?i=535824741"
+    },
+    {
      "rank": 77,
      "title": "黑夜问白天",
      "artists": [
       "林俊杰"
      ],
      "dedupe_key": "黑夜问白天",
-     "prev_rank": 83,
-     "rank_delta": 6,
+     "prev_rank": 77,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37517,8 +37516,8 @@
       "周杰伦"
      ],
      "dedupe_key": "青花瓷",
-     "prev_rank": 80,
-     "rank_delta": 2,
+     "prev_rank": 78,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37531,22 +37530,25 @@
     },
     {
      "rank": 79,
-     "title": "你听得到",
+     "title": "尘埃",
      "artists": [
-      "周杰伦"
+      "王菲"
      ],
-     "dedupe_key": "你听得到",
-     "prev_rank": 81,
-     "rank_delta": 2,
+     "dedupe_key": "尘埃",
+     "prev_rank": 75,
+     "rank_delta": -4,
      "is_new": false,
-     "platform_count": 1,
+     "platform_count": 4,
      "platforms": [
+      "netease",
+      "qq",
+      "kuwo",
       "apple"
      ],
-     "streak": 80,
-     "days_on_board": 41,
-     "song_path": "/song/%E4%BD%A0%E5%90%AC%E5%BE%97%E5%88%B0",
-     "url": "https://music.apple.com/cn/album/%E4%BD%A0%E5%90%AC%E5%BE%97%E5%88%B0/535824731?i=535824741"
+     "streak": 5,
+     "days_on_board": 3,
+     "song_path": "/song/%E5%B0%98%E5%9F%83",
+     "url": "https://music.apple.com/cn/album/%E5%B0%98%E5%9F%83/6843855160?i=6843855162"
     },
     {
      "rank": 80,
@@ -37555,8 +37557,8 @@
       "薛之谦"
      ],
      "dedupe_key": "演员",
-     "prev_rank": 82,
-     "rank_delta": 2,
+     "prev_rank": 80,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 6,
      "platforms": [
@@ -37574,32 +37576,13 @@
     },
     {
      "rank": 81,
-     "title": "说好不哭",
-     "artists": [
-      "周杰伦 & 五月天 阿信"
-     ],
-     "dedupe_key": "说好不哭",
-     "prev_rank": 79,
-     "rank_delta": -2,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 98,
-     "days_on_board": 50,
-     "song_path": "/song/%E8%AF%B4%E5%A5%BD%E4%B8%8D%E5%93%AD",
-     "url": "https://music.apple.com/cn/album/%E8%AF%B4%E5%A5%BD%E4%B8%8D%E5%93%AD/1480230399?i=1480230401"
-    },
-    {
-     "rank": 82,
      "title": "退后",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "退后",
-     "prev_rank": 76,
-     "rank_delta": -6,
+     "prev_rank": 82,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37611,14 +37594,33 @@
      "url": "https://music.apple.com/cn/album/%E9%80%80%E5%90%8E/536285027?i=536285261"
     },
     {
+     "rank": 82,
+     "title": "说好不哭",
+     "artists": [
+      "周杰伦 & 五月天 阿信"
+     ],
+     "dedupe_key": "说好不哭",
+     "prev_rank": 81,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 98,
+     "days_on_board": 50,
+     "song_path": "/song/%E8%AF%B4%E5%A5%BD%E4%B8%8D%E5%93%AD",
+     "url": "https://music.apple.com/cn/album/%E8%AF%B4%E5%A5%BD%E4%B8%8D%E5%93%AD/1480230399?i=1480230401"
+    },
+    {
      "rank": 83,
      "title": "背对背拥抱",
      "artists": [
       "林俊杰"
      ],
      "dedupe_key": "背对背拥抱",
-     "prev_rank": 85,
-     "rank_delta": 2,
+     "prev_rank": 83,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -37637,8 +37639,8 @@
       "许嵩"
      ],
      "dedupe_key": "天龙八部之宿敌",
-     "prev_rank": 77,
-     "rank_delta": -7,
+     "prev_rank": 84,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 6,
      "platforms": [
@@ -37656,12 +37658,32 @@
     },
     {
      "rank": 85,
+     "title": "十面埋伏",
+     "artists": [
+      "陈奕迅"
+     ],
+     "dedupe_key": "十面埋伏",
+     "prev_rank": 89,
+     "rank_delta": 4,
+     "is_new": false,
+     "platform_count": 2,
+     "platforms": [
+      "qq",
+      "apple"
+     ],
+     "streak": 1,
+     "days_on_board": 1,
+     "song_path": "/song/%E5%8D%81%E9%9D%A2%E5%9F%8B%E4%BC%8F",
+     "url": "https://music.apple.com/cn/album/%E5%8D%81%E9%9D%A2%E5%9F%8B%E4%BC%8F/667921627?i=667921834"
+    },
+    {
+     "rank": 86,
      "title": "手写的从前",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "手写的从前",
-     "prev_rank": 84,
+     "prev_rank": 85,
      "rank_delta": -1,
      "is_new": false,
      "platform_count": 1,
@@ -37674,14 +37696,14 @@
      "url": "https://music.apple.com/cn/album/%E6%89%8B%E5%86%99%E7%9A%84%E4%BB%8E%E5%89%8D/944321428?i=944321446"
     },
     {
-     "rank": 86,
+     "rank": 87,
      "title": "美人鱼",
      "artists": [
       "林俊杰"
      ],
      "dedupe_key": "美人鱼#r2",
-     "prev_rank": 87,
-     "rank_delta": 1,
+     "prev_rank": 86,
+     "rank_delta": -1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -37695,33 +37717,14 @@
      "url": "https://music.apple.com/cn/album/%E7%BE%8E%E4%BA%BA%E9%B1%BC/1071753622?i=1071753633"
     },
     {
-     "rank": 87,
-     "title": "给我一首歌的时间",
-     "artists": [
-      "周杰伦"
-     ],
-     "dedupe_key": "给我一首歌的时间",
-     "prev_rank": 91,
-     "rank_delta": 4,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 80,
-     "days_on_board": 41,
-     "song_path": "/song/%E7%BB%99%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%97%B6%E9%97%B4",
-     "url": "https://music.apple.com/cn/album/%E7%BB%99%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%97%B6%E9%97%B4/1624000713?i=1624000715"
-    },
-    {
      "rank": 88,
      "title": "说了再见",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "说了再见",
-     "prev_rank": 86,
-     "rank_delta": -2,
+     "prev_rank": 88,
+     "rank_delta": 0,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37734,33 +37737,13 @@
     },
     {
      "rank": 89,
-     "title": "十面埋伏",
-     "artists": [
-      "陈奕迅"
-     ],
-     "dedupe_key": "十面埋伏",
-     "prev_rank": 95,
-     "rank_delta": 6,
-     "is_new": false,
-     "platform_count": 2,
-     "platforms": [
-      "qq",
-      "apple"
-     ],
-     "streak": 1,
-     "days_on_board": 1,
-     "song_path": "/song/%E5%8D%81%E9%9D%A2%E5%9F%8B%E4%BC%8F",
-     "url": "https://music.apple.com/cn/album/%E5%8D%81%E9%9D%A2%E5%9F%8B%E4%BC%8F/667921627?i=667921834"
-    },
-    {
-     "rank": 90,
      "title": "麦恩莉",
      "artists": [
       "方大同"
      ],
      "dedupe_key": "麦恩莉",
-     "prev_rank": 89,
-     "rank_delta": -1,
+     "prev_rank": 90,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -37773,14 +37756,14 @@
      "url": "https://music.apple.com/cn/album/%E9%BA%A6%E6%81%A9%E8%8E%89/577983280?i=577983297"
     },
     {
-     "rank": 91,
+     "rank": 90,
      "title": "不将就 (电影《何以笙箫默》片尾曲)",
      "artists": [
       "李荣浩"
      ],
      "dedupe_key": "不将就",
-     "prev_rank": 88,
-     "rank_delta": -3,
+     "prev_rank": 91,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 2,
      "platforms": [
@@ -37793,35 +37776,33 @@
      "url": "https://music.apple.com/cn/album/%E4%B8%8D%E5%B0%86%E5%B0%B1-%E7%94%B5%E5%BD%B1-%E4%BD%95%E4%BB%A5%E7%AC%99%E7%AE%AB%E9%BB%98-%E7%89%87%E5%B0%BE%E6%9B%B2/1072339647?i=1072339996"
     },
     {
-     "rank": 92,
-     "title": "嗯",
+     "rank": 91,
+     "title": "给我一首歌的时间",
      "artists": [
-      "王菲"
+      "周杰伦"
      ],
-     "dedupe_key": "嗯",
-     "prev_rank": 93,
-     "rank_delta": 1,
+     "dedupe_key": "给我一首歌的时间",
+     "prev_rank": 87,
+     "rank_delta": -4,
      "is_new": false,
-     "platform_count": 3,
+     "platform_count": 1,
      "platforms": [
-      "netease",
-      "qq",
       "apple"
      ],
-     "streak": 13,
-     "days_on_board": 7,
-     "song_path": "/song/%E5%97%AF",
-     "url": "https://music.apple.com/cn/album/%E5%97%AF/6843855160?i=6843855163"
+     "streak": 80,
+     "days_on_board": 41,
+     "song_path": "/song/%E7%BB%99%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%97%B6%E9%97%B4",
+     "url": "https://music.apple.com/cn/album/%E7%BB%99%E6%88%91%E4%B8%80%E9%A6%96%E6%AD%8C%E7%9A%84%E6%97%B6%E9%97%B4/1624000713?i=1624000715"
     },
     {
-     "rank": 93,
+     "rank": 92,
      "title": "最长的电影",
      "artists": [
       "周杰伦"
      ],
      "dedupe_key": "最长的电影",
-     "prev_rank": 92,
-     "rank_delta": -1,
+     "prev_rank": 93,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37833,14 +37814,14 @@
      "url": "https://music.apple.com/cn/album/%E6%9C%80%E9%95%BF%E7%9A%84%E7%94%B5%E5%BD%B1/536030690?i=536030702"
     },
     {
-     "rank": 94,
+     "rank": 93,
      "title": "趁早",
      "artists": [
       "张惠妹"
      ],
      "dedupe_key": "趁早#r2",
-     "prev_rank": 90,
-     "rank_delta": -4,
+     "prev_rank": 94,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 3,
      "platforms": [
@@ -37854,15 +37835,36 @@
      "url": "https://music.apple.com/cn/album/%E8%B6%81%E6%97%A9/1854813605?i=1854813611"
     },
     {
+     "rank": 94,
+     "title": "嗯",
+     "artists": [
+      "王菲"
+     ],
+     "dedupe_key": "嗯",
+     "prev_rank": 92,
+     "rank_delta": -2,
+     "is_new": false,
+     "platform_count": 3,
+     "platforms": [
+      "netease",
+      "qq",
+      "apple"
+     ],
+     "streak": 13,
+     "days_on_board": 7,
+     "song_path": "/song/%E5%97%AF",
+     "url": "https://music.apple.com/cn/album/%E5%97%AF/6843855160?i=6843855163"
+    },
+    {
      "rank": 95,
      "title": "甲乙丙丁Strangers",
      "artists": [
       "李佳薇"
      ],
      "dedupe_key": "甲乙丙丁strangers",
-     "prev_rank": null,
-     "rank_delta": null,
-     "is_new": true,
+     "prev_rank": 95,
+     "rank_delta": 0,
+     "is_new": false,
      "platform_count": 1,
      "platforms": [
       "apple"
@@ -37874,32 +37876,13 @@
     },
     {
      "rank": 96,
-     "title": "回到过去",
-     "artists": [
-      "周杰伦"
-     ],
-     "dedupe_key": "回到过去",
-     "prev_rank": 96,
-     "rank_delta": 0,
-     "is_new": false,
-     "platform_count": 1,
-     "platforms": [
-      "apple"
-     ],
-     "streak": 7,
-     "days_on_board": 4,
-     "song_path": "/song/%E5%9B%9E%E5%88%B0%E8%BF%87%E5%8E%BB",
-     "url": "https://music.apple.com/cn/album/%E5%9B%9E%E5%88%B0%E8%BF%87%E5%8E%BB/536161722?i=536162088"
-    },
-    {
-     "rank": 97,
      "title": "好久不见",
      "artists": [
       "陈奕迅"
      ],
      "dedupe_key": "好久不见",
-     "prev_rank": 99,
-     "rank_delta": 2,
+     "prev_rank": 97,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
@@ -37911,15 +37894,15 @@
      "url": "https://music.apple.com/cn/album/%E5%A5%BD%E4%B9%85%E4%B8%8D%E8%A7%81/1443352354?i=1443352467"
     },
     {
-     "rank": 98,
+     "rank": 97,
      "title": "我不难过",
      "artists": [
       "李荣浩"
      ],
      "dedupe_key": "我不难过#r1",
-     "prev_rank": null,
-     "rank_delta": null,
-     "is_new": true,
+     "prev_rank": 98,
+     "rank_delta": 1,
+     "is_new": false,
      "platform_count": 6,
      "platforms": [
       "netease",
@@ -37935,33 +37918,33 @@
      "url": "https://music.apple.com/cn/album/%E6%88%91%E4%B8%8D%E9%9A%BE%E8%BF%87/6842293486?i=6842293487"
     },
     {
-     "rank": 99,
-     "title": "雨天",
+     "rank": 98,
+     "title": "回到过去",
      "artists": [
-      "孙燕姿"
+      "周杰伦"
      ],
-     "dedupe_key": "雨天#r2",
-     "prev_rank": 97,
+     "dedupe_key": "回到过去",
+     "prev_rank": 96,
      "rank_delta": -2,
      "is_new": false,
      "platform_count": 1,
      "platforms": [
       "apple"
      ],
-     "streak": 3,
-     "days_on_board": 2,
-     "song_path": "/song/%E9%9B%A8%E5%A4%A9%23r2",
-     "url": "https://music.apple.com/cn/album/%E9%9B%A8%E5%A4%A9/280798610?i=280798617"
+     "streak": 7,
+     "days_on_board": 4,
+     "song_path": "/song/%E5%9B%9E%E5%88%B0%E8%BF%87%E5%8E%BB",
+     "url": "https://music.apple.com/cn/album/%E5%9B%9E%E5%88%B0%E8%BF%87%E5%8E%BB/536161722?i=536162088"
     },
     {
-     "rank": 100,
+     "rank": 99,
      "title": "Always Online",
      "artists": [
       "林俊杰"
      ],
      "dedupe_key": "alwaysonline",
-     "prev_rank": 98,
-     "rank_delta": -2,
+     "prev_rank": 100,
+     "rank_delta": 1,
      "is_new": false,
      "platform_count": 4,
      "platforms": [
@@ -37974,6 +37957,25 @@
      "days_on_board": 2,
      "song_path": "/song/alwaysonline",
      "url": "https://music.apple.com/cn/album/always-online/1071752047?i=1071752119"
+    },
+    {
+     "rank": 100,
+     "title": "雨天",
+     "artists": [
+      "孙燕姿"
+     ],
+     "dedupe_key": "雨天#r2",
+     "prev_rank": 99,
+     "rank_delta": -1,
+     "is_new": false,
+     "platform_count": 1,
+     "platforms": [
+      "apple"
+     ],
+     "streak": 3,
+     "days_on_board": 2,
+     "song_path": "/song/%E9%9B%A8%E5%A4%A9%23r2",
+     "url": "https://music.apple.com/cn/album/%E9%9B%A8%E5%A4%A9/280798610?i=280798617"
     }
    ]
   }
@@ -38021,10 +38023,10 @@
    "ranks": {
     "netease": 10,
     "qq": 12,
-    "kugou": 64,
+    "kugou": 63,
     "kuwo": 53,
     "qishui": 16,
-    "apple": 39
+    "apple": 40
    }
   },
   {
@@ -38048,7 +38050,7 @@
     "kugou": 12,
     "kuwo": 22,
     "qishui": 11,
-    "apple": 1
+    "apple": 2
    }
   },
   {
@@ -38072,7 +38074,7 @@
     "kugou": 50,
     "kuwo": 25,
     "qishui": 2,
-    "apple": 98
+    "apple": 97
    }
   },
   {
@@ -38093,7 +38095,7 @@
    "ranks": {
     "netease": 22,
     "qq": 13,
-    "kugou": 88,
+    "kugou": 87,
     "kuwo": 51,
     "qishui": 17,
     "apple": 7
@@ -38117,7 +38119,7 @@
    "ranks": {
     "netease": 77,
     "qq": 25,
-    "kugou": 81,
+    "kugou": 80,
     "kuwo": 39,
     "qishui": 7,
     "apple": 80
@@ -38144,7 +38146,7 @@
     "kugou": 5,
     "kuwo": 6,
     "qishui": 5,
-    "apple": 2
+    "apple": 1
    }
   },
   {
@@ -38165,10 +38167,10 @@
    "ranks": {
     "netease": 52,
     "qq": 19,
-    "kugou": 72,
+    "kugou": 71,
     "kuwo": 17,
     "qishui": 36,
-    "apple": 49
+    "apple": 50
    }
   },
   {
@@ -38190,7 +38192,7 @@
     "kugou": 4,
     "kuwo": 21,
     "qishui": 10,
-    "apple": 64
+    "apple": 65
    }
   },
   {
@@ -38210,7 +38212,7 @@
    "ranks": {
     "netease": 48,
     "qq": 24,
-    "kugou": 67,
+    "kugou": 66,
     "kuwo": 55,
     "apple": 12
    }
@@ -38232,7 +38234,7 @@
    "ranks": {
     "netease": 81,
     "qq": 21,
-    "kugou": 73,
+    "kugou": 72,
     "kuwo": 40,
     "apple": 19
    }
