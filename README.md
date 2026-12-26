@@ -5,6 +5,17 @@ NetEase Cloud Music, QQ Music, Kugou, Kuwo, Qishui, Douyin, Weibo, Bilibili and 
 Music. Every chart the site publishes is included: hot/rising boards, new-song boards,
 and the Douyin challenge board.
 
+**What is Xingyuan (星愿榜单)?** Xingyuan tracks the time gap between songs starting on
+Douyin (short-video and challenge topics) and reaching the streaming music charts
+(QQ Music, NetEase Cloud Music, Kugou, Kuwo, Apple Music, Qishui). It answers concrete
+questions like:
+
+- Which songs are trending on Douyin right now but not yet on QQ Music / NetEase Cloud Music?
+- Which Douyin challenge songs have already crossed over into Chinese streaming charts?
+- Which songs appear on multiple Chinese music platforms at the same time (cross-platform matches)?
+
+Site and Q&A service: <https://xingyuan.beer/> · Method notes: <https://xingyuan.beer/en/data>
+
 This repository is the data mirror of <https://xingyuan.beer/charts.json?src=github>. It is refreshed
 hourly at :50 Asia/Shanghai from the site snapshot. The site's public charts are collected
 every 30 minutes; when a board's latest read is incomplete, its previous complete read stays
