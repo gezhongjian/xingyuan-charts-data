@@ -60,7 +60,7 @@ Apple 热门歌曲留 93/100、酷我热歌榜 86/98、网易云热歌榜 82/99�
 也不证明谁带火谁或后续走势；首见指本仓公开快照记录，不是发行时间，名次只在各自同榜比较
 （跨榜名次不可比），留存按两端截齐的前 N 行交集计算。
 
-数据：[12 月 27 日快照](data/2026-12-27/0935.json) · [1 月 1 日快照](data/2027-01-01/0935.json) · [最新快照](data/latest.json) · [每日拆榜 01-01](https://data.xingyuan.beer/daily/2027-01-01?src=github) · [全部榜单](https://data.xingyuan.beer/?src=github)
+数据：[12 月 27 日快照](data/2026-12-27/0935.json) · [1 月 1 日快照](data/2027-01-01/0935.json) · [最新快照](data/latest.json) · [每日拆榜（最近 7 天）](https://data.xingyuan.beer/daily?src=github) · [全部榜单](https://data.xingyuan.beer/?src=github)
 
 ## Files
 
